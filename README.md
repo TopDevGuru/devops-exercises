@@ -3,7 +3,7 @@
 
 :information_source: &nbsp;This repository contains interview questions on various DevOps related topics
 
-:bar_chart: &nbsp;There are currently **330** questions
+:bar_chart: &nbsp;There are currently **282** questions
 
 :warning: &nbsp;You don't need to know how to answer all the questions in this repo. DevOps is not about knowing all :)
 
@@ -38,12 +38,6 @@
     <td align="center"><a href="#openshift"><img src="images/openshift.png" width="75px;" height="75px;" alt="OpenShift"/><br /><b>OpenShift</b></a><br /><sub><a href="#openshift-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#shell-scripting"><img src="images/bash.png" width="75px;" height="75px;" alt="Bash"/><br /><b>Shell Scripting</b></a><br /><sub><a href="#shell-scripting-beginner">Beginner :baby:</a></sub><br><sub><a href="#shell-scripting-advanced">Advanced :star:</a></sub></td>
   </tr>
-  <tr>
-    <td align="center"><a href="#sql"><img src="images/sql.png" width="75px;" height="75px;" alt="sql"/><br /><b>SQL</b></a><br /><sub><a href="#sql-beginner">Beginner :baby:</a></sub><br><sub><a href="#sql-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#azure"><img src="images/azure.png" width="75px;" height="75px;" alt="azure"/><br /><b>Azure</b></a><br /><sub><a href="#azure-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#openstack"><img src="images/openstack.png" width="75px;" height="75px;" alt="openstack"/><br /><b>OpenStack</b></a><br /><sub><a href="#openstack-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#security"><img src="images/security.png" width="75px;" height="75px;" alt="security"/><br /><b>Security</b></a><br /><sub><a href="#security-beginner">Beginner :baby:</a></sub><br><sub></td>
-  </tr>
 </table>
 </center>
 <!-- markdownlint-enable -->
@@ -57,13 +51,9 @@
 #### :baby: Beginner
 
 <details>
-<summary>What is DevOps? What DevOps helps us to achieve?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is Continuous Integration?</summary><br><b>
 
-A development practice where developers integrate code into a shared repository frequently. It can range from a couple of changes every day or a week to a couple of changes in one hour in larger scales.
+A development practice where developers integrate code into a shared repository frequently. It can range from a couple of changes every day or week to a couple of changes in one hour in larger scales.
 
 Each piece of code (change/patch) is verified, to make the change is safe to merge. Today, it's a common practice to test the change using an automated build that makes sure the code can integrated. It can be one build which runs several tests in different levels (unit, functional, etc.) or several separate builds that all or some has to pass in order for the change to be merged into the repository.
 </b></details>
@@ -74,6 +64,10 @@ Each piece of code (change/patch) is verified, to make the change is safe to mer
 
 <details>
 <summary>What is Continuous Delivery?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What DevOps helps us to achieve?</summary><br><b>
 </b></details>
 
 <details>
@@ -115,7 +109,15 @@ You may use one or all of the following:
 </b></details>
 
 <details>
+<summary>What is the difference between SQL and NoSQL?</summary><br><b>
+</b></details>
+
+<details>
 <summary>What the difference between VPN and VPS?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is the difference between SSH and SSL?</summary><br><b>
 </b></details>
 
 <details>
@@ -450,11 +452,7 @@ CSMA/CD algorithm:
 </b></details>
 
 <details>
-<summary>Describe the following network devices and the difference between them:
-
-  * router
-  * switch
-  * hub</summary><br><b>
+<summary>Describe the following network devices and the difference between them: router, switch and hub</summary><br><b>
 </b></details>
 
 <details>
@@ -466,19 +464,7 @@ CSMA/CD algorithm:
 </b></details>
 
 <details>
-<summary>How TCP works? What is the 3 way handshake?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is ARP? How it works?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is a MAC address? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is TTL?</summary><br><b>
 </b></details>
 
 <details>
@@ -563,15 +549,9 @@ CSMA/CD algorithm:
   * rmdir (can you achieve the same result by using <code>rm</code>?)
   * grep
   * wc
-  * curl
   * touch
   * man
-  * nslookup or dig
   * df</summary><br><b>
-</b></details>
-
-<details>
-<summary>Running the command <code>df</code> you get "command not found". What could be wrong and how to fix it?</summary><br><b>
 </b></details>
 
 <details>
@@ -591,12 +571,18 @@ The tasks are stored in a cron file.
 
 <details>
 <summary>Have you scheduled tasks in the past? What kind of tasks?</summary><br><b>
+
+Normally you will schedule batch jobs.
+
 </b></details>
 
 ##### Permissions
 
 <details>
 <summary>How to change the permissions of a file?</summary><br><b>
+
+Using the `chmod` command.
+
 </b></details>
 
 <details>
@@ -617,10 +603,16 @@ The tasks are stored in a cron file.
 
 <details>
 <summary>How to add a new user to the system without providing him the ability to log-in into the system?</summary><br><b>
+
+  * adduser user_name --shell=/bin/false --no-create-home
+
 </b></details>
 
 <details>
 <summary>On a system which uses systemd, how would display the logs?</summary>
+
+  * journalctl
+
 </b></details>
 
 ##### Debugging
@@ -629,18 +621,16 @@ The tasks are stored in a cron file.
 <summary>What are you using for troubleshooting and debugging <b>network</b> issues?</summary><br><b>
 
 <code>dstat -t</code> is great for identifying network and disk issues.
-<code>netstat -tnlaup</code> can be used to see which processes are running on which ports.
-<code>lsof -i -P</code> can be used for the same purpose as netstat.
-<code>ngrep -d any metafilter</code> for matching regex against paylods of packets.
-<code>tcpdump</code> for capturing packets
-<code>wireshark</code> same concept as tcpdump but with GUI (optional).
 </b></details>
 
 <details>
-<summary>What are you using for troubleshooting and debugging <b>disk & filesystem</b> issues?</summary><br><b>
+<summary>What are you using for troubleshooting and debugging <b>disk</b> issues?</summary><br><b>
 
 <code>dstat -t</code> is great for identifying network and disk issues.
-<code>opensnoop</code> can be used to see which files are being opened on the system (in real time).
+</b></details>
+
+<details>
+<summary>What are you using for troubleshooting and debugging <b>networking</b> issues?</summary><br><b>
 </b></details>
 
 <details>
@@ -650,19 +640,10 @@ The tasks are stored in a cron file.
 </b></details>
 
 <details>
-<summary>What are you using for debugging CPU related issues?</summary><br><b>
-
-<code>top</code> will show you how much CPU percentage each process consumes
-<code>perf</code> is a great choice for sampling profiler and in general, figuring out what your CPU cycles are "wasted" on
-<code>flamegraphs</code> is great for CPU consumption visualization (http://www.brendangregg.com/flamegraphs.html)
-</b></details>
-
-<details>
 <summary>You get a call saying "my system is slow" - how would you deal with it?</summary><br><b>
 
 1. Check with <code>top</code> if anything consumes your CPU or RAM.
 2. Run <code>dstat -t</code> to check if it's related to disk or network.
-3. Check I/O stats with <code>iostat</code>
 </b></details>
 
 <details>
@@ -671,14 +652,6 @@ The tasks are stored in a cron file.
 
 <details>
 <summary>What is KVM?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the difference between SSH and SSL?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is SSH port forwarding?</summary><br><b>
 </b></details>
 
 <details>
@@ -733,10 +706,6 @@ hard link can be created only within the same file system.
 </b></details>
 
 <details>
-<summary>You are trying to create a new file but you get "Filesystem is full". You check with df for free space and you see you used only 20% of the space. What could be the problem?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What do you know about LVM?</summary><br><b>
 </b></details>
 
@@ -773,14 +742,6 @@ hard link can be created only within the same file system.
   * /usr/local
 </b></details>
 
-<details>
-<summary>What can you find in /etc/services</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is chroot?</summary><br><b>
-</b></details>
-
 ##### Processes
 
 <details>
@@ -792,7 +753,14 @@ execution or run forever
 </b></details>
 
 <details>
-<summary>How can you find how much memory a specific process consumes?</summary><br><b>
+<summary>Are you familiar with the following process monitoring tools and commands?:
+
+  * top
+  * ps
+  * htop
+  * atop
+  * lsof
+Can you explain when are you using each one?</summary><br><b>
 </b></details>
 
 <details>
@@ -811,10 +779,6 @@ SIGHUP - common usage is for reloading configuration
 SIGKILL - a signal which cannot caught or ignored
 
 To view all available signals run `kill -l`
-</b></details>
-
-<details>
-<summary>What is a trap?</summary><br><b>
 </b></details>
 
 <details>
@@ -924,19 +888,11 @@ related to the file like its size, owner, permissions, etc.
 ##### Network
 
 <details>
-<summary>What is a network namespace? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
 <summary>How can you turn your Linux server into a router?</summary><br><b>
 </b></details>
 
 <details>
 <summary>What is the routing table? How do you view it?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What are packet sniffers? Have you used one in the past? If yes, which packet sniffers have you used and for what purpose?</summary><br><b>
 </b></details>
 
 ##### DNS
@@ -973,10 +929,6 @@ While an A record points a domain name to an IP address, a PTR record does the o
 <summary>RPM: explain the spec format(what it should and can include)</summary><br><b>
 </b></details>
 
-<details>
-<summary>How do you list the content of a package?</summary><br><b>
-</b></details>
-
 <a name="linux-advanced"></a>
 #### :star: Advanced
 
@@ -1000,10 +952,6 @@ read(5, "file content")
 those are system calls for reading the file <code>/my/file</code> and 5 is the file descriptor number.
 </b></details>
 
-<details>
-<summary>What is the difference between a process and a thread?</summary><br><b>
-</b></details>
-
 ##### Network
 
 <details>
@@ -1016,10 +964,6 @@ those are system calls for reading the file <code>/my/file</code> and 5 is the f
 
 <details>
 <summary>What is network bonding? What types are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to link two separate network namespaces so you can ping an interface on one namespace from the second one?</summary><br><b>
 </b></details>
 
 <details>
@@ -1505,15 +1449,10 @@ Swarm management which means you can create new swarms in Docker Cloud.
 <summary>What is kubconfig? What do you use it for?</summary><br><b>
 </b></details>
 
-##### Users
-
 <details>
 <summary>How do you create users? Where user information is stored?</summary><br><b>
 </b></details>
 
-<details>
-<summary>Do you know how to create a new user without using adduser/useradd command?</summary><br><b>
-</b></details>
 
 ## Python
 
@@ -1572,14 +1511,8 @@ Shortest way is str[::-1]
 3. As a general purpose "throwaway" variable name. For example: x, y, _ = get_data() (x and y are used but since we don't care about third variable, we "threw it away").
 </b></details>
 
-##### Files
-
 <details>
 <summary>How to write to a file?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to reverse a file?</summary><br><b>
 </b></details>
 
 <details>
@@ -1621,10 +1554,6 @@ Shortest way is: <code>my_string[::-1]</code> but it doesn't mean it's the most 
 
 <details>
 <summary>How to sort a dictionary by keys?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain data serialization and how do you perform it with Python</summary><br><b>
 </b></details>
 
 <details>
@@ -1793,12 +1722,6 @@ theirs
 This page explains it the best: https://git-scm.com/docs/merge-strategies
 </b></details>
 
-<details>
-<summary>How can you see which changes have done before committing them?</summary><br><b>
-
-<code>git diff</code>
-</b></details>
-
 <a name="git-advanced"></a>
 #### :star: Advanced
 
@@ -1835,7 +1758,7 @@ Go also has good community.
 <details>
 <summary>What is the difference between <code>var x int = 2</code> and <code>x := 2</code>?</summary><br><b>
 
-The result is the same, a variable with the value 2.
+The result is the same, a variable with the variable 2.
 
 with <code>var x int = 2</code> we are setting the variable type to integer while with <code>x := 2</code> we are letting Go figure out by itself the type.
 </b></details>
@@ -1848,14 +1771,24 @@ This should be answered based on your usage but some examples are:
   * fmt - formatted I/O
 </b></details>
 
+<details>
+<summary>Write an "hello world" program?</summary><br><b>
+
+```
+package main
+
+import "fmt"
+
+func main() {
+        fmt.Println("Hello World")
+}
+```
+</b></details>
+
 ## Mongo
 
 <a name="mongo-beginner"></a>
 #### :baby: Beginner
-
-<details>
-<summary>What is the difference between SQL and NoSQL?</summary><br><b>
-</b></details>
 
 <details>
 <summary>In what scenarios would you prefer to use NoSQL/Mongo over SQL?</summary><br><b>
@@ -1996,285 +1929,6 @@ A short way of using if/else. An example:
 
 [[ $a = 1 ]] && b="yes, equal" || b="nope"
 </b></details>
-
-## SQL
-
-<a name="sql-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>What does SQL stand for?</summary><br><b>
-
-Structured Query Language
-
-</b></details>
-
-<details>
-<summary>How is SQL Different from NoSQL</summary><br><b>
-
-The main difference is that SQL databases are structured (data is stored in the form of
-tables with rows and columns - like an excel spreadsheet table) while NoSQL is 
-unstructured, and the data storage can vary depending on how the NoSQL DB is set up, such
-as key-value pair, document-oriented, etc.
-</b></details>
-
-<details>
-<summary>What does it mean when a database is ACID compliant?</summary><br>
-
-ACID stands for Atomicity, Consistency, Isolation, Durability. In order to be ACID compliant, the database much meet each of the four criteria
-
-**Atomicity** - When a change occurs to the database, it should either succeed or fail as a whole. 
-
-For example, if you were to update a table, the update should completely execute. If it only partially executes, the 
-update is considered failed as a whole, and will not go through - the DB will revert back to it's original
-state before the update occurred. It should also be mentioned that Atomicity ensures that each 
-transaction is completed as it's own stand alone "unit" - if any part fails, the whole statement fails.
-
-**Consistency** - any change made to the database should bring it from one valid state into the next.
-
-For example, if you make a change to the DB, it shouldn't corrupt it. Consistency is upheld by checks and constraints that
-are pre-defined in the DB. For example, if you tried to change a value from a string to an int when the column
-should be of datatype string, a consistent DB would not allow this transaction to go through, and the action would
-not be executed
-
-**Isolation** - this ensures that a database will never be seen "mid-update" - as multiple transactions are running at
-the same time, it should still leave the DB in the same state as if the transactions were being run sequentially.
-
-For example, let's say that 20 other people were making changes to the database at the same time. At the
-time you executed your query, 15 of the 20 changes had gone through, but 5 were still in progress. You should
-only see the 15 changes that had completed - you wouldn't see the database mid-update as the change goes through.
-
-**Durability** - Once a change is committed, it will remain committed regardless of what happens
-(power failure, system crash, etc.). This means that all completed transactions 
-must be recorded in non-voliatile memory. 
-
-Note that SQL is by nature ACID compliant. Certain NoSQL DB's can be ACID compliant depending on 
-how they operate, but as a general rule of thumb, NoSQL DB's are not considered ACID compliant
-</details>
-
-<details>
-<summary>When is it best to use SQL? NoSQL?</summary><br><b>
-
-SQL - Best used when data integrity is crucial. SQL is typically implemented with many
-businesses and areas within the finance field due to it's ACID compliance.
-
-NoSQL - Great if you need to scale things quickly. NoSQL was designed with web applications 
-in mind, so it works great if you need to quickly spread the same information around to 
-multiple servers
-
-Additionally, since NoSQL does not adhere to the strict table with columns and rows structure
-that Relational Databases require, you can store different data types together.
-</b></details>
-
-<details>
-<summary>What is a Cartesian Product?</summary><br>
-
-A Cartesian product is when all rows from the first table are joined to all rows in the second
-table. This can be done implicitly by not defining a key to join, or explicitly by 
-calling a CROSS JOIN on two tables, such as below:
-
-Select * from customers **CROSS JOIN** orders;
-
-Note that a Cartesian product can also be a bad thing - when performing a join
-on two tables in which both do not have unique keys, this could cause the returned information
-to be incorrect. 
-</details>
-
-##### SQL Specific Questions
-
-For these questions, we will be using the Customers and Orders tables shown below:
-
-**Customers**
-
-Customer_ID | Customer_Name | Items_in_cart | Cash_spent_to_Date
------------- | ------------- | ------------- | -------------
-100204 | John Smith | 0 | 20.00
-100205 | Jane Smith | 3 | 40.00
-100206 | Bobby Frank | 1 | 100.20
-
-**ORDERS**
-
-Customer_ID | Order_ID | Item | Price | Date_sold
------------- | ------------- | ------------- | ------------- | -------------
-100206 | A123 | Rubber Ducky | 2.20 | 2019-09-18
-100206 | A123 | Bubble Bath | 8.00 | 2019-09-18
-100206 | Q987 | 80-Pack TP | 90.00 | 2019-09-20
-100205 | Z001 | Cat Food - Tuna Fish | 10.00 | 2019-08-05
-100205 | Z001 | Cat Food - Chicken | 10.00 | 2019-08-05
-100205 | Z001 | Cat Food - Beef | 10.00 | 2019-08-05
-100205 | Z001 | Cat Food - Kitty quesadilla | 10.00 | 2019-08-05
-100204 | X202 | Coffee | 20.00 | 2019-04-29
-
-<details>
-<summary>How would I select all fields from this table?</summary><br><b>
-
-Select * <br>
-From Customers;
-</b></details>
-
-<details>
-<summary>How many items are in John's cart?</summary><br><b>
-
-Select Items_in_cart <br>
-From Customers <br>
-Where Customer_Name = "John Smith";
-</b></details>
-
-<details>
-<summary>What is the sum of all the cash spent across all customers?</summary><br><b>
-
-Select SUM(Cash_spent_to_Date) as SUM_CASH <br>
-From Customers;
-</b></details>
-
-<details>
-<summary>How many people have items in their cart?</summary><br><b>
-
-Select count(1) as Number_of_People_w_items <br>
-From Customers <br>
-where Items_in_cart > 0;
-</b></details>
-
-<details>
-<summary>How would you join the customer table to the order table?</summary><br><b>
-
-You would join them on the unique key. In this case, the unique key is Customer_ID in
-both the Customers table and Orders table
-</b></details>
-
-<details>
-<summary>How would you show which customer ordered which items?</summary><br><b>
-
-Select c.Customer_Name, o.Item <br>
-From Customers c <br>
-Left Join Orders o <br>
-  On c.Customer_ID = o.Customer_ID;
-
-</b></details>
-
-<a name="sql-advanced"></a>
-#### Advanced
-
-<details>
-<summary>Using a with statement, how would you show who ordered cat food, and the total amount of money spent?</summary><br><b>
-
-with cat_food as ( <br>
-Select Customer_ID, SUM(Price) as TOTAL_PRICE <br>
-From Orders <br>
-Where Item like "%Cat Food%" <br>
-Group by Customer_ID <br>
-) <br>
-Select Customer_name, TOTAL_PRICE <br>
-From Customers c <br>
-Inner JOIN cat_food f <br>
-  ON c.Customer_ID = f.Customer_ID <br>
-where c.Customer_ID in (Select Customer_ID from cat_food);
-
-Although this was a simple statement, the "with" clause really shines is when 
-a complex query needs to be run on a table before joining to another. With statements are nice, 
-because you create a pseudo temp when running your query, instead of creating a whole new table.
-
-The Sum of all the purchases of cat food weren't readily available, so we used a with statement to create
-the pseudo table to retrieve the sum of the prices spent by each customer, then join the table normally.
-</b></details>
-
-## Azure
-
-<a name="azure-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Explain availability sets and availability zones</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the Azure Resource Manager? Can you describe the format for ARM templates?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Azure managed disks</summary><br><b>
-</b></details>
-
-## OpenStack
-
-<a name="openstack-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Tell me about your experience with OpenStack. What do you think are the advantages and disadvantages of OpenStack?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What components/projects of OpenStack are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Can you tell me what each of the following components/projects is responsible for?:
-
-  * Nova
-  * Neutron
-  * Cinder
-  * Glance
-  * Keystone</summary><br><b>
-</b></details>
-
-<details>
-<summmary>Describe in detail how you bring up an instance with an IP you can reach from outside the cloud</summary><br><b>
-</b></details>
-
-<details>
-<summary>You get a call from a customer saying: "I can ping my instance but can't connect (ssh) it". What might be the problem?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What types of networks OpenStack supports?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you debug OpenStack networking issues? (tools, logs, ...)</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you debug OpenStack storage issues? (tools, logs, ...)</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you debug OpenStack compute issues? (tools, logs, ...)</summary><br><b>
-</b></details>
-
-<details>
-<summary>Are you familiar with TripleO? What benefits it has?</summary><br><b>
-</b></details>
-
-## Security
-
-<a name="security-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Can you describe the DevSecOps core principals?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What DevOps security best practices are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What security techniques are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you manage passwords in different tools and platforms?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you identify and manage vulnerabilities?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is Privilege Restriction?</summary><br><b>
-</b></details>
-
 
 ## Scenarios
 
