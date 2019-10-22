@@ -3,7 +3,8 @@
 
 :information_source: &nbsp;This repository contains interview questions on various DevOps related topics
 
-:bar_chart: &nbsp;There are currently **375** questions
+:bar_chart: &nbsp;There are currently **382** questions
+
 
 :warning: &nbsp;You don't need to know how to answer all the questions in this repo. DevOps is not about knowing all :)
 
@@ -323,7 +324,7 @@ Note: cross-dependency is when you have two or more changes to separate projects
   * Edge location</summary><br><b>
 </b>
 <b>
-AWS regions are data centers hosted across different geographical locations worldwide, each region is completely independant from one another. 
+AWS regions are data centers hosted across different geographical locations worldwide, each region is completely independant of one another. 
 Within each region,There are multiple isolatated locations known as Availability Zones. Multiple availability zones insure high availability in case one of them goes down.
 
 Edge locations are basically content delivery network which caches data and insures lower latency and faster delivery to the users in any location. They are located in major cities in the world.
@@ -401,6 +402,37 @@ True
 Stop the instance, the type of the instance to match the desired RAM and start the instance.
 </b></details>
 
+<details>
+<summary>What is an AMI?</summary><br><b>
+</b></details>
+
+<details>
+<summary>How many storage options are there for EC2 Instances?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What happens when an EC2 instance is stopped or terminated?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What are Security Groups?</summary><br><b>
+</b></details>
+
+
+<details>
+<summary>How to migrate an instance to another availability zone?</summary><br><b>
+</b></details>
+
+
+<details>
+<summary>What are security groups?</summary><br><b>
+</b></details>
+
+
+<details>
+<summary>What are spot instances?</summary><br><b>
+</b></details>
+  
 
 ## Network
 
@@ -1673,7 +1705,7 @@ Shortest way is <code>str[::-1]</code> but not the most efficient.
 <summary>What _ is used for in Python?</summary><br><b>
 
 1. Translation lookup in i18n
-2. Hold the result of the last executed expression or statement
+2. Hold the result of the last executed expression or statement in the interactive interpreter.
 3. As a general purpose "throwaway" variable name. For example: x, y, _ = get_data() (x and y are used but since we don't care about third variable, we "threw it away").
 </b></details>
 
