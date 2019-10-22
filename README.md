@@ -3,7 +3,7 @@
 
 :information_source: &nbsp;This repository contains interview questions on various DevOps related topics
 
-:bar_chart: &nbsp;There are currently **399** questions
+:bar_chart: &nbsp;There are currently **400** questions
 
 
 :warning: &nbsp;You don't need to know how to answer all the questions in this repo. DevOps is not about knowing all :)
@@ -45,6 +45,7 @@
     <td align="center"><a href="#openstack"><img src="images/openstack.png" width="75px;" height="75px;" alt="openstack"/><br /><b>OpenStack</b></a><br /><sub><a href="#openstack-beginner">Beginner :baby:</a></sub><br><sub><a href="#openstack-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#security"><img src="images/security.png" width="75px;" height="75px;" alt="security"/><br /><b>Security</b></a><br /><sub><a href="#security-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#puppet"><img src="images/puppet.png" width="75px;" height="75px;" alt="puppet"/><br /><b>Puppet</b></a><br /><sub><a href="#puppet-beginner">Beginner :baby:</a></sub><br><sub><a href="#puppet-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#coding"><img src="images/coding.png" width="75px;" height="75px;" alt="coding"/><br /><b>Coding</b></a><br /><sub><a href="#coding-beginner">Beginner :baby:</a></sub><br><sub><a href="#coding-advanced">Advanced :star:</a></sub></td>
   </tr>
 </table>
 </center>
@@ -117,18 +118,6 @@ You may use one or all of the following:
 </b></details>
 
 <details>
-<summary>What the difference between VPN and VPS?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What scripting language are you familiar with? why specifically this one?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How long do you think it would take you to learn another language?</summary><br><b>
-</b></details>
-
-<details>
 <summary>Explain mutable vs. immutable infrastructure</summary><br><b>
 
 In mutable infrastructure paradigm, changes applied on top of the existing infrastructure and over time
@@ -181,10 +170,6 @@ which follows the immutable infrastructure paradigm.
 
 <details>
 <summary>How would you structure/implement CD for an application which depends on several other applications?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain what are design patterns. Which design patterns are you familiar with?</summary><br><b>
 </b></details>
 
 <details>
@@ -1635,6 +1620,44 @@ Swarm management which means you can create new swarms in Docker Cloud.
 <summary>Do you know how to create a new user without using adduser/useradd command?</summary><br><b>
 </b></details>
 
+## Coding
+
+<a name="coding-beginner"></a>
+#### :baby: Beginner
+
+<details>
+<summary>What programming language do you prefer to use for DevOps related tasks? Why specifically this one?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is Object Oriented Programming? Why is it important?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Explain recursion</summary<br><b>
+</b></details>
+
+<details>
+<summary>Explain what are design patterns and describe three of them in detail</summary><br><b>
+</b></details>
+
+<details>
+<summary>Explain big O notation</summary><br><b>
+</b></details>
+
+##### Strings
+
+<details>
+<summary>In any language you want, write a function to determine if a given string is a palindrome</summary><br><b>
+</b></details>
+
+<a name="coding-advanced"></a>
+#### :star: Advanced
+
+<details>
+<summary>Name 3 design patterns. Do you know how to implement (= provide an example) these design pattern in any language you'll choose?</summary><br><b>
+</b></details>
+
 ## Python
 
 <a name="python-beginner"></a>
@@ -1852,20 +1875,6 @@ for char in 'pizza':
 
 <details>
 <summary>Write a function to return the sum of one or more numbers. The user will decide how many numbers to use.</summary><br><b>
-```
-First you ask the user for the amount of numbers that will be use. Use a while loop that runs until amount_of_numbers becomes 0 through subtracting amount_of_numbers by one each loop. In the while loop you want ask the user for a number which will be added a variable each time the loop runs.
-
-def returnsum():
-	amount_of_numbers = int(input("How many numbers? "))
-	total_sum = 0
-	while amount_of_numbers != 0:
-		num = int(input("Input a number. "))
-		total_sum += num
-		amount_of_numbers -= 1
-	return total_sum
-
-```
-
 </b></details>
 
 <details>
@@ -1971,11 +1980,6 @@ def reverse_string(string):
         temp =  char + temp
     return temp
 ```
-</b></details>
-
-
-<details>
-<summary>Write a function to determine if a given string is a palindrome</summary><br><b>
 </b></details>
 
 <details>
