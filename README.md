@@ -1,16 +1,15 @@
 # DevOps Interview Questions
 
-:information_source: &nbsp;This repository contains interview questions on various DevOps and SRE related topics
 
-:bar_chart: &nbsp;There are currently **501** questions
+:information_source: &nbsp;This repository contains interview questions on various DevOps related topics
 
-:books: &nbsp;To learn more about DevOps check the resources in [devops-resources](https://github.com/bregman-arie/devops-resources)
+:bar_chart: &nbsp;There are currently **282** questions
 
-:thought_balloon: &nbsp;Different interviewers focus on different things. Some will focus on your resume while others might focus on scenario questions or specific technical questions. I tried to cover different types of questions for you to practice and test your skills
+:warning: &nbsp;You don't need to know how to answer all the questions in this repo. DevOps is not about knowing all :)
 
-:pencil: &nbsp;You can add more questions & answers by submitting pull requests :) You can read more about it [here](CONTRIBUTING.md)
+:page_facing_up: &nbsp;Different interviewers focus on different things. Some will focus on your resume while others might focus on scenario questions or specific technical questions. In this repository I tried to cover different types of questions for you to practice and test your knowledge
 
-:cn: &nbsp;You can find a [中文](README-zh_CN.md) Chinese translation right [here](README-zh_CN.md)
+:pencil: &nbsp;You can add more questions & answers by submitting pull requests :)
 
 ****
 
@@ -20,39 +19,24 @@
 <center>
 <table>
   <tr>
-    <td align="center"><a href="#devops"><img src="images/devops.png" width="70px;" height="75px;" alt="DevOps" /><br /><b>DevOps</b></a><br /><sub><a href="#devops-beginner">Beginner :baby:</a></sub><br><sub><a href="#devops-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#devops"><img src="images/devops.png" width="75px;" height="75px;" alt="DevOps" /><br /><b>DevOps</b></a><br /><sub><a href="#devops-beginner">Beginner :baby:</a></sub><br><sub><a href="#devops-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#jenkins"><img src="images/jenkins.png" width="80px;" height="85px;" alt="Jenkins"/><br /><b>Jenkins</b></a><br /><sub><a href="#jenkins-beginner">Beginner :baby:</a></sub><br><sub><a href="#jenkins-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#git"><img src="images/git.png" width="110px;" height="75px;" alt="Git"/><br /><b>Git</b></a><br /><sub><a href="#git-beginner">Beginner :baby:</a></sub><br><sub><a href="#git-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#ansible"><img src="images/ansible.png" width="65px;" height="75px;" alt="Ansible"/><br /><b>Ansible</b></a><br /><sub><a href="#ansible-beginner">Beginner :baby:</a></sub><br><sub><a href="#ansible-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#aws"><img src="images/aws.png" width="110px;" height="75px;" alt="AWS"/><br /><b>AWS</b></a><br /><sub><a href="#aws-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#Network"><img src="images/network.png" width="80x;" height="75px;" alt="Network"/><br /><b>Network</b></a><br /><sub><a href="#network-beginner">Beginner :baby:</a></sub><br><sub><a href="#network-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#linux"><img src="images/linux.png" width="75x;" height="75px;" alt="Linux"/><br /><b>Linux</b></a><br /><sub><a href="#linux-beginner">Beginner :baby:</a></sub><br><sub><a href="#linux-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#ansible"><img src="images/ansible.png" width="75px;" height="75px;" alt="Ansible"/><br /><b>Ansible</b></a><br /><sub><a href="#ansible-beginner">Beginner :baby:</a></sub><br><sub><a href="#ansible-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#terraform"><img src="images/terraform.png" width="75px;" height="75px;" alt="Terraform"/><br /><b>Terraform</b></a><br /><sub><a href="#terraform-beginner">Beginner :baby:</a></sub><br><sub><a href="#terraform-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#docker"><img src="images/docker.png" width="75px;" height="75px;" alt="Docker"/><br /><b>Docker</b></a><br /><sub><a href="#docker-beginner">Beginner :baby:</a></sub><br><sub><a href="#docker-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#docker"><img src="images/docker.png" width="75px;" height="75px;" alt="Docker"/><br /><b>Docker</b></a><br /><sub><a href="#docker-beginner">Beginner :baby:</a></sub><br><sub></td>
   </tr>
   <tr>
-    <td align="center"><a href="#coding"><img src="images/coding.png" width="75px;" height="75px;" alt="coding"/><br /><b>Coding</b></a><br /><sub><a href="#coding-beginner">Beginner :baby:</a></sub><br><sub><a href="#coding-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#kubernetes"><img src="images/kubernetes.png" width="75px;" height="75px;" alt="kubernetes"/><br /><b>Kubernetes</b></a><br /><sub><a href="#kubernetes-beginner">Beginner :baby:</a></sub><br></td>
     <td align="center"><a href="#python"><img src="images/python.png" width="80px;" height="75px;" alt="Python"/><br /><b>Python</b></a><br /><sub><a href="#python-beginner">Beginner :baby:</a></sub><br><sub><a href="#python-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#go"><img src="images/go.png" width="80px;" height="75px;" alt="Go"/><br /><b>Go</b></a><br /><sub><a href="#go-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#shell-scripting"><img src="images/bash.png" width="70px;" height="75px;" alt="Bash"/><br /><b>Shell Scripting</b></a><br /><sub><a href="#shell-scripting-beginner">Beginner :baby:</a></sub><br><sub><a href="#shell-scripting-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#kubernetes"><img src="images/kubernetes.png" width="75px;" height="75px;" alt="kubernetes"/><br /><b>Kubernetes</b></a><br /><sub><a href="#kubernetes-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#prometheus"><img src="images/prometheus.png" width="75px;" height="75px;" alt="Prometheus"/><br /><b>Prometheus</b></a><br /><sub><a href="#prometheus-beginner">Beginner :baby:</a></sub><br><sub><a href="#prometheus-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#prometheus"><img src="images/prometheus.png" width="75px;" height="75px;" alt="Prometheus"/><br /><b>Prometheus</b></a><br /><sub><a href="#prometheus-beginner">Beginner :baby:</a></sub><br></td>
+    <td align="center"><a href="#git"><img src="images/git.png" width="75px;" height="75px;" alt="Git"/><br /><b>Git</b></a><br /><sub><a href="#git-beginner">Beginner :baby:</a></sub><br><sub><a href="#git-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#go"><img src="images/go.png" width="75px;" height="75px;" alt="Go"/><br /><b>Go</b></a><br /><sub><a href="#go-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#mongo"><img src="images/mongo.png" width="75px;" height="75px;" alt="Mongo"/><br /><b>Mongo</b></a><br /><sub><a href="#mongo-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#sql"><img src="images/sql.png" width="75px;" height="75px;" alt="sql"/><br /><b>SQL</b></a><br /><sub><a href="#sql-beginner">Beginner :baby:</a></sub><br><sub><a href="#sql-advanced">Advanced :star:</a></sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="#cloud"><img src="images/cloud.png" width="110px;" height="75px;" alt="Cloud"/><br /><b>Cloud</b></a><br /><sub><a href="#cloud-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#aws"><img src="images/aws.png" width="110px;" height="75px;" alt="AWS"/><br /><b>AWS</b></a><br /><sub><a href="#aws-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#azure"><img src="images/azure.png" width="80px;" height="75px;" alt="azure"/><br /><b>Azure</b></a><br /><sub><a href="#azure-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#gcp"><img src="images/gcp.png" width="75px;" height="75px;" alt="gcp"/><br /><b>Google Cloud Platform</b></a><br /><sub><a href="#gcp-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#openstack"><img src="images/openstack.png" width="75px;" height="75px;" alt="openstack"/><br /><b>OpenStack</b></a><br /><sub><a href="#openstack-beginner">Beginner :baby:</a></sub><br><sub><a href="#openstack-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#security"><img src="images/security.png" width="75px;" height="75px;" alt="security"/><br /><b>Security</b></a><br /><sub><a href="#security-beginner">Beginner :baby:</a></sub><br><sub><a href="#security-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#puppet"><img src="images/puppet.png" width="75px;" height="75px;" alt="puppet"/><br /><b>Puppet</b></a><br /><sub><a href="#puppet-beginner">Beginner :baby:</a></sub><br><sub><a href="#puppet-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#openshift"><img src="images/openshift.png" width="75px;" height="75px;" alt="OpenShift"/><br /><b>OpenShift</b></a><br /><sub><a href="#openshift-beginner">Beginner :baby:</a></sub><br><sub></td>
-  </tr>
-  <tr>
-    <td align="center"><a href="#monitoring"><img src="images/monitoring.png" width="75px;" height="75px;" alt="Monitoring"/><br /><b>Monitoring</b></a><br /><sub><a href="#monitoring-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#general"><img src="images/general.png" width="110px;" height="75px;" alt="General"/><br /><b>General</b></a></td>
-    <td align="center"><a href="#scenarios"><img src="images/scenarios.png" width="110px;" height="75px;" alt="Scenarios"/><br /><b>Scenarios</b></a></td>
+    <td align="center"><a href="#shell-scripting"><img src="images/bash.png" width="75px;" height="75px;" alt="Bash"/><br /><b>Shell Scripting</b></a><br /><sub><a href="#shell-scripting-beginner">Beginner :baby:</a></sub><br><sub><a href="#shell-scripting-advanced">Advanced :star:</a></sub></td>
   </tr>
 </table>
 </center>
@@ -60,44 +44,16 @@
 <!-- prettier-ignore-end -->
 <!-- ALL-TOPICS-LIST:END -->
 
+
 ## DevOps
 
 <a name="devops-beginner"></a>
 #### :baby: Beginner
 
 <details>
-<summary>What is DevOps?</summary><br><b>
-
-There are many good answers to this question. I like Amazon's description of DevOps:
-
-"DevOps is the combination of cultural philosophies, practices, and tools that increases an organization’s ability to deliver applications and services at high velocity: evolving and improving products at a faster pace than organizations using traditional software development and infrastructure management processes. This speed enables organizations to better serve their customers and compete more effectively in the market."
-
-You can find more details here: https://aws.amazon.com/devops/what-is-devops
-</b></details>
-
-<details>
-<summary>What are the benefits of DevOps? What it can help us to achieve?</summary><br><b>
-
-You should mention some or all of the following:
-
-  * Collaboration
-  * Improved delivery
-  * Security
-  * Speed
-  * Scale
-  * Reliability
-
-Detailed answer can be found here: https://aws.amazon.com/devops/what-is-devops 
-</b></details>
-
-<details>
-<summary>What are the anti-patterns of DevOps?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is Continuous Integration?</summary><br><b>
 
-A development practice where developers integrate code into a shared repository frequently. It can range from a couple of changes every day or a week to a couple of changes in one hour in larger scales.
+A development practice where developers integrate code into a shared repository frequently. It can range from a couple of changes every day or week to a couple of changes in one hour in larger scales.
 
 Each piece of code (change/patch) is verified, to make the change is safe to merge. Today, it's a common practice to test the change using an automated build that makes sure the code can integrated. It can be one build which runs several tests in different levels (unit, functional, etc.) or several separate builds that all or some has to pass in order for the change to be merged into the repository.
 </b></details>
@@ -111,7 +67,15 @@ Each piece of code (change/patch) is verified, to make the change is safe to mer
 </b></details>
 
 <details>
-<summary>What CI/CD best practices are you familiar with? Or what do you consider as CI/CD best practice?</summary><br><b>
+<summary>What DevOps helps us to achieve?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What do you consider as best practices for CI/CD?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What are the anti-patterns of DevOps?</summary><br><b>
 </b></details>
 
 <details>
@@ -120,8 +84,8 @@ Each piece of code (change/patch) is verified, to make the change is safe to mer
   * CI/CD
   * Provisioning infrastructure
   * Configuration Management
-  * Monitoring & alerting
-  * Logging
+  * Monitoring & alerting - Prometheus, DataDog, Sensu, Grafana
+  * Logging - ELK (Elastic Search, Logstash, Kibana), EFK (Elastic Search, Fluentd, Kibana)
   * Code review
   * Code coverage
   * Tests</summary><br><b>
@@ -138,10 +102,30 @@ Each piece of code (change/patch) is verified, to make the change is safe to mer
 <details>
 <summary>What are you taking into consideration when choosing a tool/technology?</summary><br><b>
 
-In your answer you can mention one or more of the following:
+You may use one or all of the following:
   * mature vs. cutting edge
   * community size
   * architecture aspects - agent vs. agentless, master vs. masterless, etc.
+</b></details>
+
+<details>
+<summary>What is the difference between SQL and NoSQL?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What the difference between VPN and VPS?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is the difference between SSH and SSL?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What scripting language are you familiar with? why specifically this one?</summary><br><b>
+</b></details>
+
+<details>
+<summary>How long do you think it would take you to learn another language?</summary><br><b>
 </b></details>
 
 <details>
@@ -157,7 +141,7 @@ which follows the immutable infrastructure paradigm.
 </b></details>
 
 <details>
-<summary>What ways are you familiar with to deliver a software? What are the advantages and disadvantages of each method?</summary><br><b>
+<summary>What ways are you familiar with to deliver a software?</summary><br><b>
 
   * Archive - collect all your app files into one archive (e.g. tar) and deliver it to the user.
   * Package - depends on the OS, you can use your OS package format (e.g. in RHEL/Fefodra it's RPM) to deliver your software with a way to install, uninstall and update it using the standard packager commands
@@ -170,9 +154,6 @@ which follows the immutable infrastructure paradigm.
 
 <details>
 <summary>Explain stateless vs. stateful</summary><br><b>
-
-Stateless applications don't store any data in the host which makes it ideal for horizontal scaling and microservices.
-Stateful applications depend on the storage to save state and data, typically databases are stateful applications.
 </b></details>
 
 <details>
@@ -184,37 +165,12 @@ Stateful applications depend on the storage to save state and data, typically da
 </b></details>
 
 <details>
-<summary>Explain "Open Source"</summary><br><b>
-</b></details>
-
-##### SRE
-
-<details>
-<summary>Compare SRE to DevOps</summary><br><b>
+<summary>Explain monitoring. What is it? Why it's important?</summary><br><b>
 </b></details>
 
 <details>
-<summary>What SRE team is responsible for?</summary><br><b>
-
-One can argue whether it's per company definition or a global one but at least according to a large companies, like Google for example, the SRE team is responsible for availability, latency, performance, efficiency, change management, monitoring, emergency response, and capacity planning of their services
+<summary>What monitoring methods are you familiar with?</summary><br><b>
 </b></details>
-
-<details>
-<summary>What is an error budget?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What are MTTF (mean time to failure) and MTTR (mean time to repair)? What these metrics help us to evaluate?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is a post-mortem meeting? Why is it important?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is "infrastructure as code"? What implementation of IAC are you familiar with?</summary><br><b>
-</b></details>
-
 
 <a name="devops-advanced"></a>
 #### :star: Advanced
@@ -228,7 +184,15 @@ One can argue whether it's per company definition or a global one but at least a
 </b></details>
 
 <details>
-<summary>How do you measure your CI/CD quality? Are there any metrics you are using for measuring the quality?</summary><br><b>
+<summary>How do you manage dependencies?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Explain what are design patterns. Which design patterns are you familiar with?</summary><br><b>
+</b></details>
+
+<details>
+<summary>How do you measure your CI/CD quality? Are there any metrics you are using?</summary><br><b>
 </b></details>
 
 <details>
@@ -242,7 +206,7 @@ This situation might lead to bugs which hard to identify and reproduce.
 </b></details>
 
 <details>
-<summary>How to deal with a configuration drift?</summary><br><b>
+<summary>How to deal with configuration drift?</summary><br><b>
 </b></details>
 
 <details>
@@ -252,12 +216,12 @@ Note: cross-dependency is when you have two or more changes to separate projects
 </b></details>
 
 <details>
-<summary>Have you contributed to an open source project? Tell me about this experience</summary><br><b>
+<summary>In what scenarios would you prefer to use SQL?</summary><br><b>
+
+  * Homogeneous data, no changes anticipated
+  * ACID compliance is important
 </b></details>
 
-<details>
-<summary>When you publish a project, you usually publish it with a license. What types of licenses are you familiar with and which one do you prefer to use?</summary><br><b>
-</b></details>
 
 ## Jenkins
 
@@ -269,7 +233,7 @@ Note: cross-dependency is when you have two or more changes to separate projects
 </b></details>
 
 <details>
-<summary>What are the advantages of Jenkins over its competitors? Can you compare it to one of the following systems?
+<summary>What are the advantages of Jenkins over its competitors? Can you compare it to one of the following systems?:
 
   * Travis
   * Bamboo
@@ -296,11 +260,11 @@ Note: cross-dependency is when you have two or more changes to separate projects
 </b></details>
 
 <details>
-<summary>What type of jobs are there? Which types have you used?</summary><br><b>
+<summary>What type of jobs are there? Which types have you used and why?</summary><br><b>
 </b></details>
 
 <details>
-<summary>How did you report build results to users? What ways are you familiar with for reporting results?</summary><br><b>
+<summary>How did you report build results to users? What ways are you familiar with?</summary><br><b>
 </b></details>
 
 <details>
@@ -327,6 +291,10 @@ Note: cross-dependency is when you have two or more changes to separate projects
 </b></details>
 
 <details>
+<summary>Do you have experience with developing a Jenkins plugin? Can you describe this experience?</summary><br><b>
+</b></details>
+
+<details>
 <summary>If you are managing a dozen of jobs, you can probably use the Jenkins UI. How do you manage the creation and deletion of hundreds of jobs every week/month?</summary><br><b>
 </b></details>
 
@@ -341,41 +309,9 @@ Note: cross-dependency is when you have two or more changes to separate projects
 <summary>How would you implement an option of a starting a build from a certain stage and not from the beginning?<summary><br><b>
 </b></details>
 
-##### Jenkins Dev
-
-<details>
-<summary>Do you have experience with developing a Jenkins plugin? Can you describe this experience?</summary><br><b>
-</b></details>
-
 <details>
 <summary>Have you written Jenkins scripts? If yes, what for and how they work?</summary><br><b>
 </b></details>
-
-## Cloud 
-
-<a name="cloud-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>What are the advantages of cloud computing? Mention at least 3 advantages</summary><br><b>
-</b></details>
-
-<details>
-<summary>What types of Cloud Computing are there?</summary><br><b>
-
-IAAS
-PAAS
-SAAS
-</b></details>
-
-<details>
-<summary>Explain each of the following Cloud Computing Deployments:
-
-  * Public
-  * Hybrid
-  * Private</summary><br><b>
-</b></details>
-
 
 ## AWS
 
@@ -390,15 +326,14 @@ SAAS
   * Availability zone
   * Region
   * Edge location</summary><br><b>
-AWS regions are data centers hosted across different geographical locations worldwide, each region is completely independent of one another. 
-Within each region,There are multiple isolated locations known as Availability Zones. Multiple availability zones insure high availability in case one of them goes down.
+</b>
+<b>
+AWS regions are data centers hosted across different geographical locations worldwide, each region is completely independant from one another. 
+Within each region,There are multiple isolatated locations known as Availability Zones. Multiple availability zones insure high availability in case one of them goes down.
 
 Edge locations are basically content delivery network which caches data and insures lower latency and faster delivery to the users in any location. They are located in major cities in the world.
-</b></details>
-
-<details>
-<summary>What is IAM?</summary><br><b>
-</b></details>
+</b>
+</details>
 
 ##### S3
  
@@ -406,23 +341,23 @@ Edge locations are basically content delivery network which caches data and insu
 <summary>Explain what is S3 and what is it used for</summary><br>
 <b>
 S3 stands for 3 S, Simple Storage Service.
-S3 is a object storage service which is fast, scalable and durable. S3 enables customers to upload, download or store any file or object that is up to 5 TB in size. While having a maximum size of 5 GB per file (multipart upload if more than 5 GB in size).
+S3 is a object storage service which is fast, scalable and durable. S3 enables customers to upload, download or store any file or object that is up to 5 TB in size. while having a maximum size of 5 GB per file (multipart upload if more than 5 GB in size).
 </b>
 </details>
 
 <details>
 <summary>What is a bucket?</summary><br><b>
-An S3 bucket is a resource which is similar to folders in a file system and allows storing objects, which consist of data and its  meta data.
+An S3 bucket is a resource which is similar to folders in a filesystem and allows storing objects, which consist of data and its  metadata.
 </b></details>
 
 <details>
-<summary>True or False? A bucket name must be globally unique</summary><br><b>
+<summary>True or False? a bucket name must be globally unique</summary><br><b>
 True
 </b></details>
 
 <details>
 <summary>What objects in S3 consists of?
-  * Another way to ask it: explain key, value, version id and meta data in context of objects</summary><br><b>
+  * Another way to ask it: explain key, value, version id and metadata in context of objects</summary><br><b>
 </b></details>
 
 <details>
@@ -430,55 +365,11 @@ True
 </b></details>
 
 <details>
-<summary>Can you host dynamic websites on S3?. What about static websites?</summary><br><b>
+<summary>Can you host dynamic websites on s3? what about static websites?</summary><br><b>
 </b></details>
 
 <details>
 <summary>What security measures have you taken in context of S3?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is a storage class? What storage classes are you familiar with?</summary><br><b>
-</b></details>
-
-##### EC2
-
-<details>
-<summary>What is EC2? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What EC2 pricing models are there?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to increase RAM for a given EC2 instance?</summary><br><b>
-
-Stop the instance, the type of the instance to match the desired RAM and start the instance.
-</b></details>
-
-<details>
-<summary>What is an AMI?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How many storage options are there for EC2 Instances?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What happens when an EC2 instance is stopped or terminated?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What are Security Groups?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to migrate an instance to another availability zone?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What are spot instances?</summary><br><b>
 </b></details>
 
 ##### CloudFront
@@ -499,68 +390,27 @@ Stop the instance, the type of the instance to match the desired RAM and start t
 </b></details>
 
 <details>
-<summary>True or False?. Objects are cached for the life of TTL</summary><br><b>
+<summary>True or False? objects are cached for the life of TTL</summary><br><b>
 </b></details>
 
-##### Load Balancers
+
+##### EC2
 
 <details>
-<summary>What types of load balancers are supported in EC2 and what are they used for?</summary><br><b>
-
-  * Application LB - layer 7 traffic
-  * Network LB - ultra-high performances or static IP address
-  * Classic LB - low costs, good for test or dev environments
-</b></details>
-
-#### Databases
-
-<details>
-<summary>What is RDS?</summary><br><b>
+<summary>What type of instances have you created?</summary><br><b>
 </b></details>
 
 <details>
-<summary>What are some features or benefits of using RDS?</summary><br><b>
+<summary>How to increase RAM for a given EC2 instance?</summary><br><b>
 
-1. Multi AZ - great for Disaster Recovery
-2. Read Replicas - for better performances
+Stop the instance, the type of the instance to match the desired RAM and start the instance.
 </b></details>
 
-<details>
-<summary>What is EBS?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is VPC?</summary><br><b>
-</b></details>
 
 ## Network
 
 <a name="network-beginner"></a>
 #### :baby: Beginner
-
-<details>
-<summary>What is Ethernet?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is a MAC address? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>When this MAC address is used?: ff:ff:ff:ff:ff:ff</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is an IP address?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain subnet mask and given an example</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is a private IP address? What do we need it for?</summary><br><b>
-</b></details>
 
 <details>
 <summary>Explain the OSI model. What layers there are? What each layer is responsible for?</summary><br><b>
@@ -575,23 +425,11 @@ Physical: the electrical and physical spec the data connection (Bits are here)
 </b></details>
 
 <details>
-<summary>For each of the following determine to which OSI layer it belongs:
-
-  * Error correction
-  * Packets routing
-  * Cables and electrical signals
-  * MAC address
-  * IP address
-  * Sessions between applications
-  * 3 way handshake</summary><br><b>
-</b></details>
-
-<details>
 <summary>What delivery schemes are you familiar with?</summary><br><b>
 
-Unitcast: One to one communication where there is one sender and one receiver.
+Unitcast: One to one communication where there is one sender and one reciever.
 
-Broadcast: Sending a message to everyone in the network. The address ff:ff:ff:ff:ff:ff is used for broadcasting.
+Broadcast: Sending a message to everone in the network. The address ff:ff:ff:ff:ff:ff is used for broadcasting.
            Two common protocols which use broadcast are ARP and DHCP.
 
 Multicast: Sending a message to a group of subscribers. It can be one-to-many or many-to-many.
@@ -608,17 +446,13 @@ CSMA/CD algorithm:
 1. Before sending a frame, it checks whether another host already transmitting a frame.
 2. If no one transmitting, it starts transmitting the frame.
 3. If two hosts transmitted at the same time, we have a collision.
-4. Both hosts stop sending the frame and they send to everyone a 'jam signal' notifying everyone that a collision occurred
+4. Both hosts stop sending the frame and they send to everyone a 'jam signal' notifying everyone that a collision occured
 5. They are waiting for a random time before sending again
-6. Once each host waited for a random time, they try to send the frame again and so the
+6. Once each host waited for a raondom time, they try to send the frame again and so the
 </b></details>
 
 <details>
-<summary>Describe the following network devices and the difference between them:
-
-  * router
-  * switch
-  * hub</summary><br><b>
+<summary>Describe the following network devices and the difference between them: router, switch and hub</summary><br><b>
 </b></details>
 
 <details>
@@ -626,29 +460,11 @@ CSMA/CD algorithm:
 </b></details>
 
 <details>
-<summary>What is a proxy? How it works? What do we need it for?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is the difference between TCP and UDP?</summary><br><b>
-	
-TCP establishes a connection between the client and the server to guarantee the order of the packages, on the other hand, UDP does not establish a connection between client and server and doesn't handle package order. This makes UDP more lightweight than TCP and a perfect candidate for streaming services.
-</b></details>
-
-<details>
-<summary>Explain "default gateway"</summary><br><b>
-</b></details>
-
-<details>
-<summary>How TCP works? What is the 3 way handshake?</summary><br><b>
 </b></details>
 
 <details>
 <summary>What is ARP? How it works?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is TTL?</summary><br><b>
 </b></details>
 
 <details>
@@ -676,15 +492,11 @@ TCP establishes a connection between the client and the server to guarantee the 
 </b></details>
 
 <details>
-<summary>True or False?. Ping is using UDP because it doesn't care about reliable connection</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is SDN?</summary><br><b>
 </b></details>
 
 <details>
-<summary>What is ICMP? What is it used for?</summary><br><b>
+<summary>What is ICMP?</summary><br><b>
 </b></details>
 
 <details>
@@ -707,19 +519,7 @@ TCP establishes a connection between the client and the server to guarantee the 
 </b></details>
 
 <details>
-<summary>What overlay (tunnel) protocols are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is GRE? How it works?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is VXLAN? How it works?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is SNAT?</summary><br><b>
 </b></details>
 
 <details>
@@ -727,11 +527,7 @@ TCP establishes a connection between the client and the server to guarantee the 
 </b></details>
 
 <details>
-<summary>Explain Spine & Leaf</summary><br><b>
-</b></details>
-
-<details>
-<summary>Using Hamming code, what would be the code word for the following data word 100111010001101?</summary><br><b>
+<summary>Using Hammind code, what would be the code word for the following data word 100111010001101?</summary><br><b>
 
 00110011110100011101
 </b></details>
@@ -753,15 +549,9 @@ TCP establishes a connection between the client and the server to guarantee the 
   * rmdir (can you achieve the same result by using <code>rm</code>?)
   * grep
   * wc
-  * curl
   * touch
   * man
-  * nslookup or dig
   * df</summary><br><b>
-</b></details>
-
-<details>
-<summary>Running the command <code>df</code> you get "command not found". What could be wrong and how to fix it?</summary><br><b>
 </b></details>
 
 <details>
@@ -781,18 +571,12 @@ The tasks are stored in a cron file.
 
 <details>
 <summary>Have you scheduled tasks in the past? What kind of tasks?</summary><br><b>
-
-Normally you will schedule batch jobs.
-
 </b></details>
 
 ##### Permissions
 
 <details>
 <summary>How to change the permissions of a file?</summary><br><b>
-
-Using the `chmod` command.
-
 </b></details>
 
 <details>
@@ -812,17 +596,11 @@ Using the `chmod` command.
 </b></details>
 
 <details>
-<summary>You try to delete a file but it fails. Name at least three different reason as to why it could happen</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is systemd?</summary><br><b>
+<summary>How to add a new user to the system without providing him the ability to log-in into the system?</summary><br><b>
 </b></details>
 
 <details>
 <summary>On a system which uses systemd, how would display the logs?</summary>
-
-<code>journalctl</code>
 </b></details>
 
 ##### Debugging
@@ -831,18 +609,16 @@ Using the `chmod` command.
 <summary>What are you using for troubleshooting and debugging <b>network</b> issues?</summary><br><b>
 
 <code>dstat -t</code> is great for identifying network and disk issues.
-<code>netstat -tnlaup</code> can be used to see which processes are running on which ports.
-<code>lsof -i -P</code> can be used for the same purpose as netstat.
-<code>ngrep -d any metafilter</code> for matching regex against payloads of packets.
-<code>tcpdump</code> for capturing packets
-<code>wireshark</code> same concept as tcpdump but with GUI (optional).
 </b></details>
 
 <details>
-<summary>What are you using for troubleshooting and debugging <b>disk & file system</b> issues?</summary><br><b>
+<summary>What are you using for troubleshooting and debugging <b>disk</b> issues?</summary><br><b>
 
 <code>dstat -t</code> is great for identifying network and disk issues.
-<code>opensnoop</code> can be used to see which files are being opened on the system (in real time).
+</b></details>
+
+<details>
+<summary>What are you using for troubleshooting and debugging <b>networking</b> issues?</summary><br><b>
 </b></details>
 
 <details>
@@ -852,23 +628,10 @@ Using the `chmod` command.
 </b></details>
 
 <details>
-<summary>What are you using for debugging CPU related issues?</summary><br><b>
-
-<code>top</code> will show you how much CPU percentage each process consumes
-<code>perf</code> is a great choice for sampling profiler and in general, figuring out what your CPU cycles are "wasted" on
-<code>flamegraphs</code> is great for CPU consumption visualization (http://www.brendangregg.com/flamegraphs.html)
-</b></details>
-
-<details>
 <summary>You get a call saying "my system is slow" - how would you deal with it?</summary><br><b>
 
 1. Check with <code>top</code> if anything consumes your CPU or RAM.
 2. Run <code>dstat -t</code> to check if it's related to disk or network.
-3. Check I/O stats with <code>iostat</code>
-</b></details>
-
-<details>
-<summary>How to debug binaries?</summary><br><b>
 </b></details>
 
 <details>
@@ -877,14 +640,6 @@ Using the `chmod` command.
 
 <details>
 <summary>What is KVM?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the difference between SSH and SSL?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is SSH port forwarding?</summary><br><b>
 </b></details>
 
 <details>
@@ -925,25 +680,17 @@ I consider this as a good blog post to read more about it: https://shapeshed.com
 </b></details>
 
 <details>
-<summary>What is the difference between a soft link and hard link?</summary><br><b>
+<summary>What is the different between a soft link and hard link?</summary><br><b>
 
-Hard link is the same file, using the same inode.
-Soft link is a shortcut to another file, using a different inode.
+hard link is the same file, using the same inode.
+soft link is a shortcut to another file, using a different inode.
 
-Soft links can be created between different file systems while.
-Hard link can be created only within the same file system.
-</b></details>
-
-<details>
-<summary>What happens when you delete the original file in case of soft link and hard link?</summary><br><b>
+soft links can be created between different file systems while
+hard link can be created only within the same file system.
 </b></details>
 
 <details>
 <summary>What is a swap partition? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>You are trying to create a new file but you get "File system is full". You check with df for free space and you see you used only 20% of the space. What could be the problem?</summary><br><b>
 </b></details>
 
 <details>
@@ -956,10 +703,6 @@ Hard link can be created only within the same file system.
   * PV
   * VG
   * LV</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is NFS? What is it used for?</summary><br><b>
 </b></details>
 
 <details>
@@ -987,10 +730,6 @@ Hard link can be created only within the same file system.
   * /usr/local
 </b></details>
 
-<details>
-<summary>What is chroot?</summary><br><b>
-</b></details>
-
 ##### Processes
 
 <details>
@@ -1002,7 +741,14 @@ execution or run forever
 </b></details>
 
 <details>
-<summary>How can you find how much memory a specific process consumes?</summary><br><b>
+<summary>Are you familiar with the following process monitoring tools and commands?:
+
+  * top
+  * ps
+  * htop
+  * atop
+  * lsof
+Can you explain when are you using each one?</summary><br><b>
 </b></details>
 
 <details>
@@ -1021,10 +767,6 @@ SIGHUP - common usage is for reloading configuration
 SIGKILL - a signal which cannot caught or ignored
 
 To view all available signals run `kill -l`
-</b></details>
-
-<details>
-<summary>What is a trap?</summary><br><b>
 </b></details>
 
 <details>
@@ -1103,7 +845,7 @@ This is a great article on the topic: https://www.computerhope.com/jargon/f/file
 <details>
 <summary>What's an inode?</summary><br><b>
 
-For each file (and directory) in Linux there is an inode, a data structure which stores meta data
+For each file (and directory) in Linux there is an inode, a data structure which stores metadata
 related to the file like its size, owner, permissions, etc.
 </b></details>
 
@@ -1113,10 +855,6 @@ related to the file like its size, owner, permissions, etc.
 
 <details>
 <summary>What is NTP? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Kernel OOM</summary><br><b>
 </b></details>
 
 <details>
@@ -1138,39 +876,14 @@ related to the file like its size, owner, permissions, etc.
 ##### Network
 
 <details>
-<summary>What is a network namespace? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
 <summary>How can you turn your Linux server into a router?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is a virtual IP? In what situation would you use it?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Which port is used in each of the following protocols?:
-
-  * SSH
-  * HTTP
-  * DNS
-  * HTTPS</summary><br><b>
 </b></details>
 
 <details>
 <summary>What is the routing table? How do you view it?</summary><br><b>
 </b></details>
 
-<details>
-<summary>What are packet sniffers? Have you used one in the past? If yes, which packet sniffers have you used and for what purpose?</summary><br><b>
-</b></details>
-
 ##### DNS
-
-<details>
-<summary>What is DNS? Why do we need it?</summary><br><b>
-</b></details>
 
 <details>
 <summary>What the file <code>/etc/resolv.conf</code> is used for? What does it include?</summary><br><b>
@@ -1204,44 +917,11 @@ While an A record points a domain name to an IP address, a PTR record does the o
 <summary>RPM: explain the spec format(what it should and can include)</summary><br><b>
 </b></details>
 
-<details>
-<summary>How do you list the content of a package without actually installing it?</summary><br><b>
-</b></details>
-
-##### Applications and Services
-
-<details>
-<summary>What is a load balancer?</summary><br><b> 
-</b></details>
-
-<details>
-<summary>What load balancer algorithms are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is a proxy?</summary><br><b> 
-</b></details>
-
-<details>
-<summary>What is a reverse proxy?</summary><br><b> 
-</b></details>
-
-<details>
-<summary>What can you find in /etc/services</summary><br><b>
-</b></details>
-
-<details>
-<summary>You run <code>ssh 127.0.0.1</code> but it fails with "connection refused". What could be the problem?</summary><br><b>
-
-1. SSH server is not installed
-2. SSH server is not running
-</b></details>
-
 <a name="linux-advanced"></a>
 #### :star: Advanced
 
 <details>
-<summary>What happens when you execute <code>ls</code>?. Provide a detailed answer</summary><br><b>
+<summary>What happens when you execute <code>ls</code>? provide a detailed answer</summary><br><b>
 </b></details>
 
 <details>
@@ -1249,7 +929,7 @@ While an A record points a domain name to an IP address, a PTR record does the o
 </b></details>
 
 <details>
-<summary>What does the following block do?:
+<summary>What's happening in the following code?:
 
 ```
 open("/my/file") = 5
@@ -1257,11 +937,7 @@ read(5, "file content")
 ```
 </summary><br><b>
 
-These system calls are reading the file <code>/my/file</code> and 5 is the file descriptor number.
-</b></details>
-
-<details>
-<summary>What is the difference between a process and a thread?</summary><br><b>
+those are system calls for reading the file <code>/my/file</code> and 5 is the file descriptor number.
 </b></details>
 
 ##### Network
@@ -1276,10 +952,6 @@ These system calls are reading the file <code>/my/file</code> and 5 is the file 
 
 <details>
 <summary>What is network bonding? What types are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to link two separate network namespaces so you can ping an interface on one namespace from the second one?</summary><br><b>
 </b></details>
 
 <details>
@@ -1318,10 +990,6 @@ There are a couple of ways to do that:
 This is a good article about the topic: https://ops.tips/blog/how-linux-creates-sockets
 </b></details>
 
-<details>
-<summary>You executed a script and while still running, it got accidentally removed. Is it possible to restore the script while it's still running?</summary><br><b>
-</b></details>
-
 
 ## Ansible
 
@@ -1348,7 +1016,7 @@ Role – Ansible roles allows you to group resources based on certain functional
 </b></details>
 
 <details>
-<summary>Which Ansible best practices are you familiar with?. Name at least three</summary><br><b>
+<summary>Which Ansible best practices are you familiar with? name at least three</summary><br><b>
 </b></details>
 
 <details>
@@ -1443,7 +1111,7 @@ When given a written code, always inspect it thoroughly. If your answer is “th
   I'm <HOSTNAME> and my operating system is <OS>
   ```
 
-  Replace <HOSTNAME> and  <OS> with the actual data for the specific host you are running on
+  replace <HOSTNAME> and  <OS> with the actual data for the specific host you are running on
 
 The playbook to deploy the system_info file
 
@@ -1559,7 +1227,7 @@ CloudFormation if at all.
 The benefits of Terraform over the other tools:
 
   * It follows the immutable infrastructure approach which has benefits like avoiding a configuration drift over time
-  * Ansible and Puppet are more procedural (you mention what to execute in each step) and Terraform is declarative since you describe the overall desired state and not per resource or task. You can give the example of going from 1 to 2 servers in each tool. In Terraform you specify 2, in Ansible and puppet you have to only provision 1 additional server so you need to explicitly make sure you provision only another one server.
+  * Ansible and Puppet are more procedural (you mention what to execute in each step) and Terraform is declartive since you describe the overall desired state and not per resource or task. You can give the example of going from 1 to 2 servers in each tool. In terrform you specify 2, in Ansible and puppet you have to only provision 1 additional server so you need to explicitly make sure you provision only another one server.
 </b></details>
 
 <details>
@@ -1625,7 +1293,7 @@ It's a resource which was successfully created but failed during provisioning. T
 <details>
 <summary>What types of variables are supported in Terraform?</summary><br><b>
 
-String
+Strimg
 Integer
 Map
 List
@@ -1661,10 +1329,6 @@ List
 #### :baby: beginner
 
 <details>
-<summary>What is Docker? What are you using it for?</summary><br><b>
-</b></details>
-
-<details>
 <summary>How containers are different from VMs?</summary><br><b>
 
 The primary difference between containers and VMs is that containers allow you to virtualize
@@ -1676,7 +1340,7 @@ run multiple machines each with its own OS.
 <summary>In which scenarios would you use containers and in which you would prefer to use VMs?</summary><br><b>
 
 You should choose VMs when:
-  * you need run an application which requires all the resources and functionalities of an OS
+  * you need run an application which requires all the resources and functionalilies of an OS
   * you need full isolation and security
 
 You should choose containers when:
@@ -1685,11 +1349,7 @@ You should choose containers when:
 </b></details>
 
 <details>
-<summary>Explain Docker architecture</summary><br><b>
-</b></details>
-
-<details>
-<summary>Describe in detail what happens when you run `docker run hello-world`?</summary><br><b>
+<summary>What happens when you run `docker run hello-world`?</summary><br><b>
 
 Docker CLI passes your request to Docker daemon.
 Docker daemon downloads the image from Docker Hub
@@ -1702,39 +1362,15 @@ Docker daemon redirects output from container to Docker CLI which redirects it t
 </b></details>
 
 <details>
-<summary>What best practices are you familiar related to working with containers?</summary><br><b>
+<summary>What do you see when you run `docker ps`?</summary><br><b>
 </b></details>
 
 <details>
-<summary>What `docker commit` does?. When will you use it?</summary><br><b>
+<summary>What `docker commit` does? when will you use it?</summary><br><b>
 </b></details>
 
 <details>
 <summary>How would you transfer data from one container into another?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What happens to data of the container when a container exists?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain what each of the following commands do:
-
-  * docker run
-  * docker rm
-  * docker ps
-  * docker build
-  * docker commit</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you remove old, non running, containers?</summary><br><b>
-</b></details>
-
-##### Dockerfile
-
-<details>
-<summary>What is Dockerfile</summary><br><b>
 </b></details>
 
 <details>
@@ -1750,7 +1386,7 @@ Docker daemon redirects output from container to Docker CLI which redirects it t
 </b></details>
 
 <details>
-<summary>What are the differences between Docker compose, Docker swarm and Kubernetes?</summary><br><b>
+<summary>What are the differences between Docker compose, Docker swarm and Kuberenets?</summary><br><b>
 </b></details>
 
 <details>
@@ -1769,26 +1405,7 @@ Swarm management which means you can create new swarms in Docker Cloud.
 </b></details>
 
 <details>
-<summary>Where Docker images are stored?</summary><br><b>
-</b></details>
-
-<details>
 <summary>Explain image layers</summary><br><b>
-</b></details>
-
-<a name="docker-advanced"></a>
-#### :star: Advanced
-
-<details>
-<summary>How do you manage persistent storage in Docker?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How can you connect from the inside of your container to the localhost of your host, where the container runs?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you copy files from Docker container to the host and vice versa?</summary><br><b>
 </b></details>
 
 ## Kubernetes
@@ -1805,11 +1422,11 @@ Swarm management which means you can create new swarms in Docker Cloud.
 </b></details>
 
 <details>
-<summary>Describe the architecture of Kubernetes</summary><br><b>
+<summary>Describe the architecture of Kuberenets</summary><br><b>
 </b></details>
 
 <details>
-<summary>How do you monitor your Kubernetes?</summary><br><b>
+<summary>How do you monitor your Kuberenets?</summary><br><b>
 </b></details>
 
 <details>
@@ -1820,86 +1437,10 @@ Swarm management which means you can create new swarms in Docker Cloud.
 <summary>What is kubconfig? What do you use it for?</summary><br><b>
 </b></details>
 
-##### Users
-
 <details>
 <summary>How do you create users? Where user information is stored?</summary><br><b>
 </b></details>
 
-<details>
-<summary>Do you know how to create a new user without using adduser/useradd command?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to add a new user to the system without providing him the ability to log-in into the system?</summary><br><b>
-
-  * adduser user_name --shell=/bin/false --no-create-home
-</b></details>
-
-<details>
-<summary>What can you do if you lost/forogt the root password?</summary><br><b>
-
-Re-install the OS IS NOT the right answer :)
-</b></details>
-
-<details>
-<summary>What is sudo? How do you set it up?</summary><br><b>
-</b></details>
-
-## Coding
-
-<a name="coding-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>What programming language do you prefer to use for DevOps related tasks? Why specifically this one?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is Object Oriented Programming? Why is it important?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain recursion</summary<br><b>
-</b></details>
-
-<details>
-<summary>Explain what are design patterns and describe three of them in detail</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain big O notation</summary><br><b>
-</b></details>
-
-##### Code Review
-
-<details>
-<summary>What are your code-review best practices?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Do you agree/disagree with each of the following statements and why?:
-
-  * The commit message is not important. When reviewing a change/patch one should focus on the actual change</summary><br><b>
-  * You shouldn't test your code before submitting it. This is what CI/CD exists for.
-</b></details>
-
-##### Strings
-
-<details>
-<summary>In any language you want, write a function to determine if a given string is a palindrome</summary><br><b>
-</b></details>
-
-<details>
-<summary>In any language you want, write a function to determine if two strings are Anagrams </summary><br><b>
-</b></details>
-
-<a name="coding-advanced"></a>
-#### :star: Advanced
-
-<details>
-<summary>Name 3 design patterns. Do you know how to implement (= provide an example) these design pattern in any language you'll choose?</summary><br><b>
-</b></details>
 
 ## Python
 
@@ -1907,24 +1448,8 @@ Re-install the OS IS NOT the right answer :)
 #### :baby: Beginner
 
 <details>
-<summary>What are some characteristics of the Python programming language?</summary><br><b>
-
-```
-1. It is a high level general purpose programming language created in 1991 by Guido Van Rosum.
-2. The language is interpreted, being the CPython (Written in C) the most used/maintained implementation.
-3. It is strongly typed. The typing discipline is duck typing and gradual.
-4. Python focuses on readability and makes use of whitespaces/identation instead of brackets { }
-5. The python package manager is called PIP "pip installs packages", having more than 200.000 available packages.
-6. Python comes with pip installed and a big standard library that offers the programmer many precooked solutions.
-7. In python **Everything** is an object.
-
-There are many other characteristics but these are the main ones that every python programmer should know.
-
-```
-</b></details>
-
-<details>
-<summary>What data types supported in Python and which of them are mutable? How can you show that a certain data type is mutable?</summary><br><b>
+<summary>What data type supported in Python and which of them are mutable?
+  What function can you use to show that a certain data type is mutable?</summary><br><b>
 
 The mutable data types are:
 
@@ -1938,13 +1463,12 @@ The immutable data types are:
     String
     Bool
     Tuple
-    Frozenset
 
-You can usually use the function hash() to check an object mutability, if it is hashable it is immutable, although this does not always work as intended as user defined objects might be mutable and hashable
+The id function can be used to check if a given variable is mutable or not.
 </b></details>
 
 <details>
-<summary>What is PEP8? Give an example of 3 style guidelines</summary><br><b>
+<summary>What is PEP8? Give an example of 5 style guidelines</summary><br><b>
 
 PEP8 is a list of coding conventions and style guidelines for Python
 
@@ -1958,255 +1482,25 @@ PEP8 is a list of coding conventions and style guidelines for Python
 </b></details>
 
 <details>
-<summary>Explain inheritance and how to use it in Python</summary><br><b>
-
-```
-By definition inheritance is the mechanism where an object acts as a base of another object, retaining all its
-properties.
-
-So if Class B inherits from Class A, every characteristics from class A will be also available in class B.
-Class A would be the 'Base class' and B class would be the 'derived class'.
-
-This comes handy when you have several classes that share the same functionalities.
-
-The basic syntax is:
-
-class Base: pass
-
-class Derived(Base): pass
-
-A more forged example:
-
-class Animal:
-    def __init__(self):
-        print("and I'm alive!")
-
-    def eat(self, food):
-        print("ñom ñom ñom", food)
-
-class Human(Animal):
-    def __init__(self, name):
-        print('My name is ', name)
-        super().__init__()
-
-    def write_poem(self):
-        print('Foo bar bar foo foo bar!')
-
-class Dog(Animal):
-    def __init__(self, name):
-        print('My name is', name)
-        super().__init__()
-
-    def bark(self):
-        print('woof woof')
-
-
-michael = Human('Michael')
-michael.eat('Spam')
-michael.write_poem()
-
-bruno = Dog('Bruno')
-bruno.eat('bone')
-bruno.bark()
-
->>> My name is  Michael
->>> and I'm alive!
->>> ñom ñom ñom Spam
->>> Foo bar bar foo foo bar!
->>> My name is Bruno
->>> and I'm alive!
->>> ñom ñom ñom bone
->>> woof woof
-
-Calling super() calls the Base method, thus, calling super().__init__() we called the Animal __init__.
-
-There is a more advanced python feature called MetaClasses that aid the programmer to directly control class creation.
-
-```
-
-</b></details>
-
-<details>
-<summary> What is an error? What is an exception? What types of exceptions are you familiar with?</summary><br><b>
-
-```
-
-#  Note that you generally don't need to know the compiling process but knowing where everything comes from
-#  and giving complete answers shows that you truly know what you are talking about.
-
-Generally, every compiling process have a two steps.
-    - Analysis
-    - Code Generation.
-    
-    Analysis can be broken into:
-        1. Lexical analysis   (Tokenizes source code)
-        2. Syntactic analysis (Check whether the tokens are legal or not, tldr, if syntax is correct)
-           
-               for i in 'foo'
-                          ^
-             SyntaxError: invalid syntax
-        
-        We missed ':'
-        
-        
-        3. Semantic analysis  (Contextual analysis, legal syntax can still trigger errors, did you try to divide by 0,
-          hash a mutable object or use an undeclared function?)
-          
-                 1/0
-                ZeroDivisionError: division by zero
-        
-    These three analysis steps are the responsible for error handlings.
-    
-    The second step would be responsible for errors, mostly syntax errors, the most common error.
-    The third step would be responsible for Exceptions.
-    
-    As we have seen, Exceptions are semantic errors, there are many builtin Exceptions:
-        
-        ImportError
-        ValueError
-        KeyError
-        FileNotFoundError
-        IndentationError
-        IndexError
-        ...
-    
-    You can also have user defined Exceptions that have to inherit from the `Exception` class, directly or indirectly.
-
-    Basic example:
-        
-    class DividedBy2Error(Exception):
-        def __init__(self, message):
-            self.message = message
-    
-    
-    def division(dividend,divisor):
-        if divisor == 2:
-            raise DividedBy2Error('I dont want you to divide by 2!')
-        return dividend / divisor
-    
-    division(100, 2)
-    
-    >>> __main__.DividedBy2Error: I dont want you to divide by 2!
-
-```
-
-
-</b></details>
-
-<details>
-<summary>Explain Exception Handling and how to use it in Python</summary><br><b>
-</b></details>
-
-<details>
 <summary>Write a program which will revert a string (e.g. pizza -> azzip)</summary><br><b>
 
 ```
-Shortest way is str[::-1] but not the most efficient.
+Shortest way is str[::-1]
 
 "Classic" way:
-
-foo = ''
-
-for char in 'pizza':
-    foo = char + foo
-
->> 'azzip'   
-
 ```
-</b></details>
-
-<details>
-<summary>How to extract the unique characters from a string? for example given the input "itssssssameeeemarioooooo" the output will be "mrtisaoe"</summary><br><b>
-
-```
-x = "itssssssameeeemarioooooo"
-y = ''.join(set(x))
-```
-</b></details>
-
-<details>
-<summary>Write a function to return the sum of one or more numbers. The user will decide how many numbers to use</summary><br><b>
-
-First you ask the user for the amount of numbers that will be use. Use a while loop that runs until amount_of_numbers becomes 0 through subtracting amount_of_numbers by one each loop. In the while loop you want ask the user for a number which will be added a variable each time the loop runs.
-
-```
-def return_sum():
-	amount_of_numbers = int(input("How many numbers? "))
-	total_sum = 0
-	while amount_of_numbers != 0:
-		num = int(input("Input a number. "))
-		total_sum += num
-		amount_of_numbers -= 1
-	return total_sum
-
-```
-</b></details>
-
-<details>
-<summary>How to merge two sorted lists into one sorted list?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to merge two dictionaries?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you swap values between two variables?</summary><br><b>
-
-x, y = y, x
-</b></details>
-
-<details>
-<summary>How to check if all the elements in a given lists are unique? so [1, 2, 3] is unique but [1, 1, 2, 3] is not unique but we 1 twice</summary><br><b>
 </b></details>
 
 <details>
 <summary>What _ is used for in Python?</summary><br><b>
 
 1. Translation lookup in i18n
-2. Hold the result of the last executed expression or statement in the interactive interpreter.
+2. Hold the result of the last executed expression or statement
 3. As a general purpose "throwaway" variable name. For example: x, y, _ = get_data() (x and y are used but since we don't care about third variable, we "threw it away").
 </b></details>
 
 <details>
-<summary>How to check how much time it took to execute a certain script or block of code?</summary><br><b>
-</b></details>
-
-##### Algorithms Implementation
-
-<details>
-<summary>Can you implement "binary search" in Python?</summary><br><b>
-</b></details>
-
-##### Files
-
-<details>
 <summary>How to write to a file?</summary><br><b>
-
-```
-with open('file.txt', 'w') as file:
-    file.write("My insightful comment")
-```
-</b></details>
-
-<details>
-<summary>How to reverse a file?</summary><br><b>
-</b></details>
-
-#### Regex
-
-<details>
-<summary>How do you perform regular expressions related operations in Python? (match patterns, substitute strings, etc.)</summary><br><b>
-
-Using the re module
-</b></details>
-
-<details>
-<summary>How to substitute the string "green" with "blue"?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to find all the IP addresses in a variable? How to find them in a file?</summary><br><b>
 </b></details>
 
 <details>
@@ -2220,49 +1514,26 @@ sorted(x, key=lambda l: l[1])
 </b></details>
 
 <details>
-<summary>Can you write a function which will print all the file in a given directory? including sub-directories</summary><br><b>
-</b></details>
-
-<details>
 <summary>You have the following list: <code>[{'name': 'Mario', 'food': ['mushrooms', 'goombas']}, {'name': 'Luigi', 'food': ['mushrooms', 'turtles']}]</code>
   Extract all type of foods. Final output should be: {'mushrooms', 'goombas', 'turtles'}</summary><br><b>
 
 ```
-brothers_menu =  \
-[{'name': 'Mario', 'food': ['mushrooms', 'goombas']}, {'name': 'Luigi', 'food': ['mushrooms', 'turtles']}]
-
-# "Classic" Way
-def get_food(brothers_menu) -> set:
-    temp = []
-
-    for brother in brothers_menu:
-        for food in brother['food']:
-            temp.append(food)
-
-    return set(temp)
-
-# One liner way (Using list comprehension)
 set([food for bro in x for food in bro['food']])
 ```
-
 </b></details>
 
 <details>
-<summary>What is List Comprehension? Is it better than a typical loop? Why? Can you demonstrate how to use it?</summary><br><b>
+<summary>What is List Comprehension? Is better than a typical loop? Why?</summary><br><b>
 </b></details>
 
 <details>
 <summary>How to reverse a string?</summary><br><b>
 
-Shortest way is: <code>my_string[::-1]</code> but it doesn't mean it's the most efficient one. <br>
-Cassic way is:
-```
-def reverse_string(string):
-    temp = ""
-    for char in string:
-        temp =  char + temp
-    return temp
-```
+Shortest way is: <code>my_string[::-1]</code> but it doesn't mean it's the most efficient one.
+</b></details>
+
+<details>
+<summary>Write a function to determine if a given string is a palindrome</summary><br><b>
 </b></details>
 
 <details>
@@ -2274,39 +1545,11 @@ def reverse_string(string):
 </b></details>
 
 <details>
-<summary>Explain data serialization and how do you perform it with Python</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you handle argument parsing in Python?</summary><br><b>
-</b></details>
-
-<details>
 <summary>Explain what is GIL</summary><br><b>
 </b></details>
 
 <details>
-<summary>What is a generator? Why using generators?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain the following types of methods and how to use them:
-
-  * Static method
-  * Class method
-  * instance method</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to reverse a list?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to combine list of strings into one string with spaces between the strings</summary><br><b>
-</b></details>
-
-<details>
-<summary>What empty <code>return</code> returns?</summary><br><b>
+<summary>What is a generator? Why using generators?</summary>
 </b></details>
 
 ##### Time Complexity
@@ -2323,11 +1566,12 @@ def reverse_string(string):
 <details>
 <summary>What is the complexity for the best, worst and average cases of each of the following algorithms?:
 
-  * Quick sort
-  * Merge sort
+  * Quicksort
+  * Mergesort
   * Bucket Sort
   * Radix Sort
 </b></details>
+
 
 <a name="python-advanced"></a>
 #### :star: Advanced
@@ -2372,54 +1616,7 @@ def reverse_string(string):
 <summary>You have created a web page where a user can upload a document. But the function which reads the uploaded files, runs for a long time, based on the document size and user has to wait for the read operation to complete before he/she can continue using the web site. How can you overcome this?</summary><br><b>
 </b></details>
 
-## Monitoring
-
-<a name="monitoring-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Explain monitoring. What is it? What its goal?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is wrong with the old approach of watching for a specific value and trigger an email/phone alert while value is exceeded?</summary><br><b>
-
-This approach require from a human to always check why the value exceeded and how to handle it while today, it is more effective to notify people only when they need to take an actual action.
-If the issue doesn't require any human intervention, then the problem can be fixed by some processes running in the relevant environment.
-</b></details>
-
-<details>
-<summary>What types of monitoring outputs are you familiar with and/or used in the past?</summary><br><b>
-
-Alerts
-Tickets
-Logging
-</b></details>
-
-<details>
-<summary>What is the different between infrastructure monitoring and application monitoring? (methods, tools, ...)</summary><br><b>
-</b></details>
-
 ## Prometheus
-
-<a name="prometheus-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>What is Prometheus? What are some of Prometheus's main features?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Describe Prometheus architecture and components</summary><br><b>
-</b></details>
-
-<details>
-<summary>Can you compare Prometheus to other solutions like InfluxDB for example?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is an Alert?</summary><br><b>
-</b></details>
 
 <details>
 <summary>Describe the following Prometheus components:
@@ -2434,38 +1631,7 @@ Alert manager is responsible for alerts ;)
 </b></details>
 
 <details>
-<summary>What is an Instance? What is a Job?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What core metrics types Prometheus supports?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is an exporter? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Which Prometheus best practices are you familiar with?. Name at least three</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to get total requests in a given period of time?</summary><br><b>
-</b></details>
-
-<a name="prometheus-advanced"></a>
-#### :star: Advanced
-
-<details>
-<summary>How do you join two metrics?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to write a query that returns the value of a label?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you convert cpu_user_seconds to cpu usage in percentage?</summary><br><b>
 </b></details>
 
 ## Git
@@ -2479,7 +1645,7 @@ Alert manager is responsible for alerts ;)
 Shortly, git pull = git fetch + git merge
 
 When you run git pull, it gets all the changes from the remote or central
-repository and attaches it to your corresponding branch in your local repository.
+repository and attaches it to your corresponding branch in your local reposistory.
 
 git fetch gets all the changes from the remote repository, stores the changes in
 a separate branch in your local repository
@@ -2488,7 +1654,7 @@ a separate branch in your local repository
 <details>
 <summary>Explain the following: <code>git directory</code>, <code>working directory</code> and <code>staging area</code></summary><br><b>
 
-The Git directory is where Git stores the meta data and object database for your project. This is the most important part of Git, and it is what is copied when you clone a repository from another computer.
+The Git directory is where Git stores the metadata and object database for your project. This is the most important part of Git, and it is what is copied when you clone a repository from another computer.
 
 The working directory is a single checkout of one version of the project. These files are pulled out of the compressed database in the Git directory and placed on disk for you to use or modify.
 
@@ -2544,31 +1710,6 @@ theirs
 This page explains it the best: https://git-scm.com/docs/merge-strategies
 </b></details>
 
-<details>
-<summary>How can you see which changes have done before committing them?</summary><br><b>
-
-<code>git diff</code>
-</b></details>
-
-<details>
-<summary>How do you revert a specific file to previous commit?</summary><br><b>
-
-```
-git checkout HEAD~1 -- /path/of/the/file
-```
-</b></details>
-
-<details>
-<summary>What is the <code>.git</code> directory? What can you find there?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What are some Git anti-patterns? Things that you shouldn't do</summary><br><b>
-
-  * Not waiting to long between commits
-  * Not removing the .git directory :)
-</b></details>
-
 <a name="git-advanced"></a>
 #### :star: Advanced
 
@@ -2605,15 +1746,9 @@ Go also has good community.
 <details>
 <summary>What is the difference between <code>var x int = 2</code> and <code>x := 2</code>?</summary><br><b>
 
-The result is the same, a variable with the value 2.
+The result is the same, a variable with the variable 2.
 
-With <code>var x int = 2</code> we are setting the variable type to integer while with <code>x := 2</code> we are letting Go figure out by itself the type.
-</b></details>
-
-<details>
-<summary>True or False? In Go we can redeclare variables and once declared we must use it.</summary>
-
-False. We can't redeclare variables but yes, we must used declared variables.
+with <code>var x int = 2</code> we are setting the variable type to integer while with <code>x := 2</code> we are letting Go figure out by itself the type.
 </b></details>
 
 <details>
@@ -2625,20 +1760,7 @@ This should be answered based on your usage but some examples are:
 </b></details>
 
 <details>
-<summary>What is the problem with the following block of code? How to fix it?
-
-```
-func main() {
-    var x float32 = 13.5
-    var y int
-    y = x
-}
-```
-</summary><br><b>
-</b></details>
-
-<details>
-<summary>The following block of code tries to convert the integer 101 to a string but instead we get "e". Why is that? How to fix it?
+<summary>Write an "hello world" program?</summary><br><b>
 
 ```
 package main
@@ -2646,78 +1768,9 @@ package main
 import "fmt"
 
 func main() {
-    var x int = 101
-    var y string
-    y = string(x)
-    fmt.Println(y)
+        fmt.Println("Hello World")
 }
 ```
-</summary><br><b>
-
-It looks what unicode value is set at 101 and uses it for converting the integer to a string.
-If you want to get "101" you should use the package "strconv" and replace <code>y = string(x)</code> with <code>y = strconv.Itoa(x)</code>
-</b></details>
-
-<details>
-<summary>What is wrong with the following code?:
-
-```
-package main
-
-func main() {
-    var x = 2
-    var y = 3
-    const someConst = x + y
-}
-```
-</summary><br><b>
-</b></details>
-
-<details>
-<summary>What will be the output of the following block of code?:
-
-```
-package main
-
-import "fmt"
-
-const (
-	x = iota
-	y = iota
-)
-const z = iota
-
-func main() {
-	fmt.Printf("%v\n", x)
-	fmt.Printf("%v\n", y)
-	fmt.Printf("%v\n", z)
-}
-```
-</summary><br><b>
-</b></details>
-
-<details>
-<summary>What _ is used for in Go?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What will be the output of the following block of code?:
-
-```
-package main
-
-import "fmt"
-
-const (
-	_ = iota + 3
-	x
-)
-
-func main() {
-	fmt.Printf("%v\n", x)
-}
-```
-</summary><br><b>
 </b></details>
 
 ## Mongo
@@ -2726,24 +1779,10 @@ func main() {
 #### :baby: Beginner
 
 <details>
-<summary>What are the advantages of MongoDB? Or in other words, why choosing MongoDB and not other implementation of NoSQL?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the difference between SQL and NoSQL?</summary><br><b>
-
-The main difference is that SQL databases are structured (data is stored in the form of
-tables with rows and columns - like an excel spreadsheet table) while NoSQL is 
-unstructured, and the data storage can vary depending on how the NoSQL DB is set up, such
-as key-value pair, document-oriented, etc.
-</b></details>
-
-<details>
 <summary>In what scenarios would you prefer to use NoSQL/Mongo over SQL?</summary><br><b>
 
   * Heterogeneous data which changes often
   * Data consistency and integrity is not top priority
-  * Best if the database needs to scale rapidly
 </b></details>
 
 <details>
@@ -2752,20 +1791,6 @@ as key-value pair, document-oriented, etc.
 
 <details>
 <summary>What is an aggregator?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is better?. Embedded documents or referenced?</summary><br><b>
-</b></details>
-
-##### Queries
-
-<details>
-<summary>Explain this query: <code>db.books.find({"name": /abc/})</code></summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain this query: <code>db.books.find().sort({x:1})</code></summary><br><b>
 </b></details>
 
 ## OpenShift
@@ -2816,29 +1841,16 @@ as key-value pair, document-oriented, etc.
 
 <details>
 <summary>What do you tend to include in every script you write?</summary><br><b>
-
-Few example:
-
-  * Comments on how to run it and/or what it does
-  * Adding "set -e" since I want the script to exit if a certain command failed 
-
-You can have an entirely different answer. It's based only on your experience.
 </b></details>
 
 <details>
 <summary>True or False?: when a certain command/line fails, the script, by default, will exit and will no keep running</summary><br><b>
 
-Depends on the language and settings used.
-When a script written in Bash fails to run a certain command it will keep running and will execute all other commands mentioned after the command which failed.
-Most of the time we would actually want the opposite to happen. In order to make Bash exist when a specific command fails, use 'set -e' in your script.
+Depends on the language and settings used but in Bash for example, by default the script will keep running.
 </b></details>
 
 <details>
 <summary>Today we have tools and technologies like Ansible. Why would someone still use shell scripting?</summary><br><b>
-
-  * Speed
-  * The module we need doesn't exist
-  * We are delivering the scripts to customers who don't have access to the public network and don't necessarily have Ansible installed on their systems.
 </b></details>
 
 <details>
@@ -2853,19 +1865,10 @@ Most of the time we would actually want the opposite to happen. In order to make
 
 <details>
 <summary>How do you debug shell scripts?</summary><br><b>
-
-Answer depends on the language you are using for writing your scripts. If Bash is used for example then:
-
-  * Adding -x to the script I'm running in Bash
-  * Old good way of adding echo statements
-
-If Python, then using pdb is very useful.
 </b></details>
 
 <details>
 <summary>How do you get input from the user in shell scripts?</summary><br><b>
-
-Using the keyword <code>read</code> so for example <code>read x</code> will wait for user input and will store it in the variable x.
 </b></details>
 
 <details>
@@ -2892,10 +1895,6 @@ Using the keyword <code>read</code> so for example <code>read x</code> will wait
 <summary>What is the difference between single and double quotes?</summary><br><b>
 </b></details>
 
-<details>
-<summary>Write a script which will list the differences between two directories</summary><br><b>
-</b></details>
-
 <a name="shell-scripting-advanced"></a>
 #### Advanced
 
@@ -2917,542 +1916,6 @@ Using the keyword <code>read</code> so for example <code>read x</code> will wait
 A short way of using if/else. An example:
 
 [[ $a = 1 ]] && b="yes, equal" || b="nope"
-</b></details>
-
-<details>
-<summary>What does the following code do and when would you use it?
-	
-<code>diff <(ls /tmp) <(ls /var/tmp)</code>
-
-</summary><br>
-It is called 'process substitution'. It provides a way to pass the output of a command to another command when using a pipe <code>|</code> is not possible. It can be used when a command does not support <code>STDIN</code> or you need the output of multiple commands. 
-https://superuser.com/a/1060002/167769
-</details>
-
-
-## SQL
-
-<a name="sql-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>What does SQL stand for?</summary><br><b>
-
-Structured Query Language
-
-</b></details>
-
-<details>
-<summary>How is SQL Different from NoSQL</summary><br><b>
-
-The main difference is that SQL databases are structured (data is stored in the form of
-tables with rows and columns - like an excel spreadsheet table) while NoSQL is 
-unstructured, and the data storage can vary depending on how the NoSQL DB is set up, such
-as key-value pair, document-oriented, etc.
-</b></details>
-
-<details>
-<summary>What does it mean when a database is ACID compliant?</summary><br>
-
-ACID stands for Atomicity, Consistency, Isolation, Durability. In order to be ACID compliant, the database much meet each of the four criteria
-
-**Atomicity** - When a change occurs to the database, it should either succeed or fail as a whole. 
-
-For example, if you were to update a table, the update should completely execute. If it only partially executes, the 
-update is considered failed as a whole, and will not go through - the DB will revert back to it's original
-state before the update occurred. It should also be mentioned that Atomicity ensures that each 
-transaction is completed as it's own stand alone "unit" - if any part fails, the whole statement fails.
-
-**Consistency** - any change made to the database should bring it from one valid state into the next.
-
-For example, if you make a change to the DB, it shouldn't corrupt it. Consistency is upheld by checks and constraints that
-are pre-defined in the DB. For example, if you tried to change a value from a string to an int when the column
-should be of datatype string, a consistent DB would not allow this transaction to go through, and the action would
-not be executed
-
-**Isolation** - this ensures that a database will never be seen "mid-update" - as multiple transactions are running at
-the same time, it should still leave the DB in the same state as if the transactions were being run sequentially.
-
-For example, let's say that 20 other people were making changes to the database at the same time. At the
-time you executed your query, 15 of the 20 changes had gone through, but 5 were still in progress. You should
-only see the 15 changes that had completed - you wouldn't see the database mid-update as the change goes through.
-
-**Durability** - Once a change is committed, it will remain committed regardless of what happens
-(power failure, system crash, etc.). This means that all completed transactions 
-must be recorded in non-volatile memory. 
-
-Note that SQL is by nature ACID compliant. Certain NoSQL DB's can be ACID compliant depending on 
-how they operate, but as a general rule of thumb, NoSQL DB's are not considered ACID compliant
-</details>
-
-<details>
-<summary>When is it best to use SQL? NoSQL?</summary><br><b>
-
-SQL - Best used when data integrity is crucial. SQL is typically implemented with many
-businesses and areas within the finance field due to it's ACID compliance.
-
-NoSQL - Great if you need to scale things quickly. NoSQL was designed with web applications 
-in mind, so it works great if you need to quickly spread the same information around to 
-multiple servers
-
-Additionally, since NoSQL does not adhere to the strict table with columns and rows structure
-that Relational Databases require, you can store different data types together.
-</b></details>
-
-<details>
-<summary>What is a Cartesian Product?</summary><br>
-
-A Cartesian product is when all rows from the first table are joined to all rows in the second
-table. This can be done implicitly by not defining a key to join, or explicitly by 
-calling a CROSS JOIN on two tables, such as below:
-
-Select * from customers **CROSS JOIN** orders;
-
-Note that a Cartesian product can also be a bad thing - when performing a join
-on two tables in which both do not have unique keys, this could cause the returned information
-to be incorrect. 
-</details>
-
-##### SQL Specific Questions
-
-For these questions, we will be using the Customers and Orders tables shown below:
-
-**Customers**
-
-Customer_ID | Customer_Name | Items_in_cart | Cash_spent_to_Date
------------- | ------------- | ------------- | -------------
-100204 | John Smith | 0 | 20.00
-100205 | Jane Smith | 3 | 40.00
-100206 | Bobby Frank | 1 | 100.20
-
-**ORDERS**
-
-Customer_ID | Order_ID | Item | Price | Date_sold
------------- | ------------- | ------------- | ------------- | -------------
-100206 | A123 | Rubber Ducky | 2.20 | 2019-09-18
-100206 | A123 | Bubble Bath | 8.00 | 2019-09-18
-100206 | Q987 | 80-Pack TP | 90.00 | 2019-09-20
-100205 | Z001 | Cat Food - Tuna Fish | 10.00 | 2019-08-05
-100205 | Z001 | Cat Food - Chicken | 10.00 | 2019-08-05
-100205 | Z001 | Cat Food - Beef | 10.00 | 2019-08-05
-100205 | Z001 | Cat Food - Kitty quesadilla | 10.00 | 2019-08-05
-100204 | X202 | Coffee | 20.00 | 2019-04-29
-
-<details>
-<summary>How would I select all fields from this table?</summary><br><b>
-
-Select * <br>
-From Customers;
-</b></details>
-
-<details>
-<summary>How many items are in John's cart?</summary><br><b>
-
-Select Items_in_cart <br>
-From Customers <br>
-Where Customer_Name = "John Smith";
-</b></details>
-
-<details>
-<summary>What is the sum of all the cash spent across all customers?</summary><br><b>
-
-Select SUM(Cash_spent_to_Date) as SUM_CASH <br>
-From Customers;
-</b></details>
-
-<details>
-<summary>How many people have items in their cart?</summary><br><b>
-
-Select count(1) as Number_of_People_w_items <br>
-From Customers <br>
-where Items_in_cart > 0;
-</b></details>
-
-<details>
-<summary>How would you join the customer table to the order table?</summary><br><b>
-
-You would join them on the unique key. In this case, the unique key is Customer_ID in
-both the Customers table and Orders table
-</b></details>
-
-<details>
-<summary>How would you show which customer ordered which items?</summary><br><b>
-
-Select c.Customer_Name, o.Item <br>
-From Customers c <br>
-Left Join Orders o <br>
-  On c.Customer_ID = o.Customer_ID;
-
-</b></details>
-
-<a name="sql-advanced"></a>
-#### Advanced
-
-<details>
-<summary>Using a with statement, how would you show who ordered cat food, and the total amount of money spent?</summary><br><b>
-
-with cat_food as ( <br>
-Select Customer_ID, SUM(Price) as TOTAL_PRICE <br>
-From Orders <br>
-Where Item like "%Cat Food%" <br>
-Group by Customer_ID <br>
-) <br>
-Select Customer_name, TOTAL_PRICE <br>
-From Customers c <br>
-Inner JOIN cat_food f <br>
-  ON c.Customer_ID = f.Customer_ID <br>
-where c.Customer_ID in (Select Customer_ID from cat_food);
-
-Although this was a simple statement, the "with" clause really shines when 
-a complex query needs to be run on a table before joining to another. With statements are nice, 
-because you create a pseudo temp when running your query, instead of creating a whole new table.
-
-The Sum of all the purchases of cat food weren't readily available, so we used a with statement to create
-the pseudo table to retrieve the sum of the prices spent by each customer, then join the table normally.
-</b></details>
-
-## Azure
-
-<a name="azure-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Explain Azure's architecture</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain availability sets and availability zones</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the Azure Resource Manager? Can you describe the format for ARM templates?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Azure managed disks</summary><br><b>
-</b></details>
-
-## GCP
-
-<a name="gcp-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Explain GCP's architecture</summary><br><b>
-</b></details>
-
-<details>
-<summary>What are the main components and services of GCP?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What GCP management tools are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Tell me what do you know about GCP networking</summary><br><b>
-</b></details>
-
-## OpenStack
-
-<a name="openstack-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Tell me about your experience with OpenStack. What do you think are the advantages and disadvantages of OpenStack?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What components/projects of OpenStack are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Can you tell me what each of the following components/projects is responsible for?:
-
-  * Nova
-  * Neutron
-  * Cinder
-  * Glance
-  * Keystone</summary><br><b>
-</b></details>
-
-<details>
-<summmary>Describe in detail how you bring up an instance with an IP you can reach from outside the cloud</summary><br><b>
-</b></details>
-
-<details>
-<summary>You get a call from a customer saying: "I can ping my instance but can't connect (ssh) it". What might be the problem?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What types of networks OpenStack supports?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you debug OpenStack storage issues? (tools, logs, ...)</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you debug OpenStack compute issues? (tools, logs, ...)</summary><br><b>
-</b></details>
-
-<details>
-<summary>Are you familiar with TripleO? What benefits it has?</summary><br><b>
-</b></details>
-
-##### Networking
-
-<details>
-<summary>What is a provider network?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What components and services exist in L2 and L3?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the ML2 plug-in? Explain its architecture</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the L2 agent? How it works and what is it responsible for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the L3 agent? How it works and what is it responsible for?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain what the Metadata agent is responsible for</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you debug OpenStack networking issues? (tools, logs, ...)</summary><br><b>
-</b></details>
-
-<a name="openstack-advanced"></a>
-#### :baby: Advanced
-
-##### Networking
-
-<details>
-<summary>Explain BGP dynamic routing</summary>
-</b></details>
-
-## Security
-
-<a name="security-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>Can you describe the DevSecOps core principals?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What DevOps security best practices are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What security techniques are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you manage passwords in different tools and platforms?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain the following:
-
-  * Vulnerability
-  * Exploits
-  * Risk
-  * Threat</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is XSS?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is an SQL injection? How to manage it?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is Certification Authority?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you identify and manage vulnerabilities?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain "Privilege Restriction"</summary><br><b>
-</b></details>
-
-<details>
-<summary>How HTTPS is different from HTTP?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What types of firewalls are there?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is DDoS attack? How do you deal with it?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the difference between asynchronous and synchronous encryption?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Man-in-the-middle attack</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain CVE and CVSS</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is ARP Poisoning?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Describe how do you secure public repositories</summary>
-</b></details>
-
-<details>
-<summary>How do cookies work?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Do you think open source project is more secured when compared to a proprietary software?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain OAuth</summary><br><b>
-<a name="puppet-advanced"></a>
-</b></details>
-
-<details>
-<summary>Explain "Format String Vulnerability"</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain "Buffer Overflow"</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain DMZ</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain TLS</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is CSRF? How to handle CSRF?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain HTTP Header Injection vulnerability</summary><br><b>
-</b></details>
-
-<details>
-<summary>What security sources are you using to keep updated on latest news?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What TCP and UDP vulnerabilities are you familiar with?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Do using VLANs contribute to network security?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What are some examples of security architecture requirements?</summary><br><b>
-</b></details>
-
-##### Containers
-
-<details>
-<summary>What security measures are you taking when dealing with containers?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain what is Docker Bench</summary><br><b>
-</b></details>
-
-<a name="security-advanced"></a>
-#### :baby: Advanced
-
-<details>
-<summary>Explain MAC flooding attack</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is "Diffie-Hellman key exchange" and how does it work?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain "Forward Secrecy"</summary><br><b>
-</b></details>
-
-## Puppet
-
-<a name="puppet-beginner"></a>
-#### :baby: Beginner
-
-<details>
-<summary>What is Puppet? How it works?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Puppet architecture</summary><br><b>
-</b></details>
-
-<details>
-<summary>Can you compare Puppet to other configuration management tools? Why did you chose to use Puppet?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain the following:
-
-  * Module
-  * Manifest
-  * Node</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Facter</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is MCollective?</summary><br><b>
-</b></details>
-
-<a name="puppet-advanced"></a>
-#### :baby: Advanced
-
-<details>
-<summary>Do you have experience with writing modules? Which module have you created and for what?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain what is Hiera</summary><br><b>
-</b></details>
-
-## General
-
-Although the following questions are not DevOps related, they are still quite common so it's better to prepare for them as well.
-
-<details>
-<summary>Tell us little bit about yourself</summary><br><b>
-</b></details>
-
-<details>
-<summary>Tell me about your last big project/task you worked on</summary><br><b>
 </b></details>
 
 ## Scenarios
