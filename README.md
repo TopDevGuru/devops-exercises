@@ -785,9 +785,15 @@ TCP establishes a connection between the client and the server to guarantee the 
 You can use the commands <code>cron</code> and <code>at</code>.
 With cron, tasks are scheduled using the following format:
 
+<code>*/30 * * * * bash myscript.sh</code> Executes the script every 30 minutes.
+
 <minute> <hour> <day of month> <month> <day of week> <command to execute>
 
 The tasks are stored in a cron file.
+
+
+Alternatively if you are using a distro with systemd it's recommended to use systemd timers.
+
 </b></details>
 
 <details>
@@ -813,9 +819,11 @@ Using the `chmod` command.
   * 644
   * 750</summary><br><b>
 
-777 - means you are lazy
-644 - owner has read+write permissions and everyone else can only read
-750 - owner can do anything, group can read and execute and others can do nothing
+<pre>
+777 - You give the owner, group and other: Execute (1), Write (2) and Read (4); 4+2+1 = 7.
+644 - Owner has Read (4), Write (2), 4+2 = 6; Group and Other have Read (4).
+750 - Owner has x+r+w, Group has Read (4) and Execute (1); 4+1 = 5. Other have no permissions.
+</pre>
 </b></details>
 
 <details>
@@ -827,8 +835,23 @@ Using the `chmod` command.
 </b></details>
 
 <details>
-<summary>What is systemd?</summary><br><b>
-</b></details>
+<summary>What is systemd?</summary><br>
+<b>
+Systemd is a daemon (System 'd', d stands from daemon).
+
+A daemon is a program that runs in the background without direct control of the user, although the user can at any time
+talk to the daemon.
+
+systemd has many features such as user processes control/tracking, snapshot support, inhibitor locks..
+
+
+If we visualize the unix/linux system in layers, systemd would fall directly after the linux kernel.
+
+Hardware -> Kernel -> <u>Daemons</u>, System Libraries, Server Display.
+
+
+</b>
+</details>
 
 <details>
 <summary>On a system which uses systemd, how would display the logs?</summary>
@@ -1609,11 +1632,9 @@ The benefits of Terraform over the other tools:
 <details>
 <summary>Explain each of the following:
 
-  * Provider: is any cloud based technology - github, aws, postgresql etc - which one can make an API call to with its unique terraform 
-  	      provider binary to provision available services and components.
-  * Resource: resources are the services and components you provision on these platforms.
-  * Provisioner: Provisioner in terraform's lingo specifically refers to configuration tools like ansible or salt-stack which are used 
-  		 in combination with terraform to orchestrate a system e.g vm's 
+  * Provider
+  * Resource
+  * Provisioner
 </b></details>
 
 <details>
@@ -1625,12 +1646,10 @@ It keeps track of the IDs of created resources so that Terraform knows what it i
 <details>
 <summary>Explain what the following commands do:
 
-  * <code>terraform init</code> initialises and downloads the provider's binary as described in the .tf files
-  * <code>terraform plan</code>	is a dry-run listing the services and components that will be provisioned on specified provider's 
-  				platform.
-  * <code>terraform validate</code> parses through the terraform code to ensure that they are both syntactically correct and runtime 
-  				    error free.
-  * <code>terraform apply</code> this command provision's the described services on the providers platform.
+  * <code>terraform init</code>
+  * <code>terraform plan</code>
+  * <code>terraform validate</code>
+  * <code>terraform apply</code>
 </summary><br><b>
 
 <code>terraform init</code> scans your code to figure which providers are you using and download them.
