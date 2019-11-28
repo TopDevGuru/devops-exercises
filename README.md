@@ -2,7 +2,7 @@
 
 :information_source: &nbsp;This repository contains interview questions on various DevOps and SRE related topics
 
-:bar_chart: &nbsp;There are currently **516** questions
+:bar_chart: &nbsp;There are currently **522** questions
 
 ***
 <p align="center"><b> 🎉 Questions are now available at <a href="http://devopsbit.com/devops-interview-questions">devopsbit.com</a> 🎉 </b> </p>
@@ -523,6 +523,33 @@ Stop the instance, the type of the instance to match the desired RAM and start t
   * Classic LB - low costs, good for test or dev environments
 </b></details>
 
+##### Security 
+
+<summary>What is the shared responsibility model? In other words, what AWS is responsible for and what the user is responsible for in regards to Security?</summary><br><b>
+</b></details>
+
+<summary>What is the AWS compliance program?</summary><br><b>
+</b></details>
+
+<summary>Explain what each of the following services is used for
+
+  * AWS Inspector
+  * AWS Artifact
+  * AWS WAF
+  * AWS Shield</summary><br><b>
+</b></details>
+
+<summary>What AWS VPN is usef for?</summary><br><b>
+</b></details>
+
+<summary>What is the difference between Site-to-Site VPN and Client VPN?</summary><br><b>
+</b></details>
+
+<summary>True or False? AWS Inspector can perform both network and host assessments</summary><br><b>
+
+True
+</b></details>
+
 #### Databases
 
 <details>
@@ -785,9 +812,15 @@ TCP establishes a connection between the client and the server to guarantee the 
 You can use the commands <code>cron</code> and <code>at</code>.
 With cron, tasks are scheduled using the following format:
 
+<code>*/30 * * * * bash myscript.sh</code> Executes the script every 30 minutes.
+
 <minute> <hour> <day of month> <month> <day of week> <command to execute>
 
 The tasks are stored in a cron file.
+
+
+Alternatively if you are using a distro with systemd it's recommended to use systemd timers.
+
 </b></details>
 
 <details>
@@ -813,9 +846,11 @@ Using the `chmod` command.
   * 644
   * 750</summary><br><b>
 
-777 - means you are lazy
-644 - owner has read+write permissions and everyone else can only read
-750 - owner can do anything, group can read and execute and others can do nothing
+<pre>
+777 - You give the owner, group and other: Execute (1), Write (2) and Read (4); 4+2+1 = 7.
+644 - Owner has Read (4), Write (2), 4+2 = 6; Group and Other have Read (4).
+750 - Owner has x+r+w, Group has Read (4) and Execute (1); 4+1 = 5. Other have no permissions.
+</pre>
 </b></details>
 
 <details>
@@ -827,8 +862,23 @@ Using the `chmod` command.
 </b></details>
 
 <details>
-<summary>What is systemd?</summary><br><b>
-</b></details>
+<summary>What is systemd?</summary><br>
+<b>
+Systemd is a daemon (System 'd', d stands from daemon).
+
+A daemon is a program that runs in the background without direct control of the user, although the user can at any time
+talk to the daemon.
+
+systemd has many features such as user processes control/tracking, snapshot support, inhibitor locks..
+
+
+If we visualize the unix/linux system in layers, systemd would fall directly after the linux kernel.
+
+Hardware -> Kernel -> <u>Daemons</u>, System Libraries, Server Display.
+
+
+</b>
+</details>
 
 <details>
 <summary>On a system which uses systemd, how would display the logs?</summary>
@@ -1609,14 +1659,10 @@ The benefits of Terraform over the other tools:
 <details>
 <summary>Explain each of the following:
 
-  * Provider: 
-  * Resource: 
-  * Provisioner: 
-</summary><br><b>
-<code>Provider</code> is any cloud based technology - github, aws, postgresql etc - which one can make an API call to with its unique terraform provider binary to provision available services and components.<br>  
-<code>Resources</code> are the services and components you provision on these platforms.<br>
-<code>Provisioner</code> in terraform's lingo specifically refers to configuration tools like ansible or salt-stack which are used in combination with terraform to orchestrate a system e.g vm's
-</details>
+  * Provider
+  * Resource
+  * Provisioner
+</b></details>
 
 <details>
 <summary>What <code>terraform.tfstate</code> file is used for?</summary><br><b> 
@@ -1627,10 +1673,10 @@ It keeps track of the IDs of created resources so that Terraform knows what it i
 <details>
 <summary>Explain what the following commands do:
 
-  * <code>terraform init</code> 
-  * <code>terraform plan</code>	
-  * <code>terraform validate</code> 
-  * <code>terraform apply</code> 
+  * <code>terraform init</code>
+  * <code>terraform plan</code>
+  * <code>terraform validate</code>
+  * <code>terraform apply</code>
 </summary><br><b>
 
 <code>terraform init</code> scans your code to figure which providers are you using and download them.
@@ -2358,7 +2404,70 @@ def reverse_string(string):
 
 <details>
 <summary>What empty <code>return</code> returns?</summary><br><b>
-</b></details>
+</b>
+
+Short answer is: It returns a None object.
+
+We could go a bit deeper and explain the difference between 
+
+```
+def a ():
+    return
+    
+>>> None
+
+```
+
+And
+
+```
+def a ():
+    pass
+    
+>>> None
+```
+Or we could be asked this as a following question, since they both give the same result.
+
+We could use the dis module to see what's going on:
+
+```
+  2           0 LOAD_CONST               0 (<code object a at 0x0000029C4D3C2DB0, file "<dis>", line 2>)
+              2 LOAD_CONST               1 ('a')
+              4 MAKE_FUNCTION            0
+              6 STORE_NAME               0 (a)
+
+  5           8 LOAD_CONST               2 (<code object b at 0x0000029C4D3C2ED0, file "<dis>", line 5>)
+             10 LOAD_CONST               3 ('b')
+             12 MAKE_FUNCTION            0
+             14 STORE_NAME               1 (b)
+             16 LOAD_CONST               4 (None)
+             18 RETURN_VALUE
+
+Disassembly of <code object a at 0x0000029C4D3C2DB0, file "<dis>", line 2>:
+  3           0 LOAD_CONST               0 (None)
+              2 RETURN_VALUE
+
+Disassembly of <code object b at 0x0000029C4D3C2ED0, file "<dis>", line 5>:
+  6           0 LOAD_CONST               0 (None)
+              2 RETURN_VALUE
+```
+
+An empty <code> return </code> is exactly the same as <code> return None </code> and functions without any return
+will always return None regardless of the operations, therefore 
+
+
+
+
+```
+def sum(a, b):
+    global C
+    c = a + b
+    
+>>> None
+
+```
+
+</details>
 
 ##### Time Complexity
 
