@@ -1,16 +1,14 @@
-# DevOps Interview Questions
+# DevOps Questions & Exercises
 
-:information_source: &nbsp;This repository contains questions on various DevOps and SRE related topics
+:information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **804** questions
+:bar_chart: &nbsp;There are currently **819** questions
 
-:warning: &nbsp;The purpose of this repo is to help you test your knowledge and prepare for interviews. It doesn't represents a DevOps interview. Please read [Q&A](common-qa.md) for more details
+:warning: &nbsp;These are not interview questions and most of them shouldn't be used as interview questions. Please read [Q&A](common-qa.md) for more details
 
-:thought_balloon: &nbsp;If you wonder how to prepare to your DevOps Interview, we added a couple of suggestions [here](prepare_for_interview.md)
+:thought_balloon: &nbsp;If you wonder "How to prepare for a DevOps interview?", you might want to read some of my suggestions [here](prepare_for_interview.md)
 
-:pencil: &nbsp;You can add more questions & answers by submitting pull requests :) You can read more about it [here](CONTRIBUTING.md)
-
-:cn: &nbsp;You can find a [中文](README-zh_CN.md) Chinese translation right [here](README-zh_CN.md)
+:pencil: &nbsp;You can add more questions and exercises by submitting pull requests :) You can read more about it [here](CONTRIBUTING.md)
 
 ****
 
@@ -63,7 +61,7 @@
     <td align="center"><a href="#databases"><img src="images/databases.png" width="75px;" height="75px;" alt="Databases"/><br /><b>Databases</b></a></td>
     <td align="center"><a href="#design"><img src="images/design.png" width="110px;" height="75px;" alt="Design"/><br /><b>Design</b></a></td>
     <td align="center"><a href="#questions-you-ask"><img src="images/you.png" width="110px;" height="75px;" alt="you"/><br /><b>Questions you ask</b></a></td>
-    <td align="center"><a href="#challenges"><img src="images/challenges.png" width="110px;" height="75px;" alt="Challenges"/><br /><b>Challenges</b></a></td>
+    <td align="center"><a href="#exercises"><img src="images/exercises.png" width="110px;" height="75px;" alt="Exercises"/><br /><b>Exercises</b></a></td>
   </tr>
 </table>
 </center>
@@ -1854,15 +1852,33 @@ If wait is not used by a parent process then a child process might become a zomb
 </b></details>
 
 <details>
+<summary>What execve() does?</summary><br><b>
+
+Executes a program. The program is passed as a filename (or path) and must be a binary executable or a script.
+</b></details>
+
+<details>
 <summary>What happens when you execute <code>ls -l</code>?</summary><br><b>
 
 * Shell reads the input using getline() which reads the input file stream and stores into a buffer as a string
 * The buffer is broken down into tokens and stored in an array this way: {"ls", "-l", "NULL"}
 * Shell checks if an expansion is required (in case of ls *.c)
+
+* Once the program in memory, its execution starts. First by calling readdir()
+
+Notes:
+
+* getline() originates in GNU C library and used to read lines from input stream and stores those lines in the buffer
 </b></details>
 
 <details>
 <summary>What happens when you execute <code>ls -l *.log</code>?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What readdir() system call does?</summary><br><b>
+
+
 </b></details>
 
 #### Linux Filesystem & Files
@@ -2463,6 +2479,7 @@ List
 
 <details>
 <summary>What is Docker? What are you using it for?</summary><br><b>
+Docker container image is a lightweight, standalone, executable package of software that includes everything needed to run an application: code, runtime, system tools, system libraries and settings.
 </b></details>
 
 <details>
@@ -2504,10 +2521,12 @@ Docker daemon redirects output from container to Docker CLI which redirects it t
 
 <details>
 <summary>How do you run a container?</summary><br><b>
+docker run
 </b></details>
 
 <details>
 <summary>What `docker commit` does?. When will you use it?</summary><br><b>
+Create a new image from a container’s changes
 </b></details>
 
 <details>
@@ -2531,20 +2550,30 @@ Docker daemon redirects output from container to Docker CLI which redirects it t
 
 <details>
 <summary>How do you remove old, non running, containers?</summary><br><b>
+1. To remove one or more Docker images use the docker container rm command followed by the ID of the containers you want to remove.
+2. The docker system prune command will remove all stopped containers, all dangling images, and all unused networks
+3. docker rm $(docker ps -a -q) - This command will delete all stopped containers. The command docker ps -a -q will return all existing container IDs and pass them to the rm command which will delete them. Any running containers will not be deleted.
 </b></details>
 
 ##### Dockerfile
 
 <details>
 <summary>What is Dockerfile</summary><br><b>
+Docker can build images automatically by reading the instructions from a Dockerfile. A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image.
 </b></details>
 
 <details>
 <summary>What is the difference between ADD and COPY in Dockerfile?</summary><br><b>
+COPY takes in a src and destination. It only lets you copy in a local file or directory from your host (the machine building the Docker image) into the Docker image itself.
+ADD lets you do that too, but it also supports 2 other sources. First, you can use a URL instead of a local file / directory. Secondly, you can extract a tar file from the source directly into the destination.
+Although ADD and COPY are functionally similar, generally speaking, COPY is preferred. That’s because it’s more transparent than ADD. COPY only supports the basic copying of local files into the container, while ADD has some features (like local-only tar extraction and remote URL support) that are not immediately obvious.
 </b></details>
 
 <details>
 <summary>What is the difference between CMD and RUN in Dockerfile?</summary><br><b>
+RUN lets you execute commands inside of your Docker image. These commands get executed once at build time and get written into your Docker image as a new layer.
+CMD is the command the container executes by default when you launch the built image. A Dockerfile can only have one CMD.
+You could say that CMD is a Docker run-time operation, meaning it’s not something that gets executed at build time. It happens when you run an image. A running image is called a container.
 </b></details>
 
 <details>
@@ -5974,31 +6003,30 @@ Instead of working in "push mode", the consumers can pull tasks only when they a
 <summary>How would you scale the architecture from the previous question to hundreds of users?</summary><br><b>
 </b></details>
 
-## Challenges
+## Exercises
 
-Challenges require you one of the following:
+Exercises are all about:
 
-  * Set up environments
-  * Write scripts
-  * Design and/or develop infrastructure projects
-  * Fix existing applications
+  * Setting up environments
+  * Writing scripts
+  * Designing and/or developing infrastructure apps
+  * Fixing existing applications
 
-These type of questions usually given as an home task to the candidate and they can combine several topics together.
-Below you can find several challenges:
+Below you can find several exercises
 
-* [Writing a Dockerfile and running a container](challenges/write_dockerfile_run_container.md)
-* [Elasticsearch & Kibana on AWS](challenges/elk_kibana_aws.md)
-* [Ansible, Minikube and Docker](challenges/ansible_minikube_docker.md)
-* [Cloud Slack bot](challenges/cloud_slack_bot.md)
-* [Jenkins: writing scripts](challenges/jenkins_scripts.md)
-* [Jenkins: writing pipelines](challenges/jenkins_pipelines.md)
-* [CI for open source project](challenges/ci_for_open_source_project.md)
-* [Flask, Containers and CI](challenges/flask_container_ci/README.md)
+* [Writing a Dockerfile and running a container](exercises/write_dockerfile_run_container.md)
+* [Elasticsearch & Kibana on AWS](exercises/elk_kibana_aws.md)
+* [Ansible, Minikube and Docker](exercises/ansible_minikube_docker.md)
+* [Cloud Slack bot](exercises/cloud_slack_bot.md)
+* [Jenkins: writing scripts](exercises/jenkins_scripts.md)
+* [Jenkins: writing pipelines](exercises/jenkins_pipelines.md)
+* [CI for open source project](exercises/ci_for_open_source_project.md)
+* [Flask, Containers and CI](exercises/flask_container_ci/README.md)
 
 
 ## Credits
 
-Thanks to all of our amazing [contributors](https://github.com/bregman-arie/devops-interview-questions/graphs/contributors) who make it easy for everyone to learn and prepare to their interviews.
+Thanks to all of our amazing [contributors](https://github.com/bregman-arie/devops-exercises/graphs/contributors) who make it easy for everyone to learn and prepare to their interviews.
 
 Logos credits can be found [here](credits.md)
 
