@@ -3742,15 +3742,15 @@ Detailed answer can be found here: http://codingshell.com/python-all-string-perm
 <details>
 <summary>How to reverse a string? (e.g. pizza -> azzip)</summary><br><b>
 
-The correct way is: 
+Shortest way is: 
 
 ```
 my_string[::-1]
 ```
 
-A more visual way is:<br>
-<i>Careful: this is very slow</i>
+But it doesn't mean it's the most efficient one. <br>
 
+The Classic way is:
 ```
 def reverse_string(string):
     temp = ""
@@ -4456,7 +4456,7 @@ This info copied from [https://stackoverflow.com/questions/29217859/what-is-the-
 <details>
 <summary>What are some Git anti-patterns? Things that you shouldn't do</summary><br><b>
 
-  * Not waiting to long between commits
+  * Not waiting too long between commits
   * Not removing the .git directory :)
 </b></details>
 
