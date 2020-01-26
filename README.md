@@ -818,6 +818,8 @@ AWS CloudTrail
 
 <details>
 <summary>What is Ethernet?</summary><br><b>
+
+Ethernet simply refers to the most common type of Local Area Network (LAN) used today. A LAN—in contrast to a WAN (Wide Area Network), which spans a larger geographical area—is a connected network of computers in a small area, like your office, college campus, or even home.
 </b></details>
 
 <details>
@@ -3742,15 +3744,15 @@ Detailed answer can be found here: http://codingshell.com/python-all-string-perm
 <details>
 <summary>How to reverse a string? (e.g. pizza -> azzip)</summary><br><b>
 
-Shortest way is: 
+The correct way is: 
 
 ```
 my_string[::-1]
 ```
 
-But it doesn't mean it's the most efficient one. <br>
+A more visual way is:<br>
+<i>Careful: this is very slow</i>
 
-The Classic way is:
 ```
 def reverse_string(string):
     temp = ""
