@@ -2,7 +2,7 @@
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **854** questions
+:bar_chart: &nbsp;There are currently **871** questions
 
 :warning: &nbsp;You can use these for preparing for an interview but most of the questions and exercises don't represent an actual interview. Please read [Q&A](common-qa.md) for more details
 
@@ -30,7 +30,7 @@
   <tr>
     <td align="center"><a href="#coding"><img src="images/coding.png" width="75px;" height="75px;" alt="coding"/><br /><b>Coding</b></a><br /><sub><a href="#coding-beginner">Beginner :baby:</a></sub><br><sub><a href="#coding-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#python"><img src="images/python.png" width="80px;" height="75px;" alt="Python"/><br /><b>Python</b></a><br /><sub><a href="#python-beginner">Beginner :baby:</a></sub><br><sub><a href="#python-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#go"><b>Go</b></a><br /><sub><a href="#go-beginner">Beginner :baby:</a></sub><br><sub></td>
+    <td align="center"><a href="#go"><img src="images/Go.png" width="75px;" height="75px;" alt="go"/><br /><b>Go</b></a><br /><sub><a href="#go-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#shell-scripting"><img src="images/bash.png" width="70px;" height="75px;" alt="Bash"/><br /><b>Shell Scripting</b></a><br /><sub><a href="#shell-scripting-beginner">Beginner :baby:</a></sub><br><sub><a href="#shell-scripting-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#kubernetes"><img src="images/kubernetes.png" width="75px;" height="75px;" alt="kubernetes"/><br /><b>Kubernetes</b></a><br /><sub><a href="#kubernetes-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#prometheus"><img src="images/prometheus.png" width="75px;" height="75px;" alt="Prometheus"/><br /><b>Prometheus</b></a><br /><sub><a href="#prometheus-beginner">Beginner :baby:</a></sub><br><sub><a href="#prometheus-advanced">Advanced :star:</a></sub></td>
@@ -39,8 +39,8 @@
   </tr>
   <tr>
     <td align="center"><a href="#cloud"><img src="images/cloud.png" width="110px;" height="75px;" alt="Cloud"/><br /><b>Cloud</b></a><br /><sub><a href="#cloud-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#aws"><b>AWS</b></a><br /><sub><a href="#aws-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#azure"><b>Azure</b></a><br /><sub><a href="#azure-beginner">Beginner :baby:</a></sub><br><sub></td>
+    <td align="center"><a href="#aws"><img src="images/aws.jpg" width="75px;" height="75px;" alt="aws"/><br /><b>AWS</b></a><br /><sub><a href="#aws-beginner">Beginner :baby:</a></sub><br><sub></td>
+    <td align="center"><a href="#azure"><img src="images/azure.png" width="75px;" height="75px;" alt="azure"/><br /><b>Azure</b></a><br /><sub><a href="#azure-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#gcp"><b>Google Cloud Platform</b></a><br /><sub><a href="#gcp-beginner">Beginner :baby:</a></sub><br><sub></td>
     <td align="center"><a href="#openstack"><img src="images/openstack.png" width="75px;" height="75px;" alt="openstack"/><br /><b>OpenStack</b></a><br /><sub><a href="#openstack-beginner">Beginner :baby:</a></sub><br><sub><a href="#openstack-advanced">Advanced :star:</a></sub></td>
     <td align="center"><a href="#security"><img src="images/security.png" width="75px;" height="75px;" alt="security"/><br /><b>Security</b></a><br /><sub><a href="#security-beginner">Beginner :baby:</a></sub><br><sub><a href="#security-advanced">Advanced :star:</a></sub></td>
@@ -819,10 +819,19 @@ AWS CloudTrail
 
 <details>
 <summary>What is Ethernet?</summary><br><b>
+
+Ethernet simply refers to the most common type of Local Area Network (LAN) used today. A LAN—in contrast to a WAN (Wide Area Network), which spans a larger geographical area—is a connected network of computers in a small area, like your office, college campus, or even home.
 </b></details>
 
 <details>
 <summary>What is a MAC address? What is it used for?</summary><br><b>
+
+A MAC address is a unique identification number or code used to identify individual devices on the network.
+
+Packets that are sent on the ethernet are always coming from a MAC address and sent to a MAC address. If a network adapter is receiving a packet, it is comparing the packet’s destination MAC address to the adapter’s own MAC address.
+
+
+
 </b></details>
 
 <details>
@@ -831,10 +840,41 @@ AWS CloudTrail
 
 <details>
 <summary>What is an IP address?</summary><br><b>
+
+An Internet Protocol address (IP address) is a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication.An IP address serves two main functions: host or network interface identification and location addressing.
+
+
 </b></details>
 
 <details>
 <summary>Explain subnet mask and given an example</summary><br><b>
+
+A Subnet mask is a 32-bit number that masks an IP address, and divides the IP address into network address and host address. Subnet Mask is made by setting network bits to all "1"s and setting host bits to all "0"s. Within a given network, two host addresses are reserved for special purpose, and cannot be assigned to hosts. The "0" address is assigned a network address and "255" is assigned to a broadcast address, and they cannot be assigned to hosts.
+
+**For Example**
+
+```
+| Address Class | No of Network Bits | No of Host Bits | Subnet mask     | CIDR notation |
+| ------------- | ------------------ | --------------- | --------------- | ------------- |
+| A             | 8                  | 24              | 255.0.0.0       | /8            |
+| A             | 9                  | 23              | 255.128.0.0     | /9            |
+| A             | 12                 | 20              | 255.240.0.0     | /12           |
+| A             | 14                 | 18              | 255.252.0.0     | /14           |
+| B             | 16                 | 16              | 255.255.0.0     | /16           |
+| B             | 17                 | 15              | 255.255.128.0   | /17           |
+| B             | 20                 | 12              | 255.255.240.0   | /20           |
+| B             | 22                 | 10              | 255.255.252.0   | /22           |
+| C             | 24                 | 8               | 255.255.255.0   | /24           |
+| C             | 25                 | 7               | 255.255.255.128 | /25           |
+| C             | 28                 | 4               | 255.255.255.240 | /28           |
+| C             | 30                 | 2               | 255.255.255.252 | /30           |
+
+```
+
+### 
+
+
+
 </b></details>
 
 <details>
@@ -844,13 +884,14 @@ AWS CloudTrail
 <details>
 <summary>Explain the OSI model. What layers there are? What each layer is responsible for?</summary><br><b>
 
-Application: user end (HTTP is here)
-Presentation: establishes context between application-layer entities (Encryption is here)
-Session: establishes, manages and terminates the connections
-Transport: transfers variable-length data sequences from a source to a destination host (TCP & UDP are here)
-Network: transfers datagrams from one network to another (IP is here)
-Data link: provides a link between two directly connected nodes (MAC is here)
-Physical: the electrical and physical spec the data connection (Bits are here)
+- Application: user end (HTTP is here)
+- Presentation: establishes context between application-layer entities (Encryption is here)
+- Session: establishes, manages and terminates the connections
+- Transport: transfers variable-length data sequences from a source to a destination host (TCP & UDP are here)
+- Network: transfers datagrams from one network to another (IP is here)
+- Data link: provides a link between two directly connected nodes (MAC is here)
+- Physical: the electrical and physical spec the data connection (Bits are here)
+
 </b></details>
 
 <details>
@@ -902,18 +943,44 @@ CSMA/CD algorithm:
 
 <details>
 <summary>How does a router works?</summary><br><b>
+
+A router is a physical or virtual appliance that passes information between two or more packet-switched computer networks. A router inspects a given data packet's destination Internet Protocol address (IP address), calculates the best way for it to reach its destination and then forwards it accordingly.
+
+
 </b></details>
 
 <details>
 <summary>What is NAT?</summary><br><b>
+
+ Network Address Translation (NAT) is a process in which one or more local IP address is translated into one or more Global IP address and vice versa in order to provide Internet access to the local hosts. 
+
+
 </b></details>
 
 <details>
 <summary>What is a proxy? How it works? What do we need it for?</summary><br><b>
+
+A proxy server acts as a gateway between you and the internet. It’s an intermediary server separating end users from the websites they browse.
+
+If you’re using a proxy server, internet traffic flows through the proxy server on its way to the address you requested. The request then comes back through that same proxy server (there are exceptions to this rule), and then the proxy server forwards the data received from the website to you.
+
+roxy servers provide varying levels of functionality, security, and privacy depending on your use case, needs, or company policy.
+
+
 </b></details>
 
 <details>
 <summary>What is TCP? How it works? What is the 3 way handshake?</summary><br><b>
+
+TCP 3-way handshake or three-way handshake is a process which is used in a TCP/IP network to make a connection between server and client.
+
+A three-way handshake is primarily used to create a TCP socket connection. It works when:
+
+- A client node sends a SYN data packet over an IP network to a server on the same or an external network. The objective of this packet is to ask/infer if the server is open for new connections.
+- The target server must have open ports that can accept and initiate new connections. When the server receives the SYN packet from the client node, it responds and returns a confirmation receipt – the ACK packet or SYN/ACK packet.
+- The client node receives the SYN/ACK from the server and responds with an ACK packet.
+
+
 </b></details>
 
 <details>
@@ -927,19 +994,25 @@ TCP establishes a connection between the client and the server to guarantee the 
 </b></details>
 
 <details>
-<summary>True or False? TCP is better than UDP</summary><br><b>
-</b></details>
-
-<details>
 <summary>What TCP/IP protocols are you familiar with?</summary><br><b>
 </b></details>
 
 <details>
 <summary>Explain "default gateway"</summary><br><b>
+
+A default gateway serves as an access point or IP router that a networked computer uses to send information to a computer in another network or the internet.
+
+
 </b></details>
 
 <details>
 <summary>What is ARP? How it works?</summary><br><b>
+
+ARP stands for Address Resolution Protocol. When you try to ping an IP address on your local network, say 192.168.1.1, your system has to turn the IP address 192.168.1.1 into a MAC address. This involves using ARP to resolve the address, hence its name.
+
+Systems keep an ARP look-up table where they store information about what IP addresses are associated with what MAC addresses. When trying to send a packet to an IP address, the system will first consult this table to see if it already knows the MAC address. If there is a value cached, ARP is not used.
+
+
 </b></details>
 
 <details>
@@ -2107,7 +2180,7 @@ Role – Ansible roles allows you to group resources based on certain functional
 
 Ansible is:
 
-* Agent-less
+* Agentless
 * Minimal run requirements (Python & SSH) and simple to use
 * Default mode is "push" (it supports also pull)
 * Focus on simpleness and ease-of-use
@@ -2115,6 +2188,10 @@ Ansible is:
 
 <details>
 <summary>What kind of automation you wouldn't do with Ansible and why?</summary><br><b>
+
+While it's possible to provision resources with Ansible it might not be the best choice for doing so as Ansible doesn't
+save state by default and a task that creates 5 instances, when executed again will create additional 5 instances (unless
+additional check is implemented).
 </b></details>
 
 <details>
@@ -2254,6 +2331,18 @@ When given a written code, always inspect it thoroughly. If your answer is “th
 </b></details>
 
 <details>
+<summary>Write a single task that verifies all the files in files_list variable exist on the host</summary><br><b>
+
+```
+- name: Ensure all files exist
+  assert:
+    that:
+      - item.stat.exists
+  loop: "{{ files_list }}"
+```
+</b></details>
+
+<details>
 <summary>Write a playbook to deploy the file ‘/tmp/system_info’ on all hosts except for controllers group, with the following content</summary><br><b>
 
   ```
@@ -2352,10 +2441,6 @@ def cap(self, string):
 </b></details>
 
 <details>
-<summary>How do you test your Ansible based projects?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What are callback plugins? What can you achieve by using callback plugins?</summary><br><b>
 </b></details>
 
@@ -2390,6 +2475,20 @@ Gotenks = 32
     - { regexp: '^Trunks', line: 'Trunks = 40' }
     ...
 ```
+</b></details>
+
+#### Ansible Testing
+
+<details>
+<summary>How do you test your Ansible based projects?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is Molecule? How it works?</summary><br><b>
+</b></details>
+
+<details>
+<summary>You run Ansibe tests and you get "idempotence test failed". What does it mean? Why idempotence is important?</summary><br><b>
 </b></details>
 
 ## Terraform
@@ -2495,7 +2594,7 @@ It's a resource which was successfully created but failed during provisioning. T
 
 <details>
 <summary>What <code>terraform taint</code> does?</summary><br><b>
-<code>terraform taint resource.id</code> manually marks the resource as tainted in the state file. So when you <code>terraform apply</code> the next time, the resource will be destroyed and recreated.
+<code>terraform taint resource.id</code> manually marks the resource as tainted in the state file. So when you run <code>terraform apply</code> the next time, the resource will be destroyed and recreated.
 </b></details>
 
 <details>
@@ -2692,10 +2791,15 @@ A common answer to this is to use [hadolint](https://github.com/hadolint/hadolin
 <summary>Explain what is Docker compose and what is it used for</summary><br><b>
 	
 Compose is a tool for defining and running multi-container Docker applications. With Compose, you use a YAML file to configure your application’s services. Then, with a single command, you create and start all the services from your configuration.
+
+For example, you can use it to set up ELK stack where the services are: elasticsearch, logstash and kibana. Each running in its own container.
 </b></details>
 
 <details>
-<summary>What are the differences between Docker compose, Docker swarm and Kubernetes?</summary><br><b>
+<summary>Describe the process of using Docker Compose</summary><br><br>
+
+* Define the services you would like to run together in a docker-compose.yml file
+* Run `docker-compose up` to run the services
 </b></details>
 
 <details>
@@ -2991,7 +3095,7 @@ The average performance of the above algorithm is O(log n). Best performance can
   * Radix Sort</summary><br><b>
 </b></details>
 
-##### Data Structures & Types
+#### Data Structures & Types
 
 <details>
 <summary>Implement Stack in any language you would like</summary><br><b>
@@ -2999,6 +3103,10 @@ The average performance of the above algorithm is O(log n). Best performance can
 
 <details>
 <summary>Implement Hash table in any language you would like</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is Integer Overflow? How is it handled?</summary><br><b>
 </b></details>
 
 <a name="coding-advanced"></a>
@@ -3611,7 +3719,7 @@ some_dict1.update(some_dict2)
 [Solution](coding/python/binary_search.py)
 </b></details>
 
-#### Files
+#### Python Files
 
 <details>
 <summary>How to write to a file?</summary><br><b>
@@ -3635,7 +3743,45 @@ with open('file.txt', 'w') as file:
 </b></details>
 
 <details>
+<summary>Print a random line of a given file</summary><br><b>
+</b></details>
+
+<details>
+<summary>Print every 3rd line of a given file</summary><br><b>
+</b></details>
+
+<details>
+<summary>Print the number of lines in a given file</summary><br><b>
+</b></details>
+
+<details>
+<summary>Print the number of of words in a given file</summary><br><b>
+</b></details>
+
+<details>
 <summary>Can you write a function which will print all the file in a given directory? including sub-directories</summary><br><b>
+</b></details>
+
+#### Python OS
+
+<details>
+<summary>How to print current working directory?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Given the path <code>/dir1/dir2/file1</code> print the file name (file1)</summary><br><b>
+</b></details>
+
+<details>
+<summary>Given the path <code>/dir1/dir2/file1</code> print the name of the directory where the file resides (dir2)</summary><br><b>
+</b></details>
+
+<details>
+<summary>Given the path <code>/dir1/dir2/file1</code> print the path without the file name (/dir1/dir2)</summary><br><b>
+</b></details>
+
+<details>
+<summary>How do you execute shell commands using Python?</summary><br><b>
 </b></details>
 
 #### Python Regex
@@ -5650,6 +5796,10 @@ The most used projects are the Elasticserach, Logstash and Kibana. Also known as
 5. The user creates a dashboard which composed out of the visualization created earlier
 </b></details>
 
+<details>
+<summary>You are running an app which outputs several log files (without timestamps). What do you do in order to process the information they include and display it in Kibana? you can ask for additional information if required for answering this question</summary><br><b>
+</b></details>
+
 ##### Elasticsearch
 
 <details>
@@ -5780,6 +5930,12 @@ From the official docs:
 From the official docs:
 
 "Kibana is an open source analytics and visualization platform designed to work with Elasticsearch. You use Kibana to search, view, and interact with data stored in Elasticsearch indices. You can easily perform advanced data analysis and visualize your data in a variety of charts, tables, and maps."
+</b></details>
+
+<details>
+<summary>You see in Kibana, after clicking on Discover, "561 hits". What does it mean?</summary><br><b>
+
+Total number of documents matching the search results. If not query used then simply the total number of documents.
 </b></details>
 
 <details>
@@ -5917,7 +6073,29 @@ It's an architecture in which data is and retrieved from a single, non-shared, s
 
 ## General
 
-##### HTTP
+<details>
+<summary>Define or Explain what is an API</summary><br><b>
+
+I like this definition from [here](https://blog.christianposta.com/microservices/api-gateways-are-going-through-an-identity-crisis):
+
+"An explicitly and purposefully defined interface designed to be invoked over a network that enables software developers to get programmatic access to data and functionality within an organization in a controlled and comfortable way."
+</b></details>
+
+#### Jira
+
+<details>
+<summary>Explain/Demonstrate the following types in Jira:
+
+  * Epic
+  * Story
+  * Task</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is a project in Jira?</summary><br><b>
+</b></details>
+
+#### HTTP
 
 <details>
 <summary>What is HTTP?</summary><br><b>
