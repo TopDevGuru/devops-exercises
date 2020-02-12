@@ -2532,7 +2532,7 @@ A configuration is a root module along with a tree of child modules that are cal
 
 <details>
 <summary>What is HCL?</summary><br><b>
-HCL stands for Hashicorp Configuration Language. It is the language Hashicorp made to use as the configuration language for a number of its tools, including terraform.
+HCL stands for Hashicorp Conviguration Language. It is the language Hashicorp made to use as the configuration language for a number of its tools, including terraform.
 </b></details>
 
 <details>
@@ -2807,6 +2807,14 @@ For example, you can use it to set up ELK stack where the services are: elastics
 </b></details>
 
 <details>
+<summary>Where can you store Docker images?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is Docker Hub?</summary><br><b>
+</b></details>
+
+<details>
 <summary>What is the difference between Docker Hub and Docker cloud?</summary><br><b>
 
 Docker Hub is a native Docker registry service which allows you to run pull
@@ -2818,8 +2826,7 @@ Swarm management which means you can create new swarms in Docker Cloud.
 </b></details>
 
 <details>
-<summary>Where Docker images are stored?</summary><br><b>
-In DockerHub
+<summary>What is Docker Repository?</summary><br><b>
 </b></details>
 
 <details>
@@ -4765,11 +4772,6 @@ func main() {
 }
 ```
 </summary><br><b>
-
-Constants in Go can only be declared using constant expressions.
-But `x`, `y` and their sum is variable.
-<br>
-<code>const initializer x + y is not a constant</code>
 </b></details>
 
 <details>
@@ -4793,21 +4795,10 @@ func main() {
 }
 ```
 </summary><br><b>
-
-Go's iota identifier is used in const declarations to simplify definitions of incrementing numbers. Because it can be used in expressions, it provides a generality beyond that of simple enumerations.
-<br>
-`x` and `y` in the first iota group, `z` in the second.
-<br>
-[Iota page in Go Wiki](https://github.com/golang/go/wiki/Iota)
 </b></details>
 
 <details>
 <summary>What _ is used for in Go?</summary><br><b>
-	
-It avoids having to declare all the variables for the returns values.
-It is called the [blank identifier](https://golang.org/doc/effective_go.html#blank).
-<br>
-[answer in SO](https://stackoverflow.com/questions/27764421/what-is-underscore-comma-in-a-go-declaration#answer-27764432)
 </b></details>
 
 <details>
@@ -4828,8 +4819,6 @@ func main() {
 }
 ```
 </summary><br><b>
-
-Since the first iota is declared with the value `3` (` + 3`), the next one has the value `4`
 </b></details>
 
 ## Mongo
@@ -5974,6 +5963,10 @@ Total number of documents matching the search results. If not query used then si
 <summary>What is Filebeat?</summary><br><b>
 </b></details>
 
+<details>
+<summary>What are filebeat modules?</summary><br><b>
+</b></details>
+
 <a name="elastic-advanced"></a>
 #### :star: Advnaced
 
@@ -6384,6 +6377,10 @@ pain points they are dealing with <br>
 
 This is a great way to figure how managers deal with unplanned work, and how good they are at 
 setting expectations with projects.
+</b></details>
+
+<details>
+<summary>Why I should NOT join you? (or 'what you don't like about working here?')</summary><br><b>
 </b></details>
 
 <details>
