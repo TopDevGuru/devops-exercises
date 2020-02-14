@@ -2532,7 +2532,7 @@ A configuration is a root module along with a tree of child modules that are cal
 
 <details>
 <summary>What is HCL?</summary><br><b>
-HCL stands for Hashicorp Conviguration Language. It is the language Hashicorp made to use as the configuration language for a number of its tools, including terraform.
+HCL stands for Hashicorp Configuration Language. It is the language Hashicorp made to use as the configuration language for a number of its tools, including terraform.
 </b></details>
 
 <details>
@@ -2807,14 +2807,6 @@ For example, you can use it to set up ELK stack where the services are: elastics
 </b></details>
 
 <details>
-<summary>Where can you store Docker images?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is Docker Hub?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is the difference between Docker Hub and Docker cloud?</summary><br><b>
 
 Docker Hub is a native Docker registry service which allows you to run pull
@@ -2826,7 +2818,8 @@ Swarm management which means you can create new swarms in Docker Cloud.
 </b></details>
 
 <details>
-<summary>What is Docker Repository?</summary><br><b>
+<summary>Where Docker images are stored?</summary><br><b>
+In DockerHub
 </b></details>
 
 <details>
@@ -4772,6 +4765,11 @@ func main() {
 }
 ```
 </summary><br><b>
+
+Constants in Go can only be declared using constant expressions.
+But `x`, `y` and their sum is variable.
+<br>
+<code>const initializer x + y is not a constant</code>
 </b></details>
 
 <details>
@@ -4795,10 +4793,21 @@ func main() {
 }
 ```
 </summary><br><b>
+
+Go's iota identifier is used in const declarations to simplify definitions of incrementing numbers. Because it can be used in expressions, it provides a generality beyond that of simple enumerations.
+<br>
+`x` and `y` in the first iota group, `z` in the second.
+<br>
+[Iota page in Go Wiki](https://github.com/golang/go/wiki/Iota)
 </b></details>
 
 <details>
 <summary>What _ is used for in Go?</summary><br><b>
+	
+It avoids having to declare all the variables for the returns values.
+It is called the [blank identifier](https://golang.org/doc/effective_go.html#blank).
+<br>
+[answer in SO](https://stackoverflow.com/questions/27764421/what-is-underscore-comma-in-a-go-declaration#answer-27764432)
 </b></details>
 
 <details>
@@ -4819,8 +4828,149 @@ func main() {
 }
 ```
 </summary><br><b>
+
+Since the first iota is declared with the value `3` (` + 3`), the next one has the value `4`
 </b></details>
 
+<details>
+<summary>What will be the output of the following block of code?:
+
+```
+package main
+ 
+import (
+	"fmt"
+	"sync"
+	"time"
+)
+ 
+func main() {
+	var wg sync.WaitGroup
+	
+	wg.Add(1)
+	go func() {
+		time.Sleep(time.Second * 2)
+		fmt.Println("1")
+		wg.Done()
+	}()
+
+	go func() {
+		fmt.Println("2")
+	}()
+
+	wg.Wait()
+	fmt.Println("3")
+}
+```
+</summary><br><b>
+
+Output: 2 1 3
+
+[Aritcle about sync/waitgroup](https://tutorialedge.net/golang/go-waitgroup-tutorial/)
+
+[Golang package sync](https://golang.org/pkg/sync/)
+</b></details>
+
+<details>
+<summary>What will be the output of the following block of code?:
+
+```
+package main
+
+import (
+	"fmt"
+)
+
+func mod1(a []int) {
+	for i := range a {
+		a[i] = 5
+	}
+	
+	fmt.Println("1:", a)
+}
+
+func mod2(a []int) {
+	a = append(a, 125) // !
+	
+	for i := range a {
+		a[i] = 5
+	}
+	
+	fmt.Println("2:", a)
+}
+
+func main() {
+	sl := []int{1, 2, 3, 4}
+	mod1(s1)
+	fmt.Println("1:", s1)
+
+	s2 := []int{1, 2, 3, 4}
+	mod2(s2)
+	fmt.Println("2:", s2)
+}
+```
+</summary><br><b>
+
+Output: <code><br>
+1 [5 5 5 5]<br>
+1 [5 5 5 5]<br>
+2 [5 5 5 5 5]<br>
+2 [1 2 3 4]<br>
+</code>
+
+In `mod1` a is link, and when we're using `a[i]`, we're changing `s1` value to. 
+But in `mod2`, `append` creats new slice, and we're changing only `a` value, not `s2`.
+
+[Aritcle about arrays](https://golangbot.com/arrays-and-slices/),
+[Blog post about `append`](https://blog.golang.org/slices)
+</b></details>
+
+<details>
+<summary>What will be the output of the following block of code?:
+
+```
+package main
+
+import (
+	"container/heap"
+	"fmt"
+)
+
+// An IntHeap is a min-heap of ints.
+type IntHeap []int
+
+func (h IntHeap) Len() int           { return len(h) }
+func (h IntHeap) Less(i, j int) bool { return h[i] < h[j] }
+func (h IntHeap) Swap(i, j int)      { h[i], h[j] = h[j], h[i] }
+
+func (h *IntHeap) Push(x interface{}) {
+	// Push and Pop use pointer receivers because they modify the slice's length,
+	// not just its contents.
+	*h = append(*h, x.(int))
+}
+
+func (h *IntHeap) Pop() interface{} {
+	old := *h
+	n := len(old)
+	x := old[n-1]
+	*h = old[0 : n-1]
+	return x
+}
+
+func main() {
+	h := &IntHeap{4, 8, 3, 6}
+	heap.Init(h)
+	heap.Push(h, 7)
+  
+  fmt.Println((*h)[0])
+}
+```
+</summary><br><b>
+
+Output: 3
+
+[Golang container/heap package](https://golang.org/pkg/container/heap/)
+</b></details>
 ## Mongo
 
 <a name="mongo-beginner"></a>
@@ -5963,10 +6113,6 @@ Total number of documents matching the search results. If not query used then si
 <summary>What is Filebeat?</summary><br><b>
 </b></details>
 
-<details>
-<summary>What are filebeat modules?</summary><br><b>
-</b></details>
-
 <a name="elastic-advanced"></a>
 #### :star: Advnaced
 
@@ -6377,10 +6523,6 @@ pain points they are dealing with <br>
 
 This is a great way to figure how managers deal with unplanned work, and how good they are at 
 setting expectations with projects.
-</b></details>
-
-<details>
-<summary>Why I should NOT join you? (or 'what you don't like about working here?')</summary><br><b>
 </b></details>
 
 <details>
