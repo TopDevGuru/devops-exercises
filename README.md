@@ -2,7 +2,7 @@
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **871** questions
+:bar_chart: &nbsp;There are currently **881** questions
 
 :warning: &nbsp;You can use these for preparing for an interview but most of the questions and exercises don't represent an actual interview. Please read [Q&A](common-qa.md) for more details
 
@@ -315,11 +315,6 @@ Note: cross-dependency is when you have two or more changes to separate projects
 
 <details>
 <summary>What is Jenkins? What have you used it for?</summary><br><b>
-
-Jenkins is an open source automation tool written in Java with plugins built for Continuous Integration purpose. Jenkins is used to build and test your software projects continuously making it easier for developers to integrate changes to the project, and making it easier for users to obtain a fresh build. It also allows you to continuously deliver your software by integrating with a large number of testing and deployment technologies.
-
-Jenkins integrates development life-cycle processes of all kinds, including build, document, test, package, stage, deploy, static analysis and much more.
-
 </b></details>
 
 <details>
@@ -405,7 +400,7 @@ You can describe the UI way to add new slaves but better to explain how to do in
 <summary>How would you implement an option of a starting a build from a certain stage and not from the beginning?</summary><br><b>
 </b></details>
 
-##### Jenkins Dev
+#### Jenkins Dev
 
 <details>
 <summary>Do you have experience with developing a Jenkins plugin? Can you describe this experience?</summary><br><b>
@@ -413,6 +408,14 @@ You can describe the UI way to add new slaves but better to explain how to do in
 
 <details>
 <summary>Have you written Jenkins scripts? If yes, what for and how they work?</summary><br><b>
+</b></details>
+
+#### Jenkins Integration
+
+<details>
+<summary>How would you collect logs from Jenkins builds (not master) and display them to user via Kibana? Describe the process, components, etc.<br>
+<img src="images/jenkins/jenkins-to-kibana.png" width="621x;" height="171px;"/>
+</summary><br><b>
 </b></details>
 
 ## Cloud 
@@ -1921,6 +1924,14 @@ fork() is used for creating a new process. It does so by cloning the calling pro
 </b></details>
 
 <details>
+<summary>What system call is used for listing files?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What system call is used for creating a new process?</summary><br><b>
+</b></details>
+
+<details>
 <summary>What are the differences between exec() and fork()?</summary><br><b>
 </b></details>
 
@@ -1990,11 +2001,7 @@ These system calls are reading the file <code>/my/file</code> and 5 is the file 
 </b></details>
 
 <details>
-<summary>What system call is used for listing files?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What system call is used for creating a new process?</summary><br><b>
+<summary>Describe three different ways to remove a file (or its content)</summary><br><b>
 </b></details>
 
 <details>
@@ -2812,6 +2819,14 @@ For example, you can use it to set up ELK stack where the services are: elastics
 </b></details>
 
 <details>
+<summary>Where can you store Docker images?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is Docker Hub?</summary><br><b>
+</b></details>
+
+<details>
 <summary>What is the difference between Docker Hub and Docker cloud?</summary><br><b>
 
 Docker Hub is a native Docker registry service which allows you to run pull
@@ -2823,8 +2838,7 @@ Swarm management which means you can create new swarms in Docker Cloud.
 </b></details>
 
 <details>
-<summary>Where Docker images are stored?</summary><br><b>
-In DockerHub
+<summary>What is Docker Repository?</summary><br><b>
 </b></details>
 
 <details>
@@ -5845,8 +5859,6 @@ HTTP Header Injection vulnerabilities occur when user input is insecurely includ
 <summary>Explain what is Buffer Overflow</summary><br><b>
 
 A buffer overflow (or buffer overrun) occurs when the volume of data exceeds the storage capacity of the memory buffer. As a result, the program attempting to write the data to the buffer overwrites adjacent memory locations.
-
-
 </b></details>
 
 ##### Containers
@@ -6116,6 +6128,10 @@ Total number of documents matching the search results. If not query used then si
 
 <details>
 <summary>What is Filebeat?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What are filebeat modules?</summary><br><b>
 </b></details>
 
 <a name="elastic-advanced"></a>
@@ -6531,6 +6547,10 @@ setting expectations with projects.
 </b></details>
 
 <details>
+<summary>Why I should NOT join you? (or 'what you don't like about working here?')</summary><br><b>
+</b></details>
+
+<details>
 <summary>What was your favorite project you've worked on?</summary><br><b>
 
 This can give you insights in some of the cool projects a company is working on, and if 
@@ -6771,6 +6791,7 @@ Below you can find several exercises
 
 * [Writing a Dockerfile and running a container](exercises/write_dockerfile_run_container.md)
 * [Elasticsearch & Kibana on AWS](exercises/elk_kibana_aws.md)
+* [ELK & Filebeat](exercises/eflk.md)
 * [Ansible, Minikube and Docker](exercises/ansible_minikube_docker.md)
 * [Cloud Slack bot](exercises/cloud_slack_bot.md)
 * [Jenkins: writing scripts](exercises/jenkins_scripts.md)
