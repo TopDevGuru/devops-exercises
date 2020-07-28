@@ -2,9 +2,9 @@
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **1203** questions
+:bar_chart: &nbsp;There are currently **1250** questions
 
-:busts_in_silhouette: &nbsp;[Join](https://www.facebook.com/groups/538897960007080) our [Facebook group](https://www.facebook.com/groups/538897960007080) or follow us on [Twitter](https://twitter.com/devopsbit) for additional daily exercises, articles and more resources on DevOps
+:busts_in_silhouette: &nbsp;[Join](https://www.facebook.com/groups/538897960007080) our [Facebook group](https://www.facebook.com/groups/538897960007080) for additional exercises, articles and more resources on DevOps
 
 :warning: &nbsp;You can use these for preparing for an interview but most of the questions and exercises don't represent an actual interview. Please read [Q&A](common-qa.md) for more details
 
@@ -22,57 +22,57 @@
 <center>
 <table>
   <tr>
-    <td align="center"><a href="#devops"><img src="images/devops.png" width="70px;" height="75px;" alt="DevOps" /><br /><b>DevOps</b></a><br /><sub><a href="#devops-beginner">Beginner :baby:</a></sub><br><sub><a href="#devops-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#jenkins"><img src="images/jenkins.png" width="85px;" height="85px;" alt="Jenkins"/><br /><b>Jenkins</b></a><br /><sub><a href="#jenkins-beginner">Beginner :baby:</a></sub><br><sub><a href="#jenkins-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#git"><img src="images/git.png" width="80px;" height="75px;" alt="Git"/><br /><b>Git</b></a><br /><sub><a href="#git-beginner">Beginner :baby:</a></sub><br><sub><a href="#git-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#devops"><img src="images/devops.png" width="70px;" height="75px;" alt="DevOps" /><br /><b>DevOps</b></a></td>
+    <td align="center"><a href="#jenkins"><img src="images/jenkins.png" width="85px;" height="85px;" alt="Jenkins"/><br /><b>Jenkins</b></a></td>
+    <td align="center"><a href="#git"><img src="images/git.png" width="80px;" height="75px;" alt="Git"/><br /><b>Git</b></a></td>
     <td align="center"><a href="#ansible"><img src="images/ansible.png" width="75px;" height="75px;" alt="ansible"/><br /><b>Ansible</b></a></td>
-    <td align="center"><a href="#Network"><img src="images/network.png" width="80x;" height="75px;" alt="Network"/><br /><b>Network</b></a><br /><sub><a href="#network-beginner">Beginner :baby:</a></sub><br><sub><a href="#network-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#linux"><img src="images/linux.png" width="75x;" height="75px;" alt="Linux"/><br /><b>Linux</b></a><br /><sub><a href="#linux-beginner">Beginner :baby:</a></sub><br><sub><a href="#linux-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#terraform"><img src="images/terraform.png" width="70px;" height="75px;" alt="Terraform"/><br /><b>Terraform</b></a><br /><sub><a href="#terraform-beginner">Beginner :baby:</a></sub><br><sub><a href="#terraform-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#docker"><img src="images/docker.png" width="70px;" height="75px;" alt="Docker"/><br /><b>Docker</b></a><br /><sub><a href="#docker-beginner">Beginner :baby:</a></sub><br><sub><a href="#docker-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#Network"><img src="images/network.png" width="80x;" height="75px;" alt="Network"/><br /><b>Network</b></a></td>
+    <td align="center"><a href="#linux"><img src="images/linux.png" width="75x;" height="75px;" alt="Linux"/><br /><b>Linux</b></a></td>
+    <td align="center"><a href="#terraform"><img src="images/terraform.png" width="70px;" height="75px;" alt="Terraform"/><br /><b>Terraform</b></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="#coding"><img src="images/coding.png" width="75px;" height="75px;" alt="coding"/><br /><b>Coding</b></a><br /><sub><a href="#coding-beginner">Beginner :baby:</a></sub><br><sub><a href="#coding-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#python"><img src="images/python.png" width="80px;" height="75px;" alt="Python"/><br /><b>Python</b></a><br /><sub><a href="#python-beginner">Beginner :baby:</a></sub><br><sub><a href="#python-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#go"><img src="images/Go.png" width="75px;" height="75px;" alt="go"/><br /><b>Go</b></a><br /><sub><a href="#go-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#shell-scripting"><img src="images/bash.png" width="70px;" height="75px;" alt="Bash"/><br /><b>Shell Scripting</b></a><br /><sub><a href="#shell-scripting-beginner">Beginner :baby:</a></sub><br><sub><a href="#shell-scripting-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#coding"><img src="images/coding.png" width="75px;" height="75px;" alt="coding"/><br /><b>Coding</b></a></td>
+    <td align="center"><a href="#python"><img src="images/python.png" width="80px;" height="75px;" alt="Python"/><br /><b>Python</b></a></td>
+    <td align="center"><a href="#go"><img src="images/Go.png" width="75px;" height="75px;" alt="go"/><br /><b>Go</b></a></td>
+    <td align="center"><a href="#shell-scripting"><img src="images/bash.png" width="70px;" height="75px;" alt="Bash"/><br /><b>Shell Scripting</b></a></td>
     <td align="center"><a href="#kubernetes"><img src="images/kubernetes.png" width="75px;" height="75px;" alt="kubernetes"/><br /><b>Kubernetes</b></a></td>
-    <td align="center"><a href="#prometheus"><img src="images/prometheus.png" width="75px;" height="75px;" alt="Prometheus"/><br /><b>Prometheus</b></a><br /><sub><a href="#prometheus-beginner">Beginner :baby:</a></sub><br><sub><a href="#prometheus-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#mongo"><img src="images/mongo.png" width="75px;" height="75px;" alt="Mongo"/><br /><b>Mongo</b></a><br /><sub><a href="#mongo-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#sql"><img src="images/sql.png" width="75px;" height="75px;" alt="sql"/><br /><b>SQL</b></a><br /><sub><a href="#sql-beginner">Beginner :baby:</a></sub><br><sub><a href="#sql-advanced">Advanced :star:</a></sub></td>
+    <td align="center"><a href="#prometheus"><img src="images/prometheus.png" width="75px;" height="75px;" alt="Prometheus"/><br /><b>Prometheus</b></a></td>
+    <td align="center"><a href="#mongo"><img src="images/mongo.png" width="75px;" height="75px;" alt="Mongo"/><br /><b>Mongo</b></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="#cloud"><img src="images/cloud.png" width="110px;" height="75px;" alt="Cloud"/><br /><b>Cloud</b></a><br /><sub><a href="#cloud-beginner">Beginner :baby:</a></sub><br><sub></td>
+    <td align="center"><a href="#cloud"><img src="images/cloud.png" width="110px;" height="75px;" alt="Cloud"/><br /><b>Cloud</b></a></td>
     <td align="center"><a href="#aws"><img src="images/aws.png" width="75px;" height="75px;" alt="aws"/><br /><b>AWS</b></a></td>
-    <td align="center"><a href="#azure"><img src="images/azure.png" width="75px;" height="75px;" alt="azure"/><br /><b>Azure</b></a><br /><sub><a href="#azure-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#gcp"><img src="images/googlecloud.png" width="80px;" height="75px;" alt="Google Cloud Platform"/><br /><b>Google Cloud Platform</b></a><br /><sub><a href="#gcp-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#openstack"><img src="images/openstack.png" width="75px;" height="75px;" alt="openstack"/><br /><b>OpenStack</b></a><br /><sub><a href="#openstack-beginner">Beginner :baby:</a></sub><br><sub><a href="#openstack-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#security"><img src="images/security.png" width="75px;" height="75px;" alt="security"/><br /><b>Security</b></a><br /><sub><a href="#security-beginner">Beginner :baby:</a></sub><br><sub><a href="#security-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#puppet"><img src="images/puppet.png" width="75px;" height="75px;" alt="puppet"/><br /><b>Puppet</b></a><br /><sub><a href="#puppet-beginner">Beginner :baby:</a></sub><br><sub><a href="#puppet-advanced">Advanced :star:</a></sub></td>
-    <td align="center"><a href="#openshift"><img src="images/openshift.png" width="75px;" height="75px;" alt="OpenShift"/><br /><b>OpenShift</b></a><br /><sub><a href="#openshift-beginner">Beginner :baby:</a></sub><br><sub></td>
+    <td align="center"><a href="#azure"><img src="images/azure.png" width="75px;" height="75px;" alt="azure"/><br /><b>Azure</b></a></td>
+    <td align="center"><a href="#gcp"><img src="images/googlecloud.png" width="80px;" height="75px;" alt="Google Cloud Platform"/><br /><b>Google Cloud Platform</b></a></td>
+    <td align="center"><a href="#openstack"><img src="images/openstack.png" width="75px;" height="75px;" alt="openstack"/><br /><b>OpenStack</b></a></td>
+    <td align="center"><a href="#security"><img src="images/security.png" width="75px;" height="75px;" alt="security"/><br /><b>Security</b></a></td>
+    <td align="center"><a href="#puppet"><img src="images/puppet.png" width="75px;" height="75px;" alt="puppet"/><br /><b>Puppet</b></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="#monitoring"><img src="images/monitoring.png" width="75px;" height="75px;" alt="Monitoring"/><br /><b>Monitoring</b></a><br /><sub><a href="#monitoring-beginner">Beginner :baby:</a></sub><br><sub></td>
+    <td align="center"><a href="#monitoring"><img src="images/monitoring.png" width="75px;" height="75px;" alt="Monitoring"/><br /><b>Monitoring</b></a></td>
     <td align="center"><a href="#elastic"><img src="images/elastic.png" width="110px;" height="75px;" alt="Elastic"/><br /><b>Elastic</b></a></td>
-    <td align="center"><a href="#virtualization"><img src="images/virtualization.png" width="75px;" height="75px;" alt="Virtualization"/><br /><b>Virtualization</b></a><br /><sub><a href="#virtualization-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#dns"><img src="images/dns.png" width="75px;" height="75px;" alt="DNS"/><br /><b>DNS</b></a><br /><sub><a href="#dns-beginner">Beginner :baby:</a></sub><br><sub></td>
+    <td align="center"><a href="#virtualization"><img src="images/virtualization.png" width="75px;" height="75px;" alt="Virtualization"/><br /><b>Virtualization</b></a></td>
+    <td align="center"><a href="#dns"><img src="images/dns.png" width="75px;" height="75px;" alt="DNS"/><br /><b>DNS</b></a></td>
     <td align="center"><a href="#operating-system"><img src="images/os.png" width="75px;" height="75px;" alt="Operating System"/><br /><b>Operating System</b></a></td>
     <td align="center"><a href="#distributed"><img src="images/distributed.png" width="110px;" height="75px;" alt="Distributed"/><br /><b>Distributed</b></a></td>
-    <td align="center"><a href="#general"><img src="images/general.png" width="110px;" height="75px;" alt="General"/><br /><b>General</b></a><br /><sub><a href="#general-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#HR"><img src="images/HR.png" width="110px;" height="75px;" alt="HR"/><br /><b>HR</b></a></td>
+    <td align="center"><a href="#general"><img src="images/general.png" width="110px;" height="75px;" alt="General"/><br /><b>General</b></a></td>
   </tr>
   <tr>
     <td align="center"><a href="#testing"><img src="images/testing.png" width="75px;" height="75px;" alt="Testing"/><br /><b>Testing</b></a></td>
     <td align="center"><a href="#databases"><img src="images/databases.png" width="75px;" height="75px;" alt="Databases"/><br /><b>Databases</b></a></td>
-    <td align="center"><a href="#regex"><img src="images/regex.png" width="75ph;" height="75px;" alt="RegEx"/><br /><b>Regex</b></a><br /><sub><a href="#regex-beginner">Beginner :baby:</a></sub><br><sub></td>
-    <td align="center"><a href="#design"><img src="images/design.png" width="110px;" height="75px;" alt="Design"/><br /><b>Design</b></a></td>
+    <td align="center"><a href="#regex"><img src="images/regex.png" width="75ph;" height="75px;" alt="RegEx"/><br /><b>Regex</b></a></td>
+    <td align="center"><a href="#system-design"><img src="images/design.png" width="110px;" height="75px;" alt="Design"/><br /><b>System Design</b></a></td>
     <td align="center"><a href="#hardware"><img src="images/hardware.png" width="110px;" height="75px;" alt="Hardware"/><br /><b>Hardware</b></a></td>
     <td align="center"><a href="#big-data"><img src="images/big-data.png" width="110px;" height="75px;" alt="Big Data"/><br /><b>Big Data</b></a></td>
     <td align="center"><a href="#questions-you-ask"><img src="images/you.png" width="110px;" height="75px;" alt="you"/><br /><b>Questions you ask</b></a></td>
-    <td align="center"><a href="#exercises"><img src="images/exercises.png" width="110px;" height="75px;" alt="Exercises"/><br /><b>Exercises</b></a></td>
   </tr>
   <tr>
     <td align="center"><a href="#certificates"><img src="images/certificates.png" width="75px;" height="75px;" alt="Certificates"/><br /><b>Certificates</b></a></td>
+    <td align="center"><a href="#docker"><img src="images/docker.png" width="70px;" height="75px;" alt="Docker"/><br /><b>Docker</b></a></td>
+    <td align="center"><a href="#sql"><img src="images/sql.png" width="75px;" height="75px;" alt="sql"/><br /><b>SQL</b></a></td>
+    <td align="center"><a href="#openshift"><img src="images/openshift.png" width="75px;" height="75px;" alt="OpenShift"/><br /><b>OpenShift</b></a></td>
+    <td align="center"><a href="#HR"><img src="images/HR.png" width="110px;" height="75px;" alt="HR"/><br /><b>HR</b></a></td>
+    <td align="center"><a href="#exercises"><img src="images/exercises.png" width="110px;" height="75px;" alt="Exercises"/><br /><b>Exercises</b></a></td>
   </tr>
 </table>
 </center>
@@ -81,9 +81,6 @@
 <!-- ALL-TOPICS-LIST:END -->
 
 ## DevOps
-
-<a name="devops-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What is DevOps?</summary><br><b>
@@ -296,8 +293,6 @@ One can argue whether it's per company definition or a global one but at least a
 <summary>Is it right to say implementing or practicing DevOps leads to more secure software?</summary><br><b>
 </b></details>
 
-<a name="devops-advanced"></a>
-#### :star: Advanced
 
 <details>
 <summary>Tell me how you perform plan capacity for your CI/CD resources (e.g. servers, storage, etc.)</summary><br><b>
@@ -344,8 +339,6 @@ Note: cross-dependency is when you have two or more changes to separate projects
 
 ## Jenkins
 
-<a name="jenkins-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What is Jenkins? What have you used it for?</summary><br><b>
@@ -413,8 +406,6 @@ Jenkins integrates development life-cycle processes of all kinds, including buil
 You can describe the UI way to add new slaves but better to explain how to do in a way that scales like a script or using dynamic source for slaves like one of the existing clouds.
 </b></details>
 
-<a name="jenkins-advanced"></a>
-#### :star: Advanced
 
 <details>
 <summary>How to acquire multiple slaves for one specific build?</summary><br><b>
@@ -458,9 +449,6 @@ You can describe the UI way to add new slaves but better to explain how to do in
 </b></details>
 
 ## Cloud 
-
-<a name="cloud-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What is Cloud Computing? What is a Cloud Provider?</summary><br><b>
@@ -833,6 +821,12 @@ More on storage classes [here](https://aws.amazon.com/s3/storage-classes)
   * Intelligent-Tiering</summary><br><b>
 
 Glacier Deep Archive
+</b></details>
+
+<details>
+<summary>What Glacier retrieval options are available for the user?</summary><br><b>
+
+Expedited, Standard and Bulk
 </b></details>
 
 <details>
@@ -1782,8 +1776,6 @@ Learn more about it [here](https://aws.amazon.com/sqs)
 
 ## Network
 
-<a name="network-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What is Ethernet?</summary><br><b>
@@ -2051,9 +2043,6 @@ The exact meaning is usually depends on the context but overall data plane refer
 There is also "Management Plane" which refers to monitoring and management functions.
 </b></details>
 
-<a name="network-advanced"></a>
-#### :star: Advanced
-
 <details>
 <summary>Explain Spanning Tree Protocol (STP)</summary><br><b>
 </b></details>
@@ -2109,9 +2098,6 @@ There is also "Management Plane" which refers to monitoring and management funct
 </b></details>
 
 ## Linux
-
-<a name="linux-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What is your experience with Linux?</summary><br><b>
@@ -2173,6 +2159,8 @@ mv command.
 
 <details>
 <summary>What are hidden files/directories? How to list them?</summary><br><b>
+
+`ls -a`
 </b></details>
 
 <details>
@@ -2183,7 +2171,7 @@ Most likely the default/generated $PATH was somehow modified or overridden thus 
 This issue could also happen if bash_profile or any configuration file of your interpreter was wrongly modified, causing erratics behaviours.
 You would solve this by fixing your $PATH variable:
 
-As to fix it there are serveral options:
+As to fix it there are several options:
 
 1. Manually adding what you need to your $PATH <code>PATH="$PATH":/user/bin:/..etc</code> 
 2. You have your weird env variables backed up.
@@ -2208,7 +2196,6 @@ With cron, tasks are scheduled using the following format:
 The tasks are stored in a cron file, you can write in it using <code>crontab -e</code>
 
 Alternatively if you are using a distro with systemd it's recommended to use systemd timers.
-
 </b></details>
 
 <details>
@@ -2484,7 +2471,7 @@ Each number has different meaning, based on how the application was developed.
 I consider this as a good blog post to read more about it: https://shapeshed.com/unix-exit-codes
 </b></details>
 
-##### Linux - Storage & Filesystem
+##### Linux Disk & Filesystem
 
 <details>
 <summary>What's an inode?</summary><br><b>
@@ -2534,6 +2521,12 @@ True
 </b></details>
 
 <details>
+<summary>Can you check what type of filesystem is used in /home?</summary><br><b>
+
+There are many answers for this question. One way is running `df -T`
+</b></details>
+
+<details>
 <summary>What is a swap partition? What is it used for?</summary><br><b>
 </b></details>
 
@@ -2550,6 +2543,8 @@ True
 
 <details>
 <summary>How would you check what is the size of a certain directory?</summary><br><b>
+
+`du -sh`
 </b></details>
 
 <details>
@@ -2619,7 +2614,45 @@ True
 False. /tmp is cleared upon system boot while /var/tmp is cleared every a couple of days or not cleared at all (depends on distro).
 </b></details>
 
-#### Processes
+#### Linux Performance Analysis
+
+<details>
+<summary>How to check what is the current load average?</summary><br><b>
+
+One can use `uptime` or `top`
+</b></details>
+
+<details>
+<summary>You know how to see the load average, great. but what each part of it means? for example 1.43, 2.34, 2.78</summary><br><b>
+
+[This article](http://www.brendangregg.com/blog/2017-08-08/linux-load-averages.html) summarizes the load average topic in a great way
+</b></details>
+
+<details>
+<summary>How to check process usage?</summary><br><b>
+
+pidstat
+</b></details>
+
+<details>
+<summary>How to check disk I/O?</summary><br><b>
+
+`iostat -xz 1`
+</b></details>
+
+<details>
+<summary>How to check how much free memory a system has? How to check memory consumption by each process?</summary><br><b>
+
+You can use the commands <code>top</code> and <code>free</code>
+</b></details>
+
+<details>
+<summary>How to check TCP stats?</summary><br><b>
+
+sar -n TCP,ETCP 1
+</b></details>
+
+#### Linux Processes
 
 <details>
 <summary>How to run a process in the background and why to do that in the first place?</summary><br><b>
@@ -2741,12 +2774,6 @@ If you mention at any point ps command with arugments, be familiar with what the
 <summary>Find all the files which end with '.yml' and replace the number 1 in 2 in each file</summary><br><b>
 
 find /some_dir -iname \*.yml -print0 | xargs -0 -r sed -i "s/1/2/g"
-</b></details>
-
-<details>
-<summary>How to check how much free memory a system has? How to check memory consumption by each process?</summary><br><b>
-
-You can use the commands <code>top</code> and <code>free</code>
 </b></details>
 
 <details>
@@ -3158,9 +3185,6 @@ It's used in commands to mark the end of commands options. One common example is
   * which
 </b></details>
 
-<a name="linux-advanced"></a>
-#### :star: Advanced
-
 #### System Calls
 
 <details>
@@ -3272,6 +3296,12 @@ These system calls are reading the file <code>/my/file</code> and 5 is the file 
 </b></details>
 
 <details>
+<summary>What is context switch?</summary><br><b>
+
+From [wikipedia](https://en.wikipedia.org/wiki/Context_switch): a context switch is the process of storing the state of a process or thread, so that it can be restored and resume execution at a later point
+</b></details>
+
+<details>
 <summary>You found there is a server with high CPU load but you didn't find a process with high CPU. How is that possible?</summary><br><b>
 </b></details>
 
@@ -3321,13 +3351,25 @@ This is a good article about the topic: https://ops.tips/blog/how-linux-creates-
 <summary>You executed a script and while still running, it got accidentally removed. Is it possible to restore the script while it's still running?</summary><br><b>
 </b></details>
 
-#### Memory
+#### Linux Memory
 
 <details>
 <summary>What is the difference between MemFree and MemAvailable in /proc/meminfo?</summary><br><b>
 
 MemFree - The amount of unused physical RAM in your system
 MemAvailable - The amount of available memory for new workloads (without pushing system to use swap) based on MemFree, Active(file), Inactive(file), and SReclaimable.
+</b></details>
+
+<details>
+<summary>What is virtual memory?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is the difference between paging and swapping?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Explain what is OOM killer</summary><br><b>
 </b></details>
 
 #### Distribution
@@ -3439,9 +3481,6 @@ Cache: Cache is usually used when processes reading and writing to the disk to m
 </b></details>
 
 ## Virtualization
-
-<a name="virtualization-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>Explain what is Virtualization</summary><br><b>
@@ -3800,9 +3839,6 @@ Gotenks = 32
 
 ## Terraform
 
-<a name="terraform-beginner"></a>
-#### :baby: Beginner
-
 <details>
 <summary>Explain what Terraform is and how does it works</summary><br><b>
 
@@ -3858,6 +3894,12 @@ HCL stands for Hashicorp Configuration Language. It is the language Hashicorp ma
 <summary>What <code>terraform.tfstate</code> file is used for?</summary><br><b> 
 
 It keeps track of the IDs of created resources so that Terraform knows what it is managing.
+</b></details>
+
+<details>
+<summary>How do you rename an existing resource?</summary><br><b> 
+
+terraform state mv
 </b></details>
 
 <details>
@@ -3945,9 +3987,6 @@ Output variables are named values that are sourced from the attributes of a modu
 </b></details>
 
 
-<a name="terraform-advanced"></a>
-#### :star: Advanced
-
 <details>
 <summary>Explain "Remote State". When would you use it and how?</summary><br><b>
   Terraform generates a `terraform.tfstate` json file that describes components/service provisioned on the specified provider. Remote  
@@ -3978,10 +4017,6 @@ Output variables are named values that are sourced from the attributes of a modu
 </b></details>
 
 ## Docker
-
-<a name="docker-beginner"></a>
-
-#### :baby: beginner
 
 <details>
 <summary>What is Docker? What are you using it for?</summary><br><b>
@@ -4145,9 +4180,6 @@ The major difference between a container and an image is the top writable layer.
 Because each container has its own writable container layer, and all changes are stored in this container layer, multiple containers can share access to the same underlying image and yet have their own data state.
 </b></details>
 
-<a name="docker-advanced"></a>
-#### :star: Advanced
-
 <details>
 <summary>What best practices are you familiar related to working with containers?</summary><br><b>
 </b></details>
@@ -4240,6 +4272,10 @@ False. A Kubernetes cluster consists of at least 1 master and 0 or more workers.
   * Container runtime - the engine runs the containers (Podman, Docker, ...)
 </b></details>
 
+<details>
+<summary>What is kubectl?</summary><br><b>
+</b></details>
+
 #### Basic Commands
 
 <details>
@@ -4252,6 +4288,41 @@ False. A Kubernetes cluster consists of at least 1 master and 0 or more workers.
 <summary>Which command you run to view all pods running on all namespaces?</code></summary><br><b>
 
 `kubectl get pods --all-namespaces`
+</b></details>
+
+<details>
+<summary>How to list all namespaces?</code></summary><br><b>
+
+`kubectl get namespaces`
+</b></details>
+
+<details>
+<summary>How to create a deployment?</code></summary><br><b>
+
+```
+cat << EOF | kubectl create -f -
+> apiVersion: v1
+> kind: Pod
+> metadata:
+>   name: nginx
+> spec:
+>   containers:
+>   - name: nginx
+>     image: nginx
+> EOF
+```
+</b></details>
+
+<details>
+<summary>How to print information on a specific pod?</code></summary><br><b>
+
+`kubectl describe pod pod_name`
+</b></details>
+
+<details>
+<summary>How to delete a pod?</code></summary><br><b>
+
+`kubectl delete pod pod_name`
 </b></details>
 
 <details>
@@ -4333,7 +4404,6 @@ open source toolkit used to manage k8s native applications, called operators, in
 3. Operator Metering - Enables usage reporting for operators that provide specialized services
 </b></details>
 
-
 <details>
 <summary>Describe in detail what is the Operator Lifecycle Manager</summary><br><b>
 
@@ -4347,26 +4417,6 @@ It includes:
 
   * catalog-operator - Resolving and installing ClusterServiceVersions the resource they specify.
   * olm-operator - Deploys applications defined by ClusterServiceVersion resource
-</b></details>
-
-#### Kubernetes Commands
-
-<details>
-<summary>What is kubectl?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you:
-
-  * Check the cluster status?
-  * Check the status of the nodes?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What the following commands do?
-
-  * kubectl get nodes
-  * kubectl get pods --all-namespaces</summary><br><b>
 </b></details>
 
 <details>
@@ -4393,9 +4443,6 @@ You can learn more [here](https://submariner-io.github.io)
 </b></details>
 
 ## Coding
-
-<a name="coding-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What programming language do you prefer to use for DevOps related tasks? Why specifically this one?</summary><br><b>
@@ -4545,9 +4592,6 @@ The average performance of the above algorithm is O(log n). Best performance can
 <summary>What is Integer Overflow? How is it handled?</summary><br><b>
 </b></details>
 
-<a name="coding-advanced"></a>
-#### :star: Advanced
-
 <details>
 <summary>Name 3 design patterns. Do you know how to implement (= provide an example) these design pattern in any language you'll choose?</summary><br><b>
 </b></details>
@@ -4574,9 +4618,6 @@ def find_triplets_sum_to_zero(li):
 </b></details>
 
 ## Python
-
-<a name="python-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What are some characteristics of the Python programming language?</summary><br><b>
@@ -4637,10 +4678,10 @@ You can usually use the function hash() to check an object mutability. If an obj
   * 1 == 'one'
   * 2 > 'one'</summary><br><b>
 
-  * False
-  * True
-  * False
-  * TypeError
+* False
+* True
+* False
+* TypeError
 </b></details>
 
 <details>
@@ -4652,15 +4693,18 @@ You can usually use the function hash() to check an object mutability. If an obj
   * "abc"*True
   * "abc"*False</summary><br><b>
 
-  * abcabcabc
-  * TypeError
-  * TypeError
-  * "abc"
-  * ""
+* abcabcabc
+* TypeError
+* TypeError
+* "abc"
+* ""
 </b></details>
 
 <details>
 <summary>What is the result of `bool("")`? What about `bool(" ")`?</summary><br><b>
+
+bool("") -> evaluates to False
+bool("  ") -> evaluates to True
 </b></details>
 
 <details>
@@ -4681,19 +4725,20 @@ if char == "a" or char == "o" or char == "e" or char =="u" or char == "i":
 </summary><br><b>
 
 ```
-if lower(input("Insert a character: ")[0]) in "aieou": # Takes care of multiple characters and small/Capital cases
+char = input("Insert a character: ") # For readablity
+if lower(char[0]) in "aieou": # Takes care of multiple characters and separate cases
     print("It's a vowel!")
 ```
 OR
 ```
-char = input("Insert a character: ") # For readablity
-if lower(char[0]) in "aieou": # Takes care of multiple characters and separate cases
+if lower(input("Insert a character: ")[0]) in "aieou": # Takes care of multiple characters and small/Capital cases
     print("It's a vowel!")
 ```
 </b></details>
 
 <details>
 <summary>How to define a function with Python?</summary><br><b>
+Using the `def` keyword
 </b></details>
 
 <details>
@@ -5042,6 +5087,10 @@ some_list[:3]
 </b></details>
 
 <details>
+<summary>How to insert an item to the beginning of a list? What about two items?</summary><br><b>
+</b></details>
+
+<details>
 <summary>How to sort list by the length of items?</summary><br><b>
 
 ```
@@ -5212,29 +5261,6 @@ list(zip(nums, letters))
 <summary>What is List Comprehension? Is it better than a typical loop? Why? Can you demonstrate how to use it?</summary><br><b>
 </b></details>
 
-<details>
-<summary>You have the following list: <code>[{'name': 'Mario', 'food': ['mushrooms', 'goombas']}, {'name': 'Luigi', 'food': ['mushrooms', 'turtles']}]</code>
-  Extract all type of foods. Final output should be: {'mushrooms', 'goombas', 'turtles'}</summary><br><b>
-
-```
-brothers_menu =  \
-[{'name': 'Mario', 'food': ['mushrooms', 'goombas']}, {'name': 'Luigi', 'food': ['mushrooms', 'turtles']}]
-
-# "Classic" Way
-def get_food(brothers_menu) -> set:
-    temp = []
-
-    for brother in brothers_menu:
-        for food in brother['food']:
-            temp.append(food)
-
-    return set(temp)
-
-# One liner way (Using list comprehension)
-set([food for bro in x for food in bro['food']])
-```
-</b></details>
-
 #### Dictionaries
 
 <details>
@@ -5365,6 +5391,29 @@ Using the re module
 
 <details>
 <summary>How to find all the IP addresses in a variable? How to find them in a file?</summary><br><b>
+</b></details>
+
+<details>
+<summary>You have the following list: <code>[{'name': 'Mario', 'food': ['mushrooms', 'goombas']}, {'name': 'Luigi', 'food': ['mushrooms', 'turtles']}]</code>
+  Extract all type of foods. Final output should be: {'mushrooms', 'goombas', 'turtles'}</summary><br><b>
+
+```
+brothers_menu =  \
+[{'name': 'Mario', 'food': ['mushrooms', 'goombas']}, {'name': 'Luigi', 'food': ['mushrooms', 'turtles']}]
+
+# "Classic" Way
+def get_food(brothers_menu) -> set:
+    temp = []
+
+    for brother in brothers_menu:
+        for food in brother['food']:
+            temp.append(food)
+
+    return set(temp)
+
+# One liner way (Using list comprehension)
+set([food for bro in x for food in bro['food']])
+```
 </b></details>
 
 #### Python Strings
@@ -5791,10 +5840,6 @@ if __name__ == '__main__':
 ```
 </b></details>
 
-
-<a name="python-advanced"></a>
-#### :star: Advanced
-
 <details>
 <summary>What data types are you familiar with that are not Python built-in types but still provided by modules which are part of the standard library?</summary><br><b>
 
@@ -5993,9 +6038,6 @@ a = f()
 
 ## Monitoring
 
-<a name="monitoring-beginner"></a>
-#### :baby: Beginner
-
 <details>
 <summary>Explain monitoring. What is it? What its goal?</summary><br><b>
 </b></details>
@@ -6020,9 +6062,6 @@ Logging<br>
 </b></details>
 
 ## Prometheus
-
-<a name="prometheus-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What is Prometheus? What are some of Prometheus's main features?</summary><br><b>
@@ -6080,8 +6119,6 @@ Alert manager is responsible for alerts ;)
 <summary>What HA in Prometheus means?</summary><br><b>
 </b></details>
 
-<a name="prometheus-advanced"></a>
-#### :star: Advanced
 
 <details>
 <summary>How do you join two metrics?</summary><br><b>
@@ -6096,9 +6133,6 @@ Alert manager is responsible for alerts ;)
 </b></details>
 
 ## Git
-
-<a name="git-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What is the difference between <code>git pull</code> and <code>git fetch</code>?</summary><br><b>
@@ -6186,6 +6220,10 @@ git checkout HEAD~1 -- /path/of/the/file
 </b></details>
 
 <details>
+<summary>How to squash last two commits?</summary><br><b>
+</b></details>
+
+<details>
 <summary>What is the <code>.git</code> directory? What can you find there?</summary><br><b>
 	The <code>.git</code> folder contains all the information that is necessary for your project in version control and all the information about commits, remote repository address, etc. All of them are present in this folder. It also contains a log that stores your commit history so that you can roll back to history.
 
@@ -6235,9 +6273,6 @@ If you would like to also discard the changes you `git reset --hard``
 False. If you would like to keep a file on your filesystem, use `git reset <file_name>`
 </b></details>
 
-<a name="git-advanced"></a>
-#### :star: Advanced
-
 <details>
 <summary>Explain Git octopus merge</summary><br><b>
 
@@ -6251,8 +6286,6 @@ This is a great article about Octopus merge: http://www.freblogg.com/2016/12/git
 
 ## Go
 
-<a name="go-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What are some characteristics of the Go programming language?</summary><br><b>
@@ -6543,10 +6576,8 @@ Output: 3
 
 [Golang container/heap package](https://golang.org/pkg/container/heap/)
 </b></details>
-## Mongo
 
-<a name="mongo-beginner"></a>
-#### :baby: Beginner
+## Mongo
 
 <details>
 <summary>What are the advantages of MongoDB? Or in other words, why choosing MongoDB and not other implementation of NoSQL?</summary><br><b>
@@ -6604,9 +6635,6 @@ as key-value pair, document-oriented, etc.
 
 ## OpenShift
 
-<a name="openshift-beginner"></a>
-#### :baby: Beginner
-
 <details>
 <summary>What is OpenShift? What experience do you have with OpenShift?</summary><br><b>
 </b></details>
@@ -6636,9 +6664,6 @@ as key-value pair, document-oriented, etc.
 </b></details>
 
 ## Shell Scripting
-
-<a name="shell-scripting-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>Tell me about your experience with shell scripting</summary><br><b>
@@ -6792,9 +6817,6 @@ done
 
 </b></details>
 
-<a name="shell-scripting-advanced"></a>
-#### Advanced
-
 <details>
 <summary>Explain the following code:
 
@@ -6827,9 +6849,6 @@ https://superuser.com/a/1060002/167769
 
 
 ## SQL
-
-<a name="sql-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>What does SQL stand for?</summary><br><b>
@@ -6981,9 +7000,6 @@ Left Join Orders o <br>
 
 </b></details>
 
-<a name="sql-advanced"></a>
-#### Advanced
-
 <details>
 <summary>Using a with statement, how would you show who ordered cat food, and the total amount of money spent?</summary><br><b>
 
@@ -7008,9 +7024,6 @@ the pseudo table to retrieve the sum of the prices spent by each customer, then 
 </b></details>
 
 ## Azure
-
-<a name="azure-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>Explain Azure's architecture</summary><br><b>
@@ -7050,7 +7063,7 @@ An availability set is a logical grouping of VMs that allows Azure to understand
 <summary>What storage options Azure supports?</summary><br><b>
 </b></details>
 
-#### Security
+#### Azure Security
 
 <details>
 <summary>What is the Azure Security Center? What are some of its features?</summary><br><b>
@@ -7112,9 +7125,6 @@ Azure AD is a cloud-based identity service. You can use it as a standalone servi
 
 ## GCP
 
-<a name="gcp-beginner"></a>
-#### :baby: Beginner
-
 <details>
 <summary>Explain GCP's architecture</summary><br><b>
 </b></details>
@@ -7162,9 +7172,6 @@ startap-script
 </b></details>
 
 ## OpenStack
-
-<a name="openstack-beginner"></a>
-#### :baby: Beginner
 
 <details>
 <summary>Tell me about your experience with OpenStack. What do you think are the advantages and disadvantages of OpenStack?</summary><br><b>
@@ -7465,9 +7472,6 @@ Using:
 A list of services and their endpoints
 </b></details>
 
-<a name="openstack-advanced"></a>
-#### :baby: Advanced
-
 #### OpenStack Advanced - Services
 
 <details>
@@ -7602,9 +7606,6 @@ A list of services and their endpoints
 
 ## Security
 
-<a name="security-beginner"></a>
-#### :baby: Beginner
-
 <details>
 <summary>Can you describe the DevSecOps core principals? (or what is DevSecOps)</summary><br><b>
 </b></details>
@@ -7718,6 +7719,10 @@ You can test by using a stored procedure, so the application must be sanitize th
 
 <details>
 <summary>What is DDoS attack? How do you deal with it?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is port scanning? When is it used?</summary><br><b>
 </b></details>
 
 <details>
@@ -7840,9 +7845,6 @@ A buffer overflow (or buffer overrun) occurs when the volume of data exceeds the
 <summary>Explain what is Docker Bench</summary><br><b>
 </b></details>
 
-<a name="security-advanced"></a>
-#### :baby: Advanced
-
 <details>
 <summary>Explain MAC flooding attack</summary><br><b>
 
@@ -7871,9 +7873,6 @@ CPDoS or Cache Poisoned Denial of Service. It poisons the CDN cache. By manipula
 
 ## Puppet
 
-<a name="puppet-beginner"></a>
-#### :baby: Beginner
-
 <details>
 <summary>What is Puppet? How does it works?</summary><br><b>
 </b></details>
@@ -7901,9 +7900,6 @@ CPDoS or Cache Poisoned Denial of Service. It poisons the CDN cache. By manipula
 <details>
 <summary>What is MCollective?</summary><br><b>
 </b></details>
-
-<a name="puppet-advanced"></a>
-#### :baby: Advanced
 
 <details>
 <summary>Do you have experience with writing modules? Which module have you created and for what?</summary><br><b>
@@ -8236,9 +8232,6 @@ You can generate certificates with the provided elastic utils and change configu
 
 ## DNS
 
-<a name="dns-beginner"></a>
-#### :baby: Beginner
-
 <details>
 <summary>What is DNS? What is it used for?</summary><br><b>
 
@@ -8307,6 +8300,7 @@ MX (Mail Exchange) Specifies a mail exchange server for the domain, which allows
 
 <details>
 <summary>Is DNS using TCP or UDP?</summary><br><b>
+
 DNS uses UDP port 53 for resolving queries either regular or reverse. DNS uses TCP for zone transfer. 
 </b></details>
 
@@ -8610,6 +8604,10 @@ In Copyleft, any derivative work must use the same licensing while in permissive
 
 <details>
 <summary>How a search engine works?</summary><br><b>
+</b></details>
+
+<details>
+<summary>How auto completion works?</summary><br><b>
 </b></details>
 
 <details>
@@ -8942,7 +8940,7 @@ Bonus: extract the last word of each line
 <summary>Replace 'red' with 'green'</summary><br><b>
 </b></details>
 
-## Design
+## System Design
 
 #### Architecture
 
@@ -9051,6 +9049,20 @@ DNS redirection
 
 <details>
 <summary>Explain "Branch by Abstraction" technique</summary><br><b>
+</b></details>
+
+#### Design a system
+
+<details>
+<summary>Can you design a video streaming website?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Can you design a photo upload website?</summary><br><b>
+</b></details>
+
+<details>
+<summary>How would you build a URL shortener?</summary><br><b>
 </b></details>
 
 ## Hardware
@@ -9187,6 +9199,10 @@ Below you can find several exercises
 #### CI
 
 * [CI for open source project](exercises/ci_for_open_source_project.md)
+
+#### Python 
+
+* [grep before and after](exercises/grep_berfore_and_after.md)
 
 #### Mixed
 
