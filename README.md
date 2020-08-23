@@ -1,4 +1,4 @@
-# DevOps Questions & Exercises
+<p align="center"><img src="images/devops_exercises.png"/></p>
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
@@ -4401,6 +4401,18 @@ Scale the number of pods automatically on observed CPU utilization.
 More on this topic [here](https://kubernetes.io/docs/concepts/services-networking/service/#publishing-services-service-types)
 </b></details>
 
+<details>
+<summary>What services types are there?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Explain Liveness probe</summary><br><b>
+</b></details>
+
+<details>
+<summary>Explain Readiness probe</summary><br><b>
+</b></details>
+
 #### Basic Commands
 
 <details>
@@ -4488,10 +4500,6 @@ kubectl run nginx --image=nginx --restart=Never --port 80 --expose
 
 <details>
 <summary>Describe in detail what the following command does <code>kubectl create deployment kubernetes-httpd --image=httpd</code></summary><br><b>
-</b></details>
-
-<details>
-<summary>Why to create kind deployment, if pods can be launched with replicaset ? </summary><br><b>
 </b></details>
 
 <details>
