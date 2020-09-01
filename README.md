@@ -1,4 +1,4 @@
-<p align="center"><img src="images/devops_exercises.png"/></p>
+# DevOps Questions & Exercises
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
@@ -270,7 +270,7 @@ One can argue whether it's per company definition or a global one but at least a
 
 <details>
 <summary>What is "infrastructure as code"? What implementation of IAC are you familiar with?</summary><br><b>
-	IAC (infrastructure as code) is a declerative approach of defining infrastructure or architecture of a system. Some imlementations are ARM templates for Azure and Terraform that can work across multiple cloud providers. 
+	IAC (infrastructure as code) is a declerative approach of defining infrastructure or architecture of a system. Some implementations are ARM templates for Azure and Terraform that can work across multiple cloud providers. 
 </b></details>
 
 <details>
@@ -4128,6 +4128,62 @@ Docker daemon redirects output from container to Docker CLI which redirects it t
 </b></details>
 
 <details>
+<summary>What are `dockerd, docker-containerd, docker-runc, docker-containerd-ctr, docker-containerd-shim` ?</summary><br><b>
+
+dockerd - The Docker daemon itself. The highest level component in your list and also the only 'Docker' product listed. Provides all the nice UX features of Docker.
+
+(docker-)containerd - Also a daemon, listening on a Unix socket, exposes gRPC endpoints. Handles all the low-level container management tasks, storage, image distribution, network attachment, etc...
+
+(docker-)containerd-ctr - A lightweight CLI to directly communicate with containerd. Think of it as how 'docker' is to 'dockerd'.
+
+(docker-)runc - A lightweight binary for actually running containers. Deals with the low-level interfacing with Linux capabilities like cgroups, namespaces, etc...
+
+(docker-)containerd-shim - After runC actually runs the container, it exits (allowing us to not have any long-running processes responsible for our containers). The shim is the component which sits between containerd and runc to facilitate this.
+
+![alt text](https://i.stack.imgur.com/lAtSR.png "Docker Process")
+
+</b></details>
+
+<details>
+<summary>Describe difference between cgroups and namespaces </summary><br><b>
+cgroup: Control Groups provide a mechanism for aggregating/partitioning sets of tasks, and all their future children, into hierarchical groups with specialized behaviour.
+namespace: wraps a global system resource in an abstraction that makes it appear to the processes within the namespace that they have their own isolated instance of the global resource.
+
+In short:
+
+Cgroups = limits how much you can use;
+namespaces = limits what you can see (and therefore use)
+
+Cgroups involve resource metering and limiting:
+memory
+CPU
+block I/O
+network
+
+Namespaces provide processes with their own view of the system
+
+Multiple namespaces: pid,net, mnt, uts, ipc, user
+
+</b></details>
+
+<details>
+<summary>Describe in detail what happens when you run `docker pull image:tag`?</summary><br><b>
+Docker CLI passes your request to Docker daemon. Dockerd Logs shows the process
+
+docker.io/library/busybox:latest resolved to a manifestList object with 9 entries; looking for a unknown/amd64 match
+
+found match for linux/amd64 with media type application/vnd.docker.distribution.manifest.v2+json, digest sha256:400ee2ed939df769d4681023810d2e4fb9479b8401d97003c710d0e20f7c49c6
+
+pulling blob \"sha256:61c5ed1cbdf8e801f3b73d906c61261ad916b2532d6756e7c4fbcacb975299fb Downloaded 61c5ed1cbdf8 to tempfile /var/lib/docker/tmp/GetImageBlob909736690
+
+Applying tar in /var/lib/docker/overlay2/507df36fe373108f19df4b22a07d10de7800f33c9613acb139827ba2645444f7/diff" storage-driver=overlay2
+
+Applied tar sha256:514c3a3e64d4ebf15f482c9e8909d130bcd53bcc452f0225b0a04744de7b8c43 to 507df36fe373108f19df4b22a07d10de7800f33c9613acb139827ba2645444f7, size: 1223534
+
+</b></details>
+
+
+<details>
 <summary>How do you run a container?</summary><br><b>
 	
 docker run
@@ -4385,16 +4441,6 @@ Scale the number of pods automatically on observed CPU utilization.
 </b></details>
 
 <details>
-<summary>When you delete a pod, is it deleted instantly? (a moment after running the command)</summary><br><b>
-</b></details>
-
-<details>
-<summary>How to delete a pod instantly?</summary><br><b>
-
-Use "--grace-period=0 --force"
-</b></details>
-
-<details>
 <summary>Explain the "Service" concept</summary><br><b>
 
 "An abstract way to expose an application running on a set of Pods as a network service." - more [here](https://kubernetes.io/docs/concepts/services-networking/service)
@@ -4411,19 +4457,7 @@ Use "--grace-period=0 --force"
 More on this topic [here](https://kubernetes.io/docs/concepts/services-networking/service/#publishing-services-service-types)
 </b></details>
 
-<details>
-<summary>What services types are there?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Liveness probe</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Readiness probe</summary><br><b>
-</b></details>
-
-#### Kubernetes Commands
+#### Basic Commands
 
 <details>
 <summary>Which command you run to view your nodes?</code></summary><br><b>
@@ -4535,12 +4569,6 @@ kubectl delete pods --field-selector=status.phase!='Running'
 </b></details>
 
 <details>
-<summary>How to display the resources usages of pods?</code></summary><br><b>
-
-kubectl top pod
-</b></details>
-
-<details>
 <summary>What is Minikube?</summary><br><b>
 
 Minikube is a lightweight Kubernetes implementation. It create a local virtual machine and deploys a simple (single node) cluster.
@@ -4575,19 +4603,7 @@ Setting the replicas to 0 will shut down the process. Now start it with `kubectl
 </b></details>
 
 <details>
-<summary>What happens what pods are using too much memory? (more than its limit)</summary><br><b>
-
-They become candidates to for termination.
-</b></details>
-
-<details>
 <summary>Describe how roll-back works</summary><br><b>
-</b></details>
-
-<details>
-<summary>True or False? Memory is a compressible resource, meaning that when a container reach the memory limit, it will keep running</summary><br><b>
-
-False. CPU is a compressible resource while memory is a non compressible resource - once a container reached the memory limit, it will be terminated.
 </b></details>
 
 <details>
@@ -4668,79 +4684,10 @@ kubectl create secret generic some-secret --from-literal=password='donttellmypas
 kubectl create secret generic some-secret --from-file=/some/file.txt
 </b></details>
 
-#### Kubernetes Storage
-
-<details>
-<summary>Explain "Persistent Volumes". Why do we need it?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What types of persistent volumes are there?</summary><br><b>
-
-* NFS
-* iSCSI
-* CephFS
-* ...
-</b></details>
-
-<details>
-<summary>What is PersistentVolumeClaim?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Storage Classes</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain "Dynamic Provisioning" and "Static Provisioning"</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Access Modes</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is Reclaim Policy?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What reclaim policies are there?</summary><br><b>
-
-* Retain
-* Recycle
-* Delete
-</b></details>
-
 #### Kubernetes Misc
 
 <details>
 <summary>Explain what is CronJob and what is it used for</summary><br><b>
-</b></details>
-
-<details>
-<summary>What QoS classes are there?</summary><br><b>
-
-* Guaranteed
-* Burstable
-* BestEffort
-</b></details>
-
-<details>
-<summary>Are there any Kuberenets tools you are using?</summary><br><b>
-
-Kubectx, Kubens, ...
-</b></details>
-
-<details>
-<summary>Explain Labels. What are they and why would one use them?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Selectors</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is Kubeconfig?</summary><br><b>
 </b></details>
 
 #### Submariner
