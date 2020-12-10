@@ -2,7 +2,7 @@
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **1344** questions
+:bar_chart: &nbsp;There are currently **1359** questions
 
 :busts_in_silhouette: &nbsp;[Join](https://www.facebook.com/groups/538897960007080) our [Facebook group](https://www.facebook.com/groups/538897960007080) for additional exercises, articles and more resources on DevOps
 
@@ -75,6 +75,9 @@
     <td align="center"><a href="#HR"><img src="images/HR.png" width="110px;" height="75px;" alt="HR"/><br /><b>HR</b></a></td>
     <td align="center"><a href="#exercises"><img src="images/exercises.png" width="110px;" height="75px;" alt="Exercises"/><br /><b>Exercises</b></a></td>
   </tr>
+  <tr>
+    <td align="center"><a href="#redis"><img src="images/redis.png" width="75px;" height="75px;" alt="Redis"/><br /><b>Redis</b></a></td>
+  </tr>
 </table>
 </center>
 <!-- markdownlint-enable -->
@@ -103,16 +106,12 @@ Red Hat:
 <details>
 <summary>What are the benefits of DevOps? What it can help us to achieve?</summary><br><b>
 
-You should mention some or all of the following:
-
   * Collaboration
   * Improved delivery
   * Security
   * Speed
   * Scale
   * Reliability
-
-Make sure to elaborate :)
 </b></details>
 
 <details>
@@ -196,10 +195,9 @@ which follows the immutable infrastructure paradigm.
 <details>
 <summary>What ways are you familiar with to deliver a software? What are the advantages and disadvantages of each method?</summary><br><b>
 
-  * Source - Maintain build script within version control system so that user can build your app after cloning repository. Advantage: User can quickly checkout different versions of application. Disadvantage: requires build tools installed on users machine.
-  * Archive - collect all your app files into one archive (e.g. tar) and deliver it to the user. Advantage: Only tool needed is an unarchiver. Disadvantage: Requires repeating the same procedure when updating, not good if there are a lot of dependencies.
-  * Package - depends on the OS, you can use your OS package format (e.g. in RHEL/Fefodra it's RPM) to deliver your software with a way to install, uninstall and update it using the standard packager commands. Advantages: Package manager takes care of support for installation, uninstallation, updating and dependency management. Disadvantage: Requires managing package repository.
-  * Images - Either VM or container images where your package is included with everything it needs in order to run successfully. Advantage: everything is preinstalled, it has high degree of environment isolation. Disadvantage: Requires knowledge of building and optimizing images.
+  * Archive - collect all your app files into one archive (e.g. tar) and deliver it to the user.
+  * Package - depends on the OS, you can use your OS package format (e.g. in RHEL/Fefodra it's RPM) to deliver your software with a way to install, uninstall and update it using the standard packager commands
+  * Images - Either VM or container images where your package is included with everything it needs in order to run successfully.
 </b></details>
 
 <details>
@@ -212,6 +210,16 @@ which follows the immutable infrastructure paradigm.
 
 Stateless applications don't store any data in the host which makes it ideal for horizontal scaling and microservices.
 Stateful applications depend on the storage to save state and data, typically databases are stateful applications.
+</b></details>
+
+<details>
+<summary>What is Reliability? How does it fit DevOps?</summary><br><b>
+
+Reliability, when used in DevOps context, is the ability of a system to recover from infrastructure failure or disruption. Part of it is also being able to scale based on your organization or team demands.
+</b></details>
+
+<details>
+<summary>What "Availability" means? What means are there to track Availability of a service?</summary><br><b>
 </b></details>
 
 <details>
@@ -239,19 +247,17 @@ You should be able to explain those that you mention.
 </b></details>
 
 <details>
-<summary>You need to install periodically the same package on different operating systems (Ubuntu, RHEL, ...). How would you do it?</summary><br><b>
+<summary>You need to install periodically a package (unless it's already exists) on different operating systems (Ubuntu, RHEL, ...). How would you do it?</summary><br><b>
 
-It can be as simple as one Ansible (or other CM tool) task that runs periodically with Cron. In more advanced cases, perhaps a CI system.
+There are multiple ways to answer this question (there is no right and wrong here):
+
+* Simple cron job
+* Pipeline with configuration management technology (such Puppet, Ansible, Chef, etc.)
+...
 </b></details>
 
 <details>
-<summary>What is Reliability? How does it fit DevOps?</summary><br><b>
-
-Reliability, when used in DevOps context, is the ability of a system to recover from infrastructure failure or disruption. Part of it is also being able to scale based on your organization or team demands.
-</b></details>
-
-<details>
-<summary>Compare SRE to DevOps</summary><br><b>
+<summary>What are the differences between SRE and DevOps?</summary><br><b>
 </b></details>
 
 <details>
@@ -273,9 +279,6 @@ One can argue whether it's per company definition or a global one but at least a
 
 </b></details>
 
-<details>
-<summary>What is a post-mortem meeting?</summary><br><b>
-</b></details>
 
 <details>
 <summary>What is "infrastructure as code"? What implementation of IAC are you familiar with?</summary><br><b>
@@ -315,12 +318,15 @@ One can argue whether it's per company definition or a global one but at least a
 </b></details>
 
 <details>
-<summary>Is it right to say implementing or practicing DevOps leads to more secure software?</summary><br><b>
+<summary>What do you think about the following sentence?: "implementing or practicing DevOps leads to more secure software"</summary><br><b>
 </b></details>
 
+<details>
+<summary>Do you know what is a "post-mortem meeting"? What is your opinion on that?</summary><br><b>
+</b></details>
 
 <details>
-<summary>Tell me how you perform plan capacity for your CI/CD resources (e.g. servers, storage, etc.)</summary><br><b>
+<summary>How do you perform plan capacity for your CI/CD resources? (e.g. servers, storage, etc.)</summary><br><b>
 </b></details>
 
 <details>
@@ -364,7 +370,6 @@ Note: cross-dependency is when you have two or more changes to separate projects
 </b></details>
 
 ## Jenkins
-
 
 <details>
 <summary>What is Jenkins? What have you used it for?</summary><br><b>
@@ -3403,8 +3408,10 @@ Notes:
 
 <details>
 <summary>What readdir() system call does?</summary><br><b>
+</b></details>
 
-
+<details>
+<summary>What exactly the command <code>alias x=y</code> does?</summary><br><b>
 </b></details>
 
 #### Linux Filesystem & Files
@@ -4527,6 +4534,12 @@ False. A Kubernetes cluster consists of at least 1 master and 0 or more workers.
 </b></details>
 
 <details>
+<summary>True or False? The API server is the only component which communicates directly with etcd</summary><br><b>
+
+True
+</b></details>
+
+<details>
 <summary>What are the components of a worker node?</summary><br><b>
 
   * Kubelet - an agent responsible for node communication with the master.
@@ -4702,15 +4715,15 @@ kubectl create quota some-quota --hard-cpu=2,pods=2
 
 ```
 cat << EOF | kubectl create -f -
-> apiVersion: v1
-> kind: Pod
-> metadata:
->   name: nginx
-> spec:
->   containers:
->   - name: nginx
->     image: nginx
-> EOF
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+EOF
 ```
 </b></details>
 
@@ -4771,9 +4784,15 @@ kubectl delete pods --field-selector=status.phase!='Running'
 </b></details>
 
 <details>
-<summary>How to display the resources usages of pods?</code></summary><br><b>
+<summary>How to display the resources usages of pods?</summary><br><b>
 
 kubectl top pod
+</b></details>
+
+<details>
+<summary>What <code>kubectl get componentstatus</code> does?</summary><br><b>
+
+Outputs the status of each of the control plane components.
 </b></details>
 
 <details>
@@ -5069,6 +5088,10 @@ SOLID is:
 <summary>Explain big O notation</summary><br><b>
 </b></details>
 
+<details>
+<summary>What is "Duck Typing"?</summary><br><b>
+</b></details>
+
 ##### Common algorithms
 
 <details>
@@ -5205,7 +5228,7 @@ There are many other characteristics but these are the main ones that every pyth
 </b></details>
 
 <details>
-<summary>What is mutability? Which of the built-in types in Python are mutable? How can you show that a certain data type is mutable?</summary><br><b>
+<summary>What is mutability? Which of the built-in types in Python are mutable?</summary><br><b>
 
 Mutability determines whether you can modify an object of specific type.
 
@@ -5222,8 +5245,6 @@ The immutable data types are:
     Bool
     Tuple
     Frozenset
-
-You can usually use the function hash() to check an object mutability. If an object is hashable, it is immutable (although this does not always work as intended as user defined objects might be mutable and hashable).
 </b></details>
 
 <details>
@@ -5257,7 +5278,7 @@ You can usually use the function hash() to check an object mutability. If an obj
 </b></details>
 
 <details>
-<summary>What is the result of `bool("")`? What about `bool(" ")`?</summary><br><b>
+<summary>What is the result of `bool("")`? What about `bool(" ")`? Explain</summary><br><b>
 
 bool("") -> evaluates to False
 bool("  ") -> evaluates to True
@@ -5294,7 +5315,12 @@ if lower(input("Insert a character: ")[0]) in "aieou": # Takes care of multiple 
 
 <details>
 <summary>How to define a function with Python?</summary><br><b>
-Using the `def` keyword
+Using the `def` keyword. For Examples:
+
+```
+def sum(a, b):
+    return (a + b)
+```
 </b></details>
 
 <details>
@@ -5310,7 +5336,6 @@ def my_function():
 
 You can then assign a function to a variables like this `x = my_function` or you can return functions as return values like this `return my_function`
 </b></details>
-
 
 <details>
 <summary>Explain inheritance and how to use it in Python</summary><br><b>
@@ -5494,6 +5519,14 @@ For more details about errors and exceptions follow this [https://docs.python.or
 
 <details>
 <summary>What is the difference between repr function and str?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is the __call__ method?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Do classes has the __call__ method as well? What for?</summary><br><b>
 </b></details>
 
 <details>
@@ -5840,7 +5873,7 @@ set([food for bro in x for food in bro['food']])
 ```
 </b></details>
 
-#### Dictionaries
+#### Python Dictionaries
 
 <details>
 <summary>How to create a dictionary?</summary><br><b>
@@ -5853,7 +5886,7 @@ my_dict = dict([('x', 1), ('y', 2)])
 </b></details>
 
 <details>
-<summary>How to remove an item from a dictionary?</summary><br><b>
+<summary>How to remove a key from a dictionary?</summary><br><b>
 
 del my_dict['some_key']
 you can also use `my_dict.pop('some_key')` which returns the value of the key.
@@ -5880,6 +5913,20 @@ dict(sorted(some_dictionary.items()))
 
 ```
 some_dict1.update(some_dict2)
+```
+</b></details>
+
+
+<details>
+<summary>Convert the string "a.b.c" to the dictionary <code>{'a': {'b': {'c': 1}}}</code></summary><br><b>
+
+```
+output = {}
+string = "a.b.c"
+path = string.split('.')
+target = reduce(lambda d, k: d.setdefault(k, {}), path[:-1], output)
+target[path[-1]] = 1
+print(output)
 ```
 </b></details>
 
@@ -6248,7 +6295,7 @@ for i in range(1, 10):
 </summary><br><b>
 
 ```
-[i for i in range(1, 10)]
+[for i in in range(1, 10)]
 ```
 </b></details>
 
@@ -6266,7 +6313,7 @@ What would be the result of is_int(2) and is_int(False)?
 </summary><br><b>
 </b></details>
 
-##### Data Structures & Types
+#### Python Data Structures & Types
 
 <details>
 <summary>Implement Stack in Python</summary><br><b>
@@ -6276,7 +6323,7 @@ What would be the result of is_int(2) and is_int(False)?
 <summary>Implement Hash table in Python</summary><br><b>
 </b></details>
 
-##### Python Testing
+#### Python Testing
 
 <details>
 <summary>What is your experience with writing tests in Python?</summary><br><b>
@@ -6323,7 +6370,7 @@ PEP8 is a list of coding conventions and style guidelines for Python
 #### Flask
 
 <details>
-<summary>You wrote you have experience with Django/Flask. Can you describe what is Django/Flask and how you have used it? Why Flask and not Djano? (or vice versa)</summary><br><b>
+<summary>Can you describe what is Django/Flask and how you have used it? Why Flask and not Djano? (or vice versa)</summary><br><b>
 </b></details>
 
 <details>
@@ -6331,7 +6378,11 @@ PEP8 is a list of coding conventions and style guidelines for Python
 </b></details>
 
 <details>
-<summary>How do you manage DB integration?</summary><br><b>
+<summary>What is a blueprint in Flask?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is a template?</summary><br><b>
 </b></details>
 
 #### zip
@@ -6359,8 +6410,62 @@ list(zip(range(5), range(50), range(-2)))
 ```
 </b></details>
 
-#### Misc
+#### Python Descriptors
 
+<details>
+<summary>Explain Descriptors</summary><br><b>
+
+Read about descriptors [here](https://docs.python.org/3/howto/descriptor.html)
+</b></details>
+
+<details>
+<summary>What would be the result of running <code>a.num2</code> assuming the following code
+
+```
+class B:
+    def __get__(self, obj, objtype=None):
+        reuturn 10
+
+class A:
+    num1 = 2
+    num2 = Five()
+```
+</summary><br><b>
+10
+</b></details>
+
+<details>
+<summary>What would be the result of running <code>some_car = Car("Red", 4)</code> assuming the following code
+
+```
+class Print:
+
+    def __get__(self, obj, objtype=None):
+        value = obj._color
+        print("Color was set to {}".format(valie))
+        return value
+
+    def __set__(self, obj, value):
+        print("The color of the car is {}".format(value))
+        obj._color = value
+
+class Car:
+
+    color = Print()
+
+    def __ini__(self, color, age):
+        self.color = color
+        self.age = age
+```
+</summary><br><b>
+An instance of Car class will be created and the following will be printed: "The color of the car is Red"
+</b></details>
+
+#### Python Misc
+
+<details>
+<summary>How can you spawn multiple processes with Python?</summary><br><b>
+</b></details>
 
 <details>
 <summary>Implement simple calculator for two numbers</summary><br><b>
@@ -6560,10 +6665,6 @@ a = f()
 
 <details>
 <summary>Explain the Buffer Protocol</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Descriptors</summary><br><b>
 </b></details>
 
 <details>
@@ -7197,6 +7298,12 @@ as key-value pair, document-oriented, etc.
 
 <details>
 <summary>Can you explain the difference between OpenShift and Kubernetes?</summary><br><b>
+</b></details>
+
+<details>
+<summary>True or False? OpenShift is a IaaS (infrastructure as a service) solution</summary><br><b>
+
+False. OpenShift is a PaaS (platform as a service) solution.
 </b></details>
 
 <details>
@@ -8637,6 +8744,16 @@ CPDoS or Cache Poisoned Denial of Service. It poisons the CDN cache. By manipula
 
 </b></details>
 
+#### Security - Threats
+
+<details>
+<summary>Explain "Advanced persistent threat (APT)"</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is a "Backdoor" in information security?</summary><br><b>
+</b></details>
+
 ## Puppet
 
 <details>
@@ -9670,6 +9787,14 @@ Not only this will tell you what is expected from you, it will also provide big 
 ## Databases
 
 <details>
+<summary>What is sharding?</summary><br><b>
+
+Sharding is a horizontal partitioning.
+
+Are you able to explain what is it good for?
+</b></details>
+
+<details>
 <summary>What is a connection pool?</summary><br><b>
 
 Connection Pool is a cache of database connections and the reason it's used is to avoid an overhead of establishing a connection for every query done to a database.
@@ -9976,6 +10101,15 @@ Raspberry Pi
 
 <details>
 <summary>What types of storage are there?</summary><br><b>
+</b></details>
+
+## Redis
+
+<details>
+<summary>What is Redis?</summary><br><b>
+
+* In memory data structure store
+* Open Source
 </b></details>
 
 ## Big Data
