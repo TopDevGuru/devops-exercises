@@ -2,7 +2,7 @@
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **1344** questions
+:bar_chart: &nbsp;There are currently **1359** questions
 
 :busts_in_silhouette: &nbsp;[Join](https://www.facebook.com/groups/538897960007080) our [Facebook group](https://www.facebook.com/groups/538897960007080) for additional exercises, articles and more resources on DevOps
 
@@ -75,6 +75,9 @@
     <td align="center"><a href="#HR"><img src="images/HR.png" width="110px;" height="75px;" alt="HR"/><br /><b>HR</b></a></td>
     <td align="center"><a href="#exercises"><img src="images/exercises.png" width="110px;" height="75px;" alt="Exercises"/><br /><b>Exercises</b></a></td>
   </tr>
+  <tr>
+    <td align="center"><a href="#redis"><img src="images/redis.png" width="75px;" height="75px;" alt="Redis"/><br /><b>Redis</b></a></td>
+  </tr>
 </table>
 </center>
 <!-- markdownlint-enable -->
@@ -103,16 +106,12 @@ Red Hat:
 <details>
 <summary>What are the benefits of DevOps? What it can help us to achieve?</summary><br><b>
 
-You should mention some or all of the following:
-
   * Collaboration
   * Improved delivery
   * Security
   * Speed
   * Scale
   * Reliability
-
-Make sure to elaborate :)
 </b></details>
 
 <details>
@@ -215,6 +214,16 @@ Stateful applications depend on the storage to save state and data, typically da
 </b></details>
 
 <details>
+<summary>What is Reliability? How does it fit DevOps?</summary><br><b>
+
+Reliability, when used in DevOps context, is the ability of a system to recover from infrastructure failure or disruption. Part of it is also being able to scale based on your organization or team demands.
+</b></details>
+
+<details>
+<summary>What "Availability" means? What means are there to track Availability of a service?</summary><br><b>
+</b></details>
+
+<details>
 <summary>Describe the workflow of setting up some type of web server (Apache, IIS, Tomcat, ...)</summary><br><b>
 </b></details>
 
@@ -239,19 +248,17 @@ You should be able to explain those that you mention.
 </b></details>
 
 <details>
-<summary>You need to install periodically the same package on different operating systems (Ubuntu, RHEL, ...). How would you do it?</summary><br><b>
+<summary>You need to install periodically a package (unless it's already exists) on different operating systems (Ubuntu, RHEL, ...). How would you do it?</summary><br><b>
 
-It can be as simple as one Ansible (or other CM tool) task that runs periodically with Cron. In more advanced cases, perhaps a CI system.
+There are multiple ways to answer this question (there is no right and wrong here):
+
+* Simple cron job
+* Pipeline with configuration management technology (such Puppet, Ansible, Chef, etc.)
+...
 </b></details>
 
 <details>
-<summary>What is Reliability? How does it fit DevOps?</summary><br><b>
-
-Reliability, when used in DevOps context, is the ability of a system to recover from infrastructure failure or disruption. Part of it is also being able to scale based on your organization or team demands.
-</b></details>
-
-<details>
-<summary>Compare SRE to DevOps</summary><br><b>
+<summary>What are the differences between SRE and DevOps?</summary><br><b>
 </b></details>
 
 <details>
@@ -273,9 +280,6 @@ One can argue whether it's per company definition or a global one but at least a
 
 </b></details>
 
-<details>
-<summary>What is a post-mortem meeting?</summary><br><b>
-</b></details>
 
 <details>
 <summary>What is "infrastructure as code"? What implementation of IAC are you familiar with?</summary><br><b>
@@ -315,12 +319,15 @@ One can argue whether it's per company definition or a global one but at least a
 </b></details>
 
 <details>
-<summary>Is it right to say implementing or practicing DevOps leads to more secure software?</summary><br><b>
+<summary>What do you think about the following sentence?: "implementing or practicing DevOps leads to more secure software"</summary><br><b>
 </b></details>
 
+<details>
+<summary>Do you know what is a "post-mortem meeting"? What is your opinion on that?</summary><br><b>
+</b></details>
 
 <details>
-<summary>Tell me how you perform plan capacity for your CI/CD resources (e.g. servers, storage, etc.)</summary><br><b>
+<summary>How do you perform plan capacity for your CI/CD resources? (e.g. servers, storage, etc.)</summary><br><b>
 </b></details>
 
 <details>
@@ -364,7 +371,6 @@ Note: cross-dependency is when you have two or more changes to separate projects
 </b></details>
 
 ## Jenkins
-
 
 <details>
 <summary>What is Jenkins? What have you used it for?</summary><br><b>
@@ -2188,19 +2194,17 @@ An open question. Answer based on your real experience. You can highlight one or
   * ls
   * rm
   * rmdir (can you achieve the same result by using <code>rm</code>?)
-  * grep
   * touch
   * whoami
   * man
-  * nslookup or dig
   * pwd
   * df
   * file
   * cat
-  * less
-  * history
   * cp
   * mv
+  * grep
+  * nslookup or dig
   * mkdir
   * find
   * alias</summary><br><b>
@@ -2208,19 +2212,17 @@ An open question. Answer based on your real experience. You can highlight one or
   * ls - list files and directories. You can highlight common flags like -d, -a, -l, ...
   * rm - remove files and directories. You should mention -r for recursive removal
   * rmdir - remove directories but you should mention it's possible to use rm for that
-  * grep - print lines that match patterns. Could be nice to mention -v, -r, -E flags
   * touch - update timestamps but common usage is to create files
   * whoami - current logged-in user
   * man - reference manuals
-  * nslookup or dig - query nameservers
   * pwd - print working directory
   * df - provides info regarding file system disk space usage
   * file - to find out what kind of a file it is
   * cat - quickly read a file without opening the file, it only displays the file contents
-  * less - view text files larger than a simple output
-  * history - get the history of the commands previously entered
   * cp - make a copy of files and pasting it to a destination
   * mv - moving files and also renaming them
+  * grep - print lines that match patterns. Could be nice to mention -v, -r, -E flags
+  * nslookup or dig - query nameservers
   * mkdir - create a directory if it does not exist already
   * find - searching files
   * alias - shorten repetitive long commands for efficient command line usage
@@ -2229,6 +2231,7 @@ An open question. Answer based on your real experience. You can highlight one or
 <details>
 <summary>What each of the following commands does?
 
+  * cd /
   * cd ~
   * cd
   * cd ..
@@ -2236,17 +2239,32 @@ An open question. Answer based on your real experience. You can highlight one or
   * cd -</summary><br><b>
   cd or "change directory" helps one to change directory when they want to.
 
-  * cd ~ -> this defaults to your "home directory"
-  * cd -> this defaults to your "home directory"
-  * cd .. -> goes to the directory above your current i.e parent directory
-  * cd . -> this is the directory you currently in
-  * cd - -> takes you the previous directory you were just at
+  * cd / -> change to the root directory
+  * cd ~ -> change to your home directory
+  * cd -> change to your home directory
+  * cd .. -> change to the directory above your current i.e parent directory
+  * cd . -> change to the directory you currently in
+  * cd - -> change to the last visited path
 </b></details>
 
 <details>
 <summary>How to rename the name of a file or a directory?</summary><br><b>
 
 mv command.
+</b></details>
+
+<details>
+<summary>What is stored in each of the following paths?</summary><br><b>
+
+  * /bin, /sbin, /usr/bin and /usr/sbin
+  * /etc
+  * /home
+  * /var
+  * /tmp
+</b></details>
+
+<details>
+<summary>What is special about /tmp when compared to other paths?</summary><br><b>
 </b></details>
 
 <details>
@@ -2261,6 +2279,10 @@ It shows a detailed list of files in a long format. From the left;
 These are files directly not displayed after performing a standard ls direct listing. An example of these files are .bashrc which are used to execute some scripts. Some also store configuration about services on your host like .KUBECONFIG. The command used to list them is,
 
 `ls -a`
+</b></details>
+
+<details>
+<summary>Explain piping. How do you perform piping?</summary><br><b>
 </b></details>
 
 <details>
@@ -2391,7 +2413,7 @@ Hardware -> Kernel -> <u>Daemons</u>, System Libraries, Server Display.
 <summary>Describe how to make a certain process/app a service</summary><br><b>
 </b></details>
 
-##### Debugging (Beginner)
+##### Linux Debugging
 
 <details>
 <summary>Where system logs are located?</summary><br><b>
@@ -2468,10 +2490,22 @@ tail -f <file_name>
 <summary>How you measure time execution of a program?</summary><br><b>
 </b></details>
 
-#### Kernel
+#### Linux Kernel
+
+<details>
+<summary>What is a kernel, and what does it do?</summary><br><b>
+
+The kernel is part of the operating system and is responsible for tasks like:
+
+  * Allocating memory
+  * Schedule processes
+  * Control CPU
+</b></details>
 
 <details>
 <summary>How do you find out which Kernel version your system is using?</summary><br><b>
+
+`uname -a` command
 </b></details>
 
 <details>
@@ -2479,12 +2513,29 @@ tail -f <file_name>
 </b></details>
 
 <details>
-<summary>Explain user space and kernel space</summary><br><b>
+<summary>Explain user space vs. kernel space</summary><br><b>
+
+The operating system executes the kernel in protected memory to prevent anyone from changing (and risking it crashing). This is what is known as "Kernel space".
+"User space" is where users executes their commands or applications. It's important to create this separation since we can't rely on user applications to not tamper with the kernel, causing it to crash.
+
+Applications can access system resources and indirectly the kernel space by making what is called "system calls".
+</b></details>
+
+<details>
+<summary>What are system calls? What system calls are you familiar with?</summary><br><b>
+</b></details>
+
+#### Linux Virtualization
+
+<details>
+<summary>What virtualization solutions are available for Linux?</summary><br><b>
 </b></details>
 
 <details>
 <summary>What is KVM?</summary><br><b>
 </b></details>
+
+#### SSH
 
 <details>
 <summary>What is SSH key? How is it used?</summary><br><b>
@@ -2719,16 +2770,6 @@ There are many answers for this question. One way is running `df -T`
 </details>
 
 <details>
-<summary>Explain what is stored in each of the following paths and if there is anything unique about it:</summary><br><b>
-
-  * /tmp
-  * /var/log
-  * /bin
-  * /home
-  * /usr/local
-</b></details>
-
-<details>
 <summary>What is stored in each of the following logs?</summary><br><b>
 
   * /var/log/messages
@@ -2782,11 +2823,17 @@ sar -n TCP,ETCP 1
 #### Linux Processes
 
 <details>
+<summary>how to list all the processes running in your system?</summary><br><b>
+
+`ps -ef`
+</b></details>
+
+<details>
 <summary>How to run a process in the background and why to do that in the first place?</summary><br><b>
 
-You can achieve that by specifying & at end of the command.
+You can achieve that by specifying & at the end of the command.
 As to why, since some commands/processes can take a lot of time to finish
-execution or run forever
+execution or run forever, you may want to run them in the background instead of waiting for them to finish before gaining control again in current session.
 </b></details>
 
 <details>
@@ -2833,7 +2880,10 @@ To view all available signals run `kill -l`
 </b></details>
 
 <details>
-<summary>What are daemons?</summary><br><b>
+<summary>What is a Daemon in Linux?</summary><br><b>
+
+A background process. Most of these processes are waiting for requests or set of conditions to be met before actually running anything.
+Some examples: sshd, crond, rpcbind.
 </b></details>
 
 <details>
@@ -2891,10 +2941,6 @@ If you mention at any point ps command with arugments, be familiar with what the
 
 <details>
 <summary>Can you explain how network process/connection is established and how it's terminated?></summary><br></b>
-</b></details>
-
-<details>
-<summary>What are system calls? What system calls are you familiar with?</summary><br><b>
 </b></details>
 
 <details>
@@ -3059,6 +3105,14 @@ One way would be `ping6 ff02::1`
 ##### Linux DNS
 
 <details>
+<summary>How to check what is the hostname of the system?</summary><br><b>
+
+`cat /etc/hostname`
+
+You can also run `hostnamectl` or `hostname` but that might print only a temporary hostname. The one in the file is the permanent one.
+</b></details>
+
+<details>
 <summary>What the file <code>/etc/resolv.conf</code> is used for? What does it include?</summary><br><b>
 </b></details>
 
@@ -3072,14 +3126,23 @@ You can specify one or more of the following:
  * <code>nslookup</code>
 </b></details>
 
-##### Packaging
+##### Linux Packaging
 
 <details>
 <summary>Do you have experience with packaging? (as in building packages) Can you explain how does it works?</summary><br><b>
 </b></details>
 
 <details>
-<summary>RPM: explain the spec format(what it should and can include)</summary><br><b>
+<summary>How packages installation/removal is performed on the distribution you are using?</summary><br><b>
+
+The answer depends on the distribution being used.
+
+In Fedora/CentOS/RHEL/Rocky it can be done with `rpm` or `dnf` commands.
+In Ubuntu it can be done with the `apt` command.
+</b></details>
+
+<details>
+<summary>RPM: explain the spec format (what it should and can include)</summary><br><b>
 </b></details>
 
 <details>
@@ -3105,7 +3168,7 @@ You can specify one or more of the following:
 <details>
 <summary>Why do we need package managers? Why not simply creating archives and publish them?</summary><br><b>
 
-Package managers allow you to manage packages lifecycle as in installing, removing and update the packages.<br>
+Package managers allow you to manage packages lifecycle as in installing, removing and updating the packages.<br>
 In addition, you can specify in a spec how a certain package will be installed - where to copy the files, which commands to run prior to the installation, post the installation, etc.
 </b></details>
 
@@ -3260,10 +3323,6 @@ $OLDPWD
 </b></details>
 
 <details>
-<summary>What is '|'? What is it used for?</summary><br><b>
-</b></details>
-
-<details>
 <summary>How to count the number of lines in a file? What about words?</summary><br><b>
 </b></details>
 
@@ -3403,8 +3462,10 @@ Notes:
 
 <details>
 <summary>What readdir() system call does?</summary><br><b>
+</b></details>
 
-
+<details>
+<summary>What exactly the command <code>alias x=y</code> does?</summary><br><b>
 </b></details>
 
 #### Linux Filesystem & Files
@@ -3527,7 +3588,7 @@ MemAvailable - The amount of available memory for new workloads (without pushing
 </b></details>
 
 <details>
-<summary>What Linux distributions are you familiar with? List at least four?</summary><br><b>
+<summary>What Linux distributions are you familiar with?</summary><br><b>
 </b></details>
 
 <details>
@@ -3563,6 +3624,22 @@ MemAvailable - The amount of available memory for new workloads (without pushing
 There are many ways to answer that. For those who look for simplicity, the book "Operating Systems: Three Easy Pieces" offers nice version:
 
 "responsible for making it easy to run programs (even allowing you to seemingly run many at the same time), allowing programs to share memory, enabling programs to interact with devices, and other fun stuff like that"
+</b></details>
+
+<details>
+<summary>What is a kernel, and what does it do?</summary><br><b>
+
+The kernel is part of the operating system and is responsible for tasks like:
+
+  * Allocating memory
+  * Schedule processes
+  * Control CPU
+</b></details>
+
+<details>
+<summary>True or False? Some pieces of the code in the kernel are loaded into protected areas of the memory so applications can't overwritten them</summary><br><b>
+
+True
 </b></details>
 
 <details>
@@ -4527,6 +4604,12 @@ False. A Kubernetes cluster consists of at least 1 master and 0 or more workers.
 </b></details>
 
 <details>
+<summary>True or False? The API server is the only component which communicates directly with etcd</summary><br><b>
+
+True
+</b></details>
+
+<details>
 <summary>What are the components of a worker node?</summary><br><b>
 
   * Kubelet - an agent responsible for node communication with the master.
@@ -4702,15 +4785,15 @@ kubectl create quota some-quota --hard-cpu=2,pods=2
 
 ```
 cat << EOF | kubectl create -f -
-> apiVersion: v1
-> kind: Pod
-> metadata:
->   name: nginx
-> spec:
->   containers:
->   - name: nginx
->     image: nginx
-> EOF
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginx
+spec:
+  containers:
+  - name: nginx
+    image: nginx
+EOF
 ```
 </b></details>
 
@@ -4771,9 +4854,15 @@ kubectl delete pods --field-selector=status.phase!='Running'
 </b></details>
 
 <details>
-<summary>How to display the resources usages of pods?</code></summary><br><b>
+<summary>How to display the resources usages of pods?</summary><br><b>
 
 kubectl top pod
+</b></details>
+
+<details>
+<summary>What <code>kubectl get componentstatus</code> does?</summary><br><b>
+
+Outputs the status of each of the control plane components.
 </b></details>
 
 <details>
@@ -5069,6 +5158,10 @@ SOLID is:
 <summary>Explain big O notation</summary><br><b>
 </b></details>
 
+<details>
+<summary>What is "Duck Typing"?</summary><br><b>
+</b></details>
+
 ##### Common algorithms
 
 <details>
@@ -5205,7 +5298,7 @@ There are many other characteristics but these are the main ones that every pyth
 </b></details>
 
 <details>
-<summary>What is mutability? Which of the built-in types in Python are mutable? How can you show that a certain data type is mutable?</summary><br><b>
+<summary>What is mutability? Which of the built-in types in Python are mutable?</summary><br><b>
 
 Mutability determines whether you can modify an object of specific type.
 
@@ -5222,8 +5315,6 @@ The immutable data types are:
     Bool
     Tuple
     Frozenset
-
-You can usually use the function hash() to check an object mutability. If an object is hashable, it is immutable (although this does not always work as intended as user defined objects might be mutable and hashable).
 </b></details>
 
 <details>
@@ -5257,7 +5348,7 @@ You can usually use the function hash() to check an object mutability. If an obj
 </b></details>
 
 <details>
-<summary>What is the result of `bool("")`? What about `bool(" ")`?</summary><br><b>
+<summary>What is the result of `bool("")`? What about `bool(" ")`? Explain</summary><br><b>
 
 bool("") -> evaluates to False
 bool("  ") -> evaluates to True
@@ -5294,7 +5385,12 @@ if lower(input("Insert a character: ")[0]) in "aieou": # Takes care of multiple 
 
 <details>
 <summary>How to define a function with Python?</summary><br><b>
-Using the `def` keyword
+Using the `def` keyword. For Examples:
+
+```
+def sum(a, b):
+    return (a + b)
+```
 </b></details>
 
 <details>
@@ -5310,7 +5406,6 @@ def my_function():
 
 You can then assign a function to a variables like this `x = my_function` or you can return functions as return values like this `return my_function`
 </b></details>
-
 
 <details>
 <summary>Explain inheritance and how to use it in Python</summary><br><b>
@@ -5494,6 +5589,14 @@ For more details about errors and exceptions follow this [https://docs.python.or
 
 <details>
 <summary>What is the difference between repr function and str?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is the __call__ method?</summary><br><b>
+</b></details>
+
+<details>
+<summary>Do classes has the __call__ method as well? What for?</summary><br><b>
 </b></details>
 
 <details>
@@ -5840,7 +5943,7 @@ set([food for bro in x for food in bro['food']])
 ```
 </b></details>
 
-#### Dictionaries
+#### Python Dictionaries
 
 <details>
 <summary>How to create a dictionary?</summary><br><b>
@@ -5853,7 +5956,7 @@ my_dict = dict([('x', 1), ('y', 2)])
 </b></details>
 
 <details>
-<summary>How to remove an item from a dictionary?</summary><br><b>
+<summary>How to remove a key from a dictionary?</summary><br><b>
 
 del my_dict['some_key']
 you can also use `my_dict.pop('some_key')` which returns the value of the key.
@@ -5880,6 +5983,20 @@ dict(sorted(some_dictionary.items()))
 
 ```
 some_dict1.update(some_dict2)
+```
+</b></details>
+
+
+<details>
+<summary>Convert the string "a.b.c" to the dictionary <code>{'a': {'b': {'c': 1}}}</code></summary><br><b>
+
+```
+output = {}
+string = "a.b.c"
+path = string.split('.')
+target = reduce(lambda d, k: d.setdefault(k, {}), path[:-1], output)
+target[path[-1]] = 1
+print(output)
 ```
 </b></details>
 
@@ -6266,7 +6383,7 @@ What would be the result of is_int(2) and is_int(False)?
 </summary><br><b>
 </b></details>
 
-##### Data Structures & Types
+#### Python Data Structures & Types
 
 <details>
 <summary>Implement Stack in Python</summary><br><b>
@@ -6276,7 +6393,7 @@ What would be the result of is_int(2) and is_int(False)?
 <summary>Implement Hash table in Python</summary><br><b>
 </b></details>
 
-##### Python Testing
+#### Python Testing
 
 <details>
 <summary>What is your experience with writing tests in Python?</summary><br><b>
@@ -6323,7 +6440,7 @@ PEP8 is a list of coding conventions and style guidelines for Python
 #### Flask
 
 <details>
-<summary>You wrote you have experience with Django/Flask. Can you describe what is Django/Flask and how you have used it? Why Flask and not Djano? (or vice versa)</summary><br><b>
+<summary>Can you describe what is Django/Flask and how you have used it? Why Flask and not Djano? (or vice versa)</summary><br><b>
 </b></details>
 
 <details>
@@ -6331,7 +6448,11 @@ PEP8 is a list of coding conventions and style guidelines for Python
 </b></details>
 
 <details>
-<summary>How do you manage DB integration?</summary><br><b>
+<summary>What is a blueprint in Flask?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is a template?</summary><br><b>
 </b></details>
 
 #### zip
@@ -6359,8 +6480,62 @@ list(zip(range(5), range(50), range(-2)))
 ```
 </b></details>
 
-#### Misc
+#### Python Descriptors
 
+<details>
+<summary>Explain Descriptors</summary><br><b>
+
+Read about descriptors [here](https://docs.python.org/3/howto/descriptor.html)
+</b></details>
+
+<details>
+<summary>What would be the result of running <code>a.num2</code> assuming the following code
+
+```
+class B:
+    def __get__(self, obj, objtype=None):
+        reuturn 10
+
+class A:
+    num1 = 2
+    num2 = Five()
+```
+</summary><br><b>
+10
+</b></details>
+
+<details>
+<summary>What would be the result of running <code>some_car = Car("Red", 4)</code> assuming the following code
+
+```
+class Print:
+
+    def __get__(self, obj, objtype=None):
+        value = obj._color
+        print("Color was set to {}".format(valie))
+        return value
+
+    def __set__(self, obj, value):
+        print("The color of the car is {}".format(value))
+        obj._color = value
+
+class Car:
+
+    color = Print()
+
+    def __ini__(self, color, age):
+        self.color = color
+        self.age = age
+```
+</summary><br><b>
+An instance of Car class will be created and the following will be printed: "The color of the car is Red"
+</b></details>
+
+#### Python Misc
+
+<details>
+<summary>How can you spawn multiple processes with Python?</summary><br><b>
+</b></details>
 
 <details>
 <summary>Implement simple calculator for two numbers</summary><br><b>
@@ -6560,10 +6735,6 @@ a = f()
 
 <details>
 <summary>Explain the Buffer Protocol</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain Descriptors</summary><br><b>
 </b></details>
 
 <details>
@@ -7197,6 +7368,12 @@ as key-value pair, document-oriented, etc.
 
 <details>
 <summary>Can you explain the difference between OpenShift and Kubernetes?</summary><br><b>
+</b></details>
+
+<details>
+<summary>True or False? OpenShift is a IaaS (infrastructure as a service) solution</summary><br><b>
+
+False. OpenShift is a PaaS (platform as a service) solution.
 </b></details>
 
 <details>
@@ -8637,6 +8814,16 @@ CPDoS or Cache Poisoned Denial of Service. It poisons the CDN cache. By manipula
 
 </b></details>
 
+#### Security - Threats
+
+<details>
+<summary>Explain "Advanced persistent threat (APT)"</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is a "Backdoor" in information security?</summary><br><b>
+</b></details>
+
 ## Puppet
 
 <details>
@@ -9181,6 +9368,12 @@ I like this definition from [here](https://blog.christianposta.com/microservices
 </b></details>
 
 <details>
+<summary>What is Metadata?</summary><br><b>
+
+Data about data. Basically, it describes the type of information that an underlying data will hold.
+</b></details>
+
+<details>
 <summary>What is latency?</summary><br><b>
 </b></details>
 
@@ -9390,15 +9583,6 @@ Pros:
   * Round Robin
   * Least Connection
   * Source IP hash</summary><br><b>
-</b></details>
-
-
-<details>
-<summary>Explain use case for connection draining?</summary><br><b>
-To ensure that a Classic Load Balancer stops sending requests to instances that are de-registering or unhealthy, while keeping the existing connections open, use connection draining. This enables the load balancer to complete in-flight requests made to instances that are de-registering or unhealthy.
-
-The maximum timeout value can be set between 1 and 3,600 seconds on both GCP and AWS.
-
 </b></details>
 
 #### Licenses
@@ -9677,6 +9861,14 @@ Not only this will tell you what is expected from you, it will also provide big 
 </b></details>
 
 ## Databases
+
+<details>
+<summary>What is sharding?</summary><br><b>
+
+Sharding is a horizontal partitioning.
+
+Are you able to explain what is it good for?
+</b></details>
 
 <details>
 <summary>What is a connection pool?</summary><br><b>
@@ -9985,6 +10177,15 @@ Raspberry Pi
 
 <details>
 <summary>What types of storage are there?</summary><br><b>
+</b></details>
+
+## Redis
+
+<details>
+<summary>What is Redis?</summary><br><b>
+
+* In memory data structure store
+* Open Source
 </b></details>
 
 ## Big Data
