@@ -2,7 +2,7 @@
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **1553** questions
+:bar_chart: &nbsp;There are currently **1575** questions
 
 :books: &nbsp;To learn more about DevOps and SRE, check the resources in [devops-resources](https://github.com/bregman-arie/devops-resources) repository
 
@@ -32,7 +32,7 @@
     <td align="center"><a href="#programming"><img src="images/programming.png" width="75px;" height="75px;" alt="programming"/><br /><b>Programming</b></a></td>
     <td align="center"><a href="#python"><img src="images/python.png" width="80px;" height="75px;" alt="Python"/><br /><b>Python</b></a></td>
     <td align="center"><a href="#go"><img src="images/Go.png" width="75px;" height="75px;" alt="go"/><br /><b>Go</b></a></td>
-    <td align="center"><a href="#shell-scripting"><img src="images/bash.png" width="70px;" height="75px;" alt="Bash"/><br /><b>Shell Scripting</b></a></td>
+    <td align="center"><a href="#scripts"><img src="images/bash.png" width="70px;" height="75px;" alt="Bash"/><br /><b>Scripts</b></a></td>
     <td align="center"><a href="#kubernetes"><img src="images/kubernetes.png" width="75px;" height="75px;" alt="kubernetes"/><br /><b>Kubernetes</b></a></td>
     <td align="center"><a href="#prometheus"><img src="images/prometheus.png" width="75px;" height="75px;" alt="Prometheus"/><br /><b>Prometheus</b></a></td>
     <td align="center"><a href="#mongo"><img src="images/mongo.png" width="75px;" height="75px;" alt="Mongo"/><br /><b>Mongo</b></a></td>
@@ -577,16 +577,15 @@ This might be considered to be an opinionated answer:
 <details>
 <summary>Explain the following:
 
-  * Job
-  * Build
-  * Plugin
-  * Slave/Node/Worker
-  * Executor</summary><br><b>
-
-  * Job is an automation definition = what and where to execute once the user clicks on "build" 
-  * Build is a running instance of a job. You can have one or more builds at any given point of time (unless limited by confiugration)
-  * A worker is the machine/instance on which the build is running. When a build starts, it "acquires" a worker out of a pool to run on it.
-  * An executor is variable of the worker, defining how many builds can run on that worker in parallel. An executor value of 3 means, that 3 builds can run at any point on that executor (not necessarily of the same job. Any builds)
+- Job
+- Build
+- Plugin
+- Node or Worker
+- Executor</summary><br><b>
+- Job is an automation definition = what and where to execute once the user clicks on "build" 
+- Build is a running instance of a job. You can have one or more builds at any given point of time (unless limited by confiugration)
+- A worker is the machine/instance on which the build is running. When a build starts, it "acquires" a worker out of a pool to run on it.
+- An executor is variable of the worker, defining how many builds can run on that worker in parallel. An executor value of 3 means, that 3 builds can run at any point on that executor (not necessarily of the same job. Any builds)
 </b></details>
 
 <details>
@@ -759,11 +758,29 @@ It's important to note that:
   * Availability zone
   * Region
   * Edge location</summary><br><b>
-AWS regions are data centers hosted across different geographical locations worldwide, each region is completely independent of one another.<br>
+AWS regions are data centers hosted across different geographical locations worldwide.<br>
 
 Within each region, there are multiple isolated locations known as Availability Zones. Multiple availability zones ensure high availability in case one of them goes down.<br>
 
 Edge locations are basically content delivery network which caches data and insures lower latency and faster delivery to the users in any location. They are located in major cities in the world.
+</b></details>
+
+<details>
+<summary>True or False? Each AWS region is designed to be completely isolated from the other AWS regions </summary><br><b>
+
+True.
+</b></details>
+
+<details>
+<summary>Do you agree with the statement "AWS region should be chosen based on proximity alone"?</summary><br><b>
+
+Note: opinionated answer.
+
+No. There are a couple of factors to consider when choosing a region (order doesn't mean anything):
+
+1. Cost - regions vary in cost and AWS Price List API can assist in calculating the difference in cost between the different regions.
+2. Speed
+3. Features
 </b></details>
 
 #### AWS IAM
@@ -927,11 +944,11 @@ False. Charges are being made when the code is executed.
 <details>
 <summary>Which of the following set of languages Lambda supports?
 
-  * R, Swift, Rust, Kotlin
-  * Python, Ruby, Go
-  * Python, Ruby, PHP</summary><br><b>
+- R, Swift, Rust, Kotlin
+- Python, Ruby, Go
+- Python, Ruby, PHP</summary><br><b>
 
-  * Python, Ruby, Go
+- Python, Ruby, Go
 </b></details>
 
 #### AWS Containers
@@ -2613,7 +2630,7 @@ Alternatively if you are using a distro with systemd it's recommended to use sys
 history command or .bash_history file
 </b></details>
 
-##### Linux Permissions
+#### Linux Permissions
 
 <details>
 <summary>How to change the permissions of a file?</summary><br><b>
@@ -2685,6 +2702,109 @@ True
 * No more inodes
 * No permissions
 </b></details>
+
+#### Linux Shell Scripting
+
+<details>
+<summary>What this line in scripts mean?: <code>#!/bin/bash</code></summary><br><b>
+
+
+`#!/bin/bash` is She-bang
+
+/bin/bash is the most common shell used as default shell for user login of the linux system. The shell’s name is an acronym for Bourne-again shell. Bash can execute the vast majority of scripts and thus is widely used because it has more features, is well developed and better syntax.
+
+</b></details>
+
+<details>
+<summary>True or False?: when a certain command/line fails, the script, by default, will exit and will no keep running</summary><br><b>
+
+Depends on the language and settings used.
+When a script written in Bash fails to run a certain command it will keep running and will execute all other commands mentioned after the command which failed.
+Most of the time we would actually want the opposite to happen. In order to make Bash exist when a specific command fails, use 'set -e' in your script.
+</b></details>
+
+<details>
+<summary>Explain what would be the result of each command:
+
+  * <code>echo $0</code>
+  * <code>echo $?</code>
+  * <code>echo $$</code>
+  * <code>echo $@</code>
+  * <code>echo $#</code></summary><br><b>
+</b></details>
+
+<details>
+<summary>How do you debug shell scripts?</summary><br><b>
+
+Answer depends on the language you are using for writing your scripts. If Bash is used for example then:
+
+  * Adding -x to the script I'm running in Bash
+  * Old good way of adding echo statements
+
+If Python, then using pdb is very useful.
+</b></details>
+
+<details>
+<summary>How do you get input from the user in shell scripts?</summary><br><b>
+
+Using the keyword <code>read</code> so for example <code>read x</code> will wait for user input and will store it in the variable x.
+</b></details>
+
+<details>
+<summary>Explain <code>continue</code> and <code>break</code>. When do you use them if at all?</summary><br><b>
+</b></details>
+
+
+<details>
+<summary>Running the following bash script, we don't get 2 as a result, why?
+
+```
+x = 2
+echo $x
+```
+</summary><br><b>
+
+Should be `x=2`
+</b></details>
+
+<details>
+<summary>How to store the output of a command in a variable?</summary><br><b>
+</b></details>
+
+<details>
+<summary>How do you check variable length?</summary><br><b>
+</b></details>
+
+
+<details>
+<summary>Explain the following code:
+
+<code>:(){ :|:& };:</code>
+
+</summary><br><b>
+</b></details>
+
+<details>
+<summary>Can you give an example to some Bash best practices?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is the ternary operator? How do you use it in bash?</summary><br><b>
+
+A short way of using if/else. An example:
+
+[[ $a = 1 ]] && b="yes, equal" || b="nope"
+</b></details>
+
+<details>
+<summary>What does the following code do and when would you use it?
+
+<code>diff <(ls /tmp) <(ls /var/tmp)</code>
+
+</summary><br>
+It is called 'process substitution'. It provides a way to pass the output of a command to another command when using a pipe <code>|</code> is not possible. It can be used when a command does not support <code>STDIN</code> or you need the output of multiple commands.
+https://superuser.com/a/1060002/167769
+</details>
 
 #### Linux systemd
 
@@ -3923,10 +4043,6 @@ MemAvailable - The amount of available memory for new workloads (without pushing
 </b></details>
 
 <details>
-<summary>What is virtual memory?</summary><br><b>
-</b></details>
-
-<details>
 <summary>What is the difference between paging and swapping?</summary><br><b>
 </b></details>
 
@@ -3953,7 +4069,7 @@ MemAvailable - The amount of available memory for new workloads (without pushing
 * Software/Packages Management
 </b></details>
 
-#### Linux Advanced - Misc
+#### Linux Misc
 
 <details>
 <summary>Wildcards are implemented on user or kernel space?</summary><br><b>
@@ -3967,6 +4083,18 @@ MemAvailable - The amount of available memory for new workloads (without pushing
 
 <details>
 <summary>Why there are different sections in man? What is the difference between the sections?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is User-mode Linux?</summary><br><b>
+</b></details>
+
+#### Linux Nerds
+
+<details>
+<summary>Under which license Linux is distributed? </summary><br><b>
+
+GPL v2
 </b></details>
 
 #### Linux Master Application
@@ -3983,6 +4111,18 @@ A completely free application for testing your knowledge on Linux
 There are many ways to answer that. For those who look for simplicity, the book "Operating Systems: Three Easy Pieces" offers nice version:
 
 "responsible for making it easy to run programs (even allowing you to seemingly run many at the same time), allowing programs to share memory, enabling programs to interact with devices, and other fun stuff like that"
+</b></details>
+
+<details>
+<summary>What is "virtual memory" and what purpose it serves?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is demand paging?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is copy-on-write or shadowing?</summary><br><b>
 </b></details>
 
 <details>
@@ -6258,6 +6398,10 @@ True
 <summary>What is "Duck Typing"?</summary><br><b>
 </b></details>
 
+<details>
+<summary>What is "Duck Typing"?</summary><br><b>
+</b></details>
+
 ##### Common algorithms
 
 <details>
@@ -6847,9 +6991,29 @@ print("{0:.3f}".format(sum(li)/len(li)))
 #### Python Lists
 
 <details>
+<summary>How to add the number 2 to the list <code>x = [1, 2, 3]</code></summary><br><b>
+
+`x.append(2)`
+</b></details>
+
+<details>
+<summary>How to check how many items a list contains?</summary><br><b>
+
+`len(sone_list)`
+</b></details>
+
+<details>
+<summary>How to get the last element of a list?</summary><br><b>
+
+`some_list[-1]`
+</b></details>
+
+<details>
 <summary>How to add the items of [1, 2, 3] to the list [4, 5, 6]?</summary><br><b>
 x = [4, 5, 6]
 x.extend([1, 2, 3])
+
+Don't use `append` unless you would like the list as one item.
 </b></details>
 
 <details>
@@ -6859,12 +7023,11 @@ x.extend([1, 2, 3])
 </b></details>
 
 <details>
-<summary>How do you get the maximum and minimum values from a list? How to get the last item from a list?</summary><br><b>
+<summary>How do you get the maximum and minimum values from a list?</summary><br><b>
 
 ```
 Maximum: max(some_list)
 Minimum: min(some_list)
-Last item: some_list[-1]
 ```
 </b></details>
 
@@ -7006,6 +7169,42 @@ If we call it 3 times, what would be the result each call?
 ['hmm']
 ['hmm', 'hmm']
 ['hmm', 'hmm', 'hmm']
+```
+</b></details>
+
+
+<details>
+<summary>How to iterate over a list?</summary><br><b>
+
+```
+for item in some_list:
+    print(item)
+```
+</b></details>
+
+<details>
+<summary>How to iterate over a list with indexes?</summary><br><b>
+
+```
+for i, item in enumerate(some_list):
+    print(i)
+```
+</b></details>
+
+<details>
+<summary>How to start list iteration from 2nd index?</summary><br><b>
+
+Using range like this
+
+```
+for i in range(1, len(some_list)):
+    some_list[i]
+```
+
+Another way is using slicing
+
+```
+for i in some_list[1:]:
 ```
 </b></details>
 
@@ -7187,6 +7386,17 @@ with open('file.txt', 'w') as file:
 
 <details>
 <summary>Can you write a function which will print all the file in a given directory? including sub-directories</summary><br><b>
+</b></details>
+
+<details>
+<summary>Write a dictionary (variable) to a file</summary><br><b>
+
+```
+import json
+
+with open('file.json', 'w') as f:
+    f.write(json.dumps(dict_var))
+```
 </b></details>
 
 #### Python OS
@@ -7374,6 +7584,14 @@ def reverse_string(string):
 mario
 </b></details>
 
+#### Python Iterators
+
+<details>
+<summary>What is an iterator?</summary><br><b>
+</b></details>
+
+#### Python Misc
+
 <details>
 <summary>Explain data serialization and how do you perform it with Python</summary><br><b>
 </b></details>
@@ -7383,11 +7601,19 @@ mario
 </b></details>
 
 <details>
-<summary>What is an iterator?</summary><br><b>
+<summary>What is a generator? Why using generators?</summary><br><b>
 </b></details>
 
 <details>
-<summary>What is a generator? Why using generators?</summary><br><b>
+<summary>What would be the output of the following block?
+
+```
+for i in range(3, 3):
+   print(i)
+```
+</summary><br><b>
+
+No output :)
 </b></details>
 
 <details>
@@ -8698,17 +8924,7 @@ Bones question: What is the random seek time in SSD and Magnetic Disk?
 Answer: Magnetic is about 10ms and SSD is somewhere between 0.08 and 0.16ms
 </b></details>
 
-## Shell Scripting
-
-<details>
-<summary>What this line in scripts mean?: <code>#!/bin/bash</code></summary><br><b>
-
-
-`#!/bin/bash` is She-bang
-
-/bin/bash is the most common shell used as default shell for user login of the linux system. The shell’s name is an acronym for Bourne-again shell. Bash can execute the vast majority of scripts and thus is widely used because it has more features, is well developed and better syntax.
-
-</b></details>
+## Scripts
 
 <details>
 <summary>What do you tend to include in every script you write?</summary><br><b>
@@ -8716,21 +8932,13 @@ Answer: Magnetic is about 10ms and SSD is somewhere between 0.08 and 0.16ms
 Few example:
 
   * Comments on how to run it and/or what it does
-  * Adding "set -e" since I want the script to exit if a certain command failed
+  * If a shell script, adding "set -e" since I want the script to exit if a certain command failed
 
-You can have an entirely different answer. It's based only on your experience.
+You can have an entirely different answer. It's based only on your experience and preferences.
 </b></details>
 
 <details>
-<summary>True or False?: when a certain command/line fails, the script, by default, will exit and will no keep running</summary><br><b>
-
-Depends on the language and settings used.
-When a script written in Bash fails to run a certain command it will keep running and will execute all other commands mentioned after the command which failed.
-Most of the time we would actually want the opposite to happen. In order to make Bash exist when a specific command fails, use 'set -e' in your script.
-</b></details>
-
-<details>
-<summary>Today we have tools and technologies like Ansible. Why would someone still use shell scripting?</summary><br><b>
+<summary>Today we have tools and technologies like Ansible. Why would someone still use scripting?</summary><br><b>
 
   * Speed
   * The module we need doesn't exist
@@ -8738,37 +8946,10 @@ Most of the time we would actually want the opposite to happen. In order to make
 </b></details>
 
 <details>
-<summary>Explain what would be the result of each command:
-
-  * <code>echo $0</code>
-  * <code>echo $?</code>
-  * <code>echo $$</code>
-  * <code>echo $@</code>
-  * <code>echo $#</code></summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you debug shell scripts?</summary><br><b>
-
-Answer depends on the language you are using for writing your scripts. If Bash is used for example then:
-
-  * Adding -x to the script I'm running in Bash
-  * Old good way of adding echo statements
-
-If Python, then using pdb is very useful.
-</b></details>
-
-<details>
-<summary>How do you get input from the user in shell scripts?</summary><br><b>
-
-Using the keyword <code>read</code> so for example <code>read x</code> will wait for user input and will store it in the variable x.
-</b></details>
-
-<details>
 <summary>Explain conditionals and how do you use them</summary><br><b>
 </b></details>
 
-#### Shell Scripting - Loops
+#### Scripts - Loops
 
 <details>
 <summary>What is a loop? What types of loops are you familiar with?</summary><br><b>
@@ -8778,32 +8959,9 @@ Using the keyword <code>read</code> so for example <code>read x</code> will wait
 <summary>Demonstrate how to use loops</summary><br><b>
 </b></details>
 
-<details>
-<summary>Explain <code>continue</code> and <code>break</code>. When do you use them if at all?</summary><br><b>
-</b></details>
+#### Writing Scripts
 
-
-<details>
-<summary>Running the following bash script, we don't get 2 as a result, why?
-
-```
-x = 2
-echo $x
-```
-</summary><br><b>
-
-Should be `x=2`
-</b></details>
-
-<details>
-<summary>How to store the output of a command in a variable?</summary><br><b>
-</b></details>
-
-<details>
-<summary>How do you check variable length?</summary><br><b>
-</b></details>
-
-##### Practical
+Note: write them in any language you prefer
 
 <details>
 <summary>Write a script which will list the differences between two directories</summary><br><b>
@@ -8825,7 +8983,6 @@ then
    mailx -s "Server $SERVERIP is down" -t "$NOTIFYEMAIL" < /dev/null
 fi
 ```
-
 </b></details>
 
 <details>
@@ -8848,35 +9005,14 @@ done
 </b></details>
 
 <details>
-<summary>Explain the following code:
+<summary>Write a script that simulates an elevator</summary><br><b>
 
-<code>:(){ :|:& };:</code>
+Hints:
 
-</summary><br><b>
+* Think what properties an elevator has (direction, position, ...)
+* Don't forget to use constraints and conditionals (can the elevator move down/up in any case?)
+* It might be more comfortable to implement it with a language that supports OOP
 </b></details>
-
-<details>
-<summary>Can you give an example to some Bash best practices?</summary><br><b>
-</b></details>
-
-<details>
-<summary>What is the ternary operator? How do you use it in bash?</summary><br><b>
-
-A short way of using if/else. An example:
-
-[[ $a = 1 ]] && b="yes, equal" || b="nope"
-</b></details>
-
-<details>
-<summary>What does the following code do and when would you use it?
-
-<code>diff <(ls /tmp) <(ls /var/tmp)</code>
-
-</summary><br>
-It is called 'process substitution'. It provides a way to pass the output of a command to another command when using a pipe <code>|</code> is not possible. It can be used when a command does not support <code>STDIN</code> or you need the output of multiple commands.
-https://superuser.com/a/1060002/167769
-</details>
-
 
 ## SQL
 
@@ -10950,10 +11086,19 @@ The server didn't receive a response from another server it communicates with in
 <summary>When you publish a project, you usually publish it with a license. What types of licenses are you familiar with and which one do you prefer to use?</summary><br><b>
 </b></details>
 
-#### Load Balancing
+#### Load Balancers
 
 <details>
 <summary>What is a load balancer?</summary><br><b>
+
+A load balancer accepts (or denies) incoming network traffic from a client, and based on some criteria (application related, network, etc.) it distributes those communications out to servers (at least one).
+</b></details>
+
+<details>
+<summary>What benefits load balancers provide?</summary><br><b>
+
+* Scalability - using a load balancer, you can possibly add more servers in the backend to handle more requests/traffic from the clients, as opposed to using one server.
+* Redundancy - if one server in the backend dies, the load balancer will keep forwarding the traffic/requests to the second server so users won't even notice one of the servers in the backend is down.
 </b></details>
 
 <details>
@@ -10979,6 +11124,10 @@ The server didn't receive a response from another server it communicates with in
 
 <details>
 <summary>What is an Application Load Balancer?</summary><br><b>
+</b></details>
+
+<details>
+<summary>In which scenarios would you use ALB?</summary><br><b>
 </b></details>
 
 <details>
