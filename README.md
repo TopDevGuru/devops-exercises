@@ -3624,7 +3624,7 @@ Technically, yes.
 </summary><br><b>
 
   * SSH - 22
-  * SMTP - 25
+  * SMTP - 35
   * HTTP - 80
   * DNS - 53
   * HTTPS - 443
@@ -5281,7 +5281,6 @@ The workers are the nodes which run the applications and workloads.
 <summary>What is kubectl?</summary><br><b>
 </b></details>
 
-Kubectl is the Kubernetes command line tool that allows you to run commands against Kubernetes clusters. For example, you can use kubectl to deploy applications, inspect and manage cluster resources, and view logs.
 <details>
 <summary>Which command you run to view your nodes?</code></summary><br><b>
 
@@ -5315,8 +5314,6 @@ False. A Kubernetes cluster consists of at least 1 master and can have 0 workers
 
 <details>
 <summary>Explain what is a pod</summary><br><b>
-
-A Pod is a group of one or more containers, with shared storage and network resources, and a specification for how to run the containers. Pods are the smallest deployable units of computing that you can create and manage in Kubernetes. 
 </b></details>
 
 <details>
@@ -5349,15 +5346,14 @@ It means they would eventually die and pods are unable to heal so it is recommen
 `kubectl delete pod pod_name`
 </b></details>
 
-#### Kubernetes Deployment
+#### Kubernetes - Deployment
 
 <details>
 <summary>What is a "Deployment" in Kubernetes?</summary><br><b>
+</b></details>
 
-A Kubernetes Deployment is used to tell Kubernetes how to create or modify instances of the pods that hold a containerized application.
-Deployments can scale the number of replica pods, enable rollout of updated code in a controlled manner, or roll back to an earlier deployment version if necessary. 
-
-A Deployment is a declarative statement for the desired state for Pods and Replica Sets.
+<details>
+<summary>Describe the process of a deployment in high level</summary><br><b>
 </b></details>
 
 <details>
@@ -8452,13 +8448,19 @@ Logging<br>
 </b></details>
 
 <details>
-<summary>What is the different between infrastructure monitoring and application monitoring? (methods, tools, ...)</summary><br><b>
+<summary>What is the difference between infrastructure monitoring and application monitoring? (methods, tools, ...)</summary><br><b>
 </b></details>
 
 ## Prometheus
 
 <details>
 <summary>What is Prometheus? What are some of Prometheus's main features?</summary><br><b>
+</b></details>
+
+<details>
+<summary>In what scenarios it might be better to NOT use Prometheus?</summary><br><b>
+
+From Prometheus documentation: "if you need 100% accuracy, such as for per-request billing".
 </b></details>
 
 <details>
@@ -9062,6 +9064,12 @@ as key-value pair, document-oriented, etc.
 <summary>True or False? OpenShift is a IaaS (infrastructure as a service) solution</summary><br><b>
 
 False. OpenShift is a PaaS (platform as a service) solution.
+</b></details>
+
+## OpenShift - Images
+
+<details>
+<summary>What is an image stream?</summary><br><b>
 </b></details>
 
 <details>
@@ -11844,7 +11852,7 @@ Also, data inconsistency is a concern with horizontal scaling.
 </b></details>
 
 <details>
-<summary>Explain when in which use cases will you use vertical scaling and in which use cases you will use horizontal scaling</summary><br><b>
+<summary>Explain in which use cases will you use vertical scaling and in which use cases you will use horizontal scaling</summary><br><b>
 </b></details>
 
 <details>
