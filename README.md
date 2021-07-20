@@ -2542,28 +2542,10 @@ For example:
   * cp
   * mkdir
 </summary><br><b>
-
-  * touch - update file's timestamp. More commonly used for creating files
-  * ls - listing files and directories
-  * rm - remove files and directories
-  * cat - create, view and concatenate files
-  * cp - copy files and directories
-  * mkdir - create directories
 </b></details>
 
 <details>
-<summary>Some of the commands in the previous question can be run with the -r/-R flag. What does it do? Give an example when to use it</summary><br><b>
-
-The -r (or -R in some commands) flag allows user to run a certain command recursively. For example, listing all the files under the following tree is possible when done recursively (`ls -R`):
-
-/dir1/
-  dir2/
-    file1
-    file2
-  dir3/
-    file3
-
-To list all the files, one can run `ls -R /dir1`
+<summary>Some of the commands in the previous question can be run with the -r/--recursive flag. What does it do?</summary><br><b>
 </b></details>
 
 <details>
@@ -3252,12 +3234,6 @@ False
 <summary>True or False? You can create a soft link between different filesystems</summary><br><b>
 
 True
-</b></details>
-
-<details>
-<summary>True or False? Directories always have by minimum 2 links</summary><br><b>
-
-True.
 </b></details>
 
 <details>
@@ -4861,7 +4837,7 @@ HCL stands for Hashicorp Configuration Language. It is the language Hashicorp ma
 <details>
 <summary>What <code>terraform.tfstate</code> file is used for?</summary><br><b>
 
-It keeps track of the IDs of created resources so that Terraform knows what it's managing.
+It keeps track of the IDs of created resources so that Terraform knows what it is managing.
 </b></details>
 
 <details>
@@ -5373,7 +5349,7 @@ It means they would eventually die and pods are unable to heal so it is recommen
 `kubectl delete pod pod_name`
 </b></details>
 
-#### Kubernetes - Deployment
+#### Kubernetes Deployment
 
 <details>
 <summary>What is a "Deployment" in Kubernetes?</summary><br><b>
@@ -5382,10 +5358,6 @@ A Kubernetes Deployment is used to tell Kubernetes how to create or modify i
 Deployments can scale the number of replica pods, enable rollout of updated code in a controlled manner, or roll back to an earlier deployment version if necessary. 
 
 A Deployment is a declarative statement for the desired state for Pods and Replica Sets.
-</b></details>
-
-<details>
-<summary>Describe the process of a deployment in high level</summary><br><b>
 </b></details>
 
 <details>
@@ -6088,10 +6060,16 @@ It includes:
 
 <details>
 <summary>What is the purpose of ReplicaSet?</summary><br><b>
+
+A ReplicaSet's purpose is to maintain a stable set of replica Pods running at any given time. As such, it is often used to guarantee the availability of a specified number of identical Pods.
 </b></details>
 
 <details>
 <summary>How a ReplicaSet works?</summary><br><b>
+
+A ReplicaSet is defined with fields, including a selector that specifies how to identify Pods it can acquire, a number of replicas indicating how many Pods it should be maintaining, and a pod template specifying the data of new Pods it should create to meet the number of replicas criteria. 
+
+A ReplicaSet then fulfills its purpose by creating and deleting Pods as needed to reach the desired number. When a ReplicaSet needs to create new Pods, it uses its Pod template.
 </b></details>
 
 <details>
@@ -8480,19 +8458,13 @@ Logging<br>
 </b></details>
 
 <details>
-<summary>What is the difference between infrastructure monitoring and application monitoring? (methods, tools, ...)</summary><br><b>
+<summary>What is the different between infrastructure monitoring and application monitoring? (methods, tools, ...)</summary><br><b>
 </b></details>
 
 ## Prometheus
 
 <details>
 <summary>What is Prometheus? What are some of Prometheus's main features?</summary><br><b>
-</b></details>
-
-<details>
-<summary>In what scenarios it might be better to NOT use Prometheus?</summary><br><b>
-
-From Prometheus documentation: "if you need 100% accuracy, such as for per-request billing".
 </b></details>
 
 <details>
@@ -9086,36 +9058,16 @@ as key-value pair, document-oriented, etc.
 
 <details>
 <summary>What is OpenShift?</summary><br><b>
-
-OpenShift is a container orchestration platform based on Kubernetes.<br>
-It can be used for deploying applications while having minimal management overhead.
 </b></details>
 
 <details>
 <summary>How OpenShift is related to Kubernetes?</summary><br><b>
-
-It's built on top of Kubernetes while defining its own custom resources in addition to the built ones.
 </b></details>
 
 <details>
 <summary>True or False? OpenShift is a IaaS (infrastructure as a service) solution</summary><br><b>
 
 False. OpenShift is a PaaS (platform as a service) solution.
-</b></details>
-
-## OpenShift - Architecture
-
-<details>
-<summary>What types of nodes OpenShift has?</summary><br><b>
-
-- Workers: Where the end-user applications are running
-- Masters: Responsible for managing the cluster
-</b></details>
-
-## OpenShift - Images
-
-<details>
-<summary>What is an image stream?</summary><br><b>
 </b></details>
 
 <details>
@@ -10218,10 +10170,6 @@ A list of services and their endpoints
 
 Authentication is the process of identifying whether a service or a person is who they claim to be.
 Authorization is the process of identifying what level of access the service or the person have (after authentication was done)
-</b></details>
-
-<details>
-<summary>What it means to be "FIPS compliant"?</summary><br><b>
 </b></details>
 
 <details>
@@ -11902,7 +11850,7 @@ Also, data inconsistency is a concern with horizontal scaling.
 </b></details>
 
 <details>
-<summary>Explain in which use cases will you use vertical scaling and in which use cases you will use horizontal scaling</summary><br><b>
+<summary>Explain when in which use cases will you use vertical scaling and in which use cases you will use horizontal scaling</summary><br><b>
 </b></details>
 
 <details>
