@@ -2,7 +2,7 @@
 
 :information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **1825** questions
+:bar_chart: &nbsp;There are currently **1840** questions
 
 :books: &nbsp;To learn more about DevOps and SRE, check the resources in [devops-resources](https://github.com/bregman-arie/devops-resources) repository
 
@@ -3020,6 +3020,12 @@ Should be `x=2`
 
 <details>
 <summary>How to store the output of a command in a variable?</summary><br><b>
+
+```
+OUTPUT=$(ls -1)
+echo "${OUTPUT}"
+```
+[Source](https://stackoverflow.com/questions/4651437/how-do-i-set-a-variable-to-the-output-of-a-command-in-bash)
 </b></details>
 
 <details>
@@ -3521,6 +3527,13 @@ execution or run forever, you may want to run them in the background instead of 
 
 <details>
 <summary>How can you find how much memory a specific process consumes?</summary><br><b>
+<code>
+mem()
+{                                                                                                      
+    ps -eo rss,pid,euser,args:100 --sort %mem | grep -v grep | grep -i $@ | awk '{printf $1/1024 "MB"; $1=""; print }'
+}
+</code>
+[Source](https://stackoverflow.com/questions/3853655/in-linux-how-to-tell-how-much-memory-processes-are-using)
 </b></details>
 
 <details>
@@ -6020,6 +6033,16 @@ It specifies the base layer of the image to be used. Every other instruction is 
   * WORKDIR: sets the working directory inside the image filesystems for all the instructions following it
   * EXPOSE: exposes the specified port (it doesn't adds a new layer, rather documented as image metadata)
   * ENTRYPOINT: specifies the startup commands to run when a container is started from the image
+  * ENV: sets an environment variable to the given value
+  * USER: sets the user (and optionally the user group) to use while running the image
+</b></details>
+
+<details>
+<summary>What are some of the best practices regarding writing Dockerfiles that you are following?</summary><br><b>
+
+  * Include only the packages you are going to use. Nothing else.
+  * Specify a tag in FROM instruction. Not using a tag means you'll always pull the latest, which changes over time and might result in unexpected result.
+  * Do not use environment variables to share secrets
 </b></details>
 
 <details>
@@ -6318,6 +6341,16 @@ and push commands to install and deploy Docker images from the Docker Hub.
 Docker Cloud is built on top of the Docker Hub so Docker Cloud provides
 you with more options/features compared to Docker Hub. One example is
 Swarm management which means you can create new swarms in Docker Cloud.
+</b></details>
+
+#### Containers - Security
+
+<details>
+<summary>A container can cause a kernel panic and bring down the whole host. What preventive actions can you apply to avoid it?</summary><br><b>
+
+  * Install only the necessary packages in the container
+  * Set volumes and container's filesystem to read only
+  * DO NOT run containers with `--privilged` flag
 </b></details>
 
 #### Containers - Docker in Production
@@ -13512,6 +13545,9 @@ In Copyleft, any derivative work must use the same licensing while in permissive
 
 <details>
 <summary>What is faster than RAM?</summary><br><b>
+
+CPU cache.
+[Source](https://www.enterprisestorageforum.com/hardware/cache-memory/)
 </b></details>
 
 <details>
