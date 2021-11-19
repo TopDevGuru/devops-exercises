@@ -1,14 +1,14 @@
 <p align="center"><img src="images/devops_exercises.png"/></p>
 
-:information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE
+:information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **1999** exercises and questions
+:bar_chart: &nbsp;There are currently **1999** questions
 
 :books: &nbsp;To learn more about DevOps and SRE, check the resources in [devops-resources](https://github.com/bregman-arie/devops-resources) repository
 
 :warning: &nbsp;You can use these for preparing for an interview but most of the questions and exercises don't represent an actual interview. Please read [FAQ page](faq.md) for more details
 
-:busts_in_silhouette: &nbsp;Join our [DevOps community](https://www.facebook.com/groups/538897960007080) where we have discussions and share resources on DevOps
+:busts_in_silhouette: &nbsp;[Join](https://www.facebook.com/groups/538897960007080) our [DevOps community](https://www.facebook.com/groups/538897960007080) where we have discussions and share resources on DevOps
 
 :pencil: &nbsp;You can add more questions and exercises by submitting pull requests :) Read about contribution guidelines [here](CONTRIBUTING.md)
 
@@ -5279,7 +5279,82 @@ sub factorial {
 ### Perl Regex
 
 <details>
-<summary>How do you perform regular expresions in Perl?</summary><br><b>
+<summary>Check if the word `electroencefalografista` exists in a string</summary><br><b>
+
+```
+my $string = "The longest accepted word by RAE is: electroencefalografista";
+if ($string =~ /electroencefalografista/) {                                                         
+    print "Match!";
+}
+```
+</b></details>
+
+<details>
+<summary>Check if the word `electroencefalografista` does not exists in a string</summary><br><b>
+
+```
+my $string = "The longest not accepted word by RAE is: Ciclopentanoperhidrofenantreno";
+if ($string !~ /electroencefalografista/) {
+    print "Does not match!";
+}
+```
+</b></details>
+
+
+<details>
+<summary>Replace the word `amazing`</summary><br><b>
+
+```
+my $string = "Perl is amazing!";
+$string =~ s/amazing/incredible/;
+print $string;
+# Perl is incredible!
+```
+</b></details>
+
+<details>
+<summary>Extract `hh:mm:ss` with capturing group `()` in the following datetime</summary><br><b>
+
+```
+my $date = "Fri Nov 19 20:09:37 CET 2021";
+my @matches = $date =~ /(.*)(\d{2}:\d{2}:\d{2})(.*)/;
+print $matches[1];
+# Output: 20:09:37
+```
+</b></details>
+
+<details>
+<summary>Extract all the elements that are numbers in an array</summary><br><b>
+
+```
+my @array = ('a', 1, 'b', 2, 'c', 3);
+my @numbers = grep (/\d/, @array);    # Note: \d involves more digits than 0-9
+map {print $_ . "\n" } @numbers;
+```
+
+</b></details>
+
+<details>
+<summary>Print all the linux system users that starts with d or D</summary><br><b>
+
+- With a Perl one liner :D
+```
+open(my $fh, '<', '/etc/passwd');
+my @user_info = <$fh>;
+map { print $& . "\n" if $_ =~ /^d([^:]*)/  } @user_info;
+close $fh;
+```
+
+- Avoiding one-liners
+
+```
+foreach my $user_line (@user_info) {
+    if ($user_line =~ /^d([^:]*)/) {
+        print $& . "\n";
+    }
+}
+```
+
 </b></details>
 
 ### Perl Files Handle
@@ -5303,7 +5378,7 @@ sub factorial {
 # We can use:
 # '>' Write (it clears a previous content if exists).
 # '>>' Append.
-open(my $fh, '>>', 'file_name.ext') or "Error: file can't be opened";
+open(my $fh, '>>', 'file_name.ext') or die "Error: file can't be opened";
 print $fh "writing text...\n";
 close($fh);
 ```
@@ -5313,7 +5388,7 @@ close($fh);
 <summary>How can you read a file and print every line?</summary><br><b>
 
 ```
-open(my $fh, '<', 'file_to_read.ext') or "Error: file can't be opened";
+open(my $fh, '<', 'file_to_read.ext') or die "Error: file can't be opened";
 my @file = <$fh>;
 foreach my $line (@file) {
     print $line;
@@ -5323,7 +5398,7 @@ foreach my $line (@file) {
 We can use the file handle without assigning it to an array:
 
 ```
-open(my $fh, '<', 'file_to_read.ext') or "Error: file can't be opened";
+open(my $fh, '<', 'file_to_read.ext') or die "Error: file can't be opened";
 
 foreach my $line (<$fh>) {
     print $line;
@@ -7756,14 +7831,6 @@ https://idiallo.com/blog/c10k-2016
 
 <details>
 <summary>What types of storage devices are there?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain IOPS</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain storage throughput</summary><br><b>
 </b></details>
 
 <details>
