@@ -1,16 +1,16 @@
 <p align="center"><img src="images/devops_exercises.png"/></p>
 
-:information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE
+:information_source: &nbsp;This repo contains questions and exercises on various technical topics, sometimes related to DevOps and SRE :)
 
-:bar_chart: &nbsp;There are currently **2138** exercises and questions
+:bar_chart: &nbsp;There are currently **1999** questions
 
 :books: &nbsp;To learn more about DevOps and SRE, check the resources in [devops-resources](https://github.com/bregman-arie/devops-resources) repository
 
 :warning: &nbsp;You can use these for preparing for an interview but most of the questions and exercises don't represent an actual interview. Please read [FAQ page](faq.md) for more details
 
-:busts_in_silhouette: &nbsp;Join our [DevOps community](https://www.facebook.com/groups/538897960007080) where we have discussions and share resources on DevOps
+:busts_in_silhouette: &nbsp;[Join](https://www.facebook.com/groups/538897960007080) our [DevOps community](https://www.facebook.com/groups/538897960007080) where we have discussions and share resources on DevOps
 
-:pencil: &nbsp;You can add more exercises by submitting pull requests :) Read about contribution guidelines [here](CONTRIBUTING.md)
+:pencil: &nbsp;You can add more questions and exercises by submitting pull requests :) Read about contribution guidelines [here](CONTRIBUTING.md)
 
 ****
 
@@ -64,7 +64,7 @@
     <td align="center"><a href="#certificates"><img src="images/certificates.png" width="75px;" height="75px;" alt="Certificates"/><br /><b>Certificates</b></a></td>
     <td align="center"><a href="#containers"><img src="images/containers.png" width="70px;" height="75px;" alt="Containers"/><br /><b>Containers</b></a></td>
     <td align="center"><a href="#sql"><img src="images/sql.png" width="75px;" height="75px;" alt="sql"/><br /><b>SQL</b></a></td>
-    <td align="center"><a href="exercises/openshift/README.md"><img src="images/openshift.png" width="75px;" height="75px;" alt="OpenShift"/><br /><b>OpenShift</b></a></td>
+    <td align="center"><a href="#openshift"><img src="images/openshift.png" width="75px;" height="75px;" alt="OpenShift"/><br /><b>OpenShift</b></a></td>
     <td align="center"><a href="#storage"><img src="images/storage.png" width="75px;" height="75px;" alt="Storage"/><br /><b>Storage</b></a></td>
     <td align="center"><a href="#HR"><img src="images/HR.png" width="110px;" height="75px;" alt="HR"/><br /><b>HR</b></a></td>
   </tr>
@@ -525,6 +525,10 @@ Throughput. To have a good throughput, the upload stream should be routed to an 
 HTTP Strict Transport Security is a web server directive that informs user agents and web browsers how to handle its connection through a response header sent at the very beginning and back to the browser. This forces connections over HTTPS encryption, disregarding any script's call to load any resource in that domain over HTTP.
 
 Read more [here](https://www.globalsign.com/en/blog/what-is-hsts-and-how-do-i-use-it#:~:text=HTTP%20Strict%20Transport%20Security%20(HSTS,and%20back%20to%20the%20browser.)
+</b></details>
+
+<details>
+<summary>What is the difference if any between SSL and TLS?</summary><br><b>
 </b></details>
 
 #### Network - Misc
@@ -1884,11 +1888,9 @@ Using the `last` command.
 #### Linux Hardware
 
 <details>
-<summary>Where can you find information on the processor (like number of CPUs)?</summary><br><b>
+<summary>Where can you find information on the processor?</summary><br><b>
 
 /proc/cpuinfo
-
-You can also use `nproc` for number of processors
 </b></details>
 
 <details>
@@ -3063,27 +3065,6 @@ Note: Using slicing to reverse a list could be slower than other options like `r
 True
 ```
 
-</b></details>
-
-#### Python - Loops
-
-<details>
-<summary>What is the result of the following block of code?
-
-```
-x = ['a', 'b', 'c']
-for i in x:
-    if i == 'b':
-        x = ['z', 'y']
-    print(i)
-```
-</summary><br><b>
-
-```
-a
-b
-c
-```
 </b></details>
 
 #### Python - OOP
@@ -5216,6 +5197,273 @@ as key-value pair, document-oriented, etc.
 * programming languages
 </b></details>
 
+## OpenShift
+
+### OpenShift Exercises
+
+|Name|Topic|Objective & Instructions|Solution|Comments|
+|--------|--------|------|----|----|
+| My First Project | Projects | [Exercise](exercises/openshift/projects_101.md) | [Solution](exercises/openshift/solutions/projects_101.md)
+
+### OpenShift Self Assessment
+
+<details>
+<summary>What is OpenShift?</summary><br><b>
+
+OpenShift is a container orchestration platform based on Kubernetes.<br>
+It can be used for deploying applications while having minimal management overhead.
+</b></details>
+
+<details>
+<summary>How OpenShift is related to Kubernetes?</summary><br><b>
+
+It's built on top of Kubernetes while defining its own custom resources in addition to the built ones.
+</b></details>
+
+<details>
+<summary>True or False? OpenShift is a IaaS (infrastructure as a service) solution</summary><br><b>
+
+False. OpenShift is a PaaS (platform as a service) solution.
+</b></details>
+
+## OpenShift - Architecture
+
+<details>
+<summary>What types of nodes OpenShift has?</summary><br><b>
+
+- Workers: Where the end-user applications are running
+- Masters: Responsible for managing the cluster
+</b></details>
+
+<details>
+<summary>Which component responsible for determining pod placement?</summary><br><b>
+
+The Scheduler.
+</b></details>
+
+<details>
+<summary>What else the scheduler responsible for except pod placement?</summary><br><b>
+
+Application high availability by spreading pod replicas between worker nodes
+</b></details>
+
+## OpenShift - Projects
+
+<details>
+<summary>What is a project in OpenShift?</summary><br><b>
+
+A project in OpenShift is a Kubernetes namespace with annotations.<br>
+In simpler words, think about it as an isolated environment for users to manage and organize their resources (like Pods, Deployments, Service, etc.).
+</b></details>
+
+<details>
+<summary>How to list all projects? What the "STATUS" column means in projects list output?</summary><br><b>
+
+`oc get projects` will list all projects. The "STATUS" column can be used to see which projects are currently active.
+</b></details>
+
+<details>
+<summary>You have a new team member and you would like to assign to him the "admin" role on your project in OpenShift. How to achieve that?</summary><br><b>
+
+`oc adm policy add-role-to-user <role> <user> -n <project>`
+</b></details>
+
+## OpenShift - Images
+
+<details>
+<summary>What is an image stream?</summary><br><b>
+</b></details>
+
+<details>
+<summary>What would be the best way to run and manage multiple OpenShift environments?</summary><br><b>
+
+Federation
+</b></details>
+
+#### OpenShift - Federation
+
+<details>
+<summary>What is OpenShift Federation?</summary><br><b>
+
+Management and deployment of services and workloads accross multiple independent clusters from a single API
+</b></details>
+
+<details>
+<summary>Explain the following in regards to Federation:
+
+  * Multi Cluster
+  * Federated Cluster
+  * Host Cluster
+  * Member Cluster
+</summary><br><b>
+
+  * Multi Cluster - Multiple clusters deployed independently, not being aware of each other
+  * Federated Cluster - Multiple clusters managed by the OpenShift Federation Control Plane
+  * Host Cluster - The cluster that runs the Federation Control Plane
+  * Member Cluster - Cluster that is part of the Federated Cluster and connected to Federation Control Plane
+</b></details>
+
+## OpenShift - Storage
+
+<details>
+<summary>What is a storage device? What storage devices are there?</summary><br><b>
+
+* Hard Disks
+* SSD
+* USB
+* Magnetic Tape
+</b></details>
+
+<details>
+<summary>What is Random Seek Time?</summary><br><b>
+
+The time it takes for a disk to reach the place where the data is located and read a single block/sector.
+
+Bones question: What is the random seek time in SSD and Magnetic Disk?
+Answer: Magnetic is about 10ms and SSD is somewhere between 0.08 and 0.16ms
+</b></details>
+
+#### OpenShift - Pods
+
+<details>
+<summary>What happens when a pod fails or exit due to container crash</summary><br><b>
+
+Master node automatically restarts the pod unless it fails too often.
+</b></details>
+
+<details>
+<summary>What happens when a pod fails too often?</summary><br><b>
+
+It's marked as bad by the master node and temporarly not restarted anymore.
+</b></details>
+
+<details>
+<summary>How to find out on which node a certain pod is running?</summary><br><b>
+
+`oc get po -o wide`
+</b></details>
+
+#### OpenShift - Services
+
+<details>
+<summary>Explain Services and their benefits</summary><br><b>
+
+  - Services in OpenShift define access policy to one or more set of pods.<br>
+  - They are connecting applications together by enabling communication between them
+  - They provide permanent internal IP addresses and hostnames for applications
+  - They are able to provide basic internal load balancing
+</b></details>
+
+#### OpenShift - Labels
+
+<details>
+<summary>Explain labels. What are they? When do you use them?</summary><br><b>
+
+  - Labels are used to group or select API objects
+  - They are simple key-value pairs and can be included in metadata of some objects
+  - A common use case: group pods, services, deployments, ... all related to a certain application
+</b></details>
+
+#### OpenShift - Service Accounts
+
+<details>
+<summary>How to list Service Accounts?</summary><br><b>
+
+`oc get serviceaccounts`
+</b></details>
+
+#### OpenShift - Networking
+
+<details>
+<summary>What is a Route?</summary><br><b>
+
+A route is exposing a service by giving it hostname which is externally reachable
+</b></details>
+
+<details>
+<summary>What Route is consists of?</summary><br><b>
+
+  - name
+  - service selector
+  - (optional) security configuration
+</b></details>
+
+<details>
+<summary>True or False? Router container can run only on the Master node</summary><br><b>
+
+False. It can run on any node.
+</b></details>
+
+<details>
+<summary>Given an example of how a router is used</summary><br><b>
+
+1. Client is using an address of application running on OpenShift
+2. DNS resolves to host running the router
+3. Router checks whether route exists
+4. Router proxies the request to the internal pod 
+</b></details>
+
+#### OpenShift - Security
+
+<details>
+<summary>What are "Security Context Constraints"?</summary><br><b>
+
+From [OpenShift Docs](https://docs.openshift.com/container-platform/4.7/authentication/managing-security-context-constraints.html): "Similar to the way that RBAC resources control user access, administrators can use security context constraints (SCCs) to control permissions for pods".
+</b></details>
+
+<details>
+<summary>How to add the ability for the user `user1` to view the project `wonderland` assuming you are authorized to do so</summary><br><b>
+
+oc adm policy add-role-to-user view user1 -n wonderland
+</b></details>
+
+<details>
+<summary>How to check what is the current context?</summary><br><b>
+
+`oc whoami --show-context`
+</b></details>
+
+#### OpenShift - Serverless
+
+<details>
+<summary>What is OpenShift Serverless?</summary><br><b>
+
+  - In general 'serverless' is a cloud computing model where scaling and provisioning is taken care for application developers, so they can focus on the development aspect rather infrastructure related tasks
+  - OpenShift Serverless allows you to dynamically scale your applications and provides the ability to build event-driven applications, whether the sources are on Kubernetes, the cloud or on-premise solutions
+  - OpenShift Serverless is based on the Knative project.
+</b></details>
+
+<details>
+<summary>What are some of the event sources you can use with OpenShift Serverless?</summary><br><b>
+
+  * Kafka
+  * Kubernetes APIs
+  * AWS Kinesis
+  * AWS SQS
+  * JIRA
+  * Slack
+
+More are supported and provided with OpenShift.
+</b></details>
+
+<details>
+<summary>Explain serverless functions</summary><br><b>
+</b></details>
+
+<details>
+<summary>What is the difference between Serverless Containers and Serverless functions?</summary><br><b>
+</b></details>
+
+#### OpenShift - Misc
+
+<details>
+<summary>What is Replication Controller?</summary><br><b>
+
+Replication Controller responsible for ensuring the specified number of pods is running at all times.<br>
+If more pods are running than needed -> it deletes some of them<br>
+If not enough pods are running -> it creates more
+</b></details>
+
 ## SQL
 
 ### SQL Exercises
@@ -5761,7 +6009,6 @@ Platform teams in organisations that wish to offer developers additional tools t
 
 <details>
 <summary>List some Cloud Run for Anthos use cases</summary><br><b>
-
 As it does not support stateful applications or sticky sessions, it is suitable for running stateless applications such as:
 
 * Machine learning model predictions e.g Tensorflow serving containers
@@ -7008,12 +7255,6 @@ The server didn't receive a response from another server it communicates with in
 <summary>When you publish a project, you usually publish it with a license. What types of licenses are you familiar with and which one do you prefer to use?</summary><br><b>
 </b></details>
 
-<details>
-<summary>Explain what is "X-Forwarded-For"</summary><br><b>
-
-[Wikipedia](https://en.wikipedia.org/wiki/X-Forwarded-For): "The X-Forwarded-For (XFF) HTTP header field is a common method for identifying the originating IP address of a client connecting to a web server through an HTTP proxy or load balancer."
-</b></details>
-
 #### Load Balancers
 
 <details>
@@ -7023,7 +7264,7 @@ A load balancer accepts (or denies) incoming network traffic from a client, and 
 </b></details>
 
 <details>
-<summary>Why to used a load balancer?</summary><br><b>
+<summary>What benefits load balancers provide?</summary><br><b>
 
 * Scalability - using a load balancer, you can possibly add more servers in the backend to handle more requests/traffic from the clients, as opposed to using one server.
 * Redundancy - if one server in the backend dies, the load balancer will keep forwarding the traffic/requests to the second server so users won't even notice one of the servers in the backend is down.
@@ -7074,8 +7315,6 @@ Yes, you can use DNS for performing load balancing.
 <summary>What is DNS load balancing? What its advantages? When would you use it?</summary><br><b>
 </b></details>
 
-#### Load Balancers - Sticky Sessions
-
 <details>
 <summary>What are sticky sessions? What are their pros and cons?</summary><br><b>
 
@@ -7087,34 +7326,6 @@ Cons:
 Pros:
   * Ensures in-proc sessions are not lost when a new request is created
 </b></details>
-
-<details>
-<summary>Name one use case for using sticky sessions</summary><br><b>
-
-You would like to make sure the user doesn't lose the current session data.
-</b></details>
-
-<details>
-<summary>What sticky sessions use for enabling the "stickiness"?</summary><br><b>
-
-Cookies. There are application based cookies and duration based cookies.
-</b></details>
-
-<details>
-<summary>Explain application-based cookies</summary><br><b>
-
-* Generated by the application and/or the load balancer
-* Usually allows to include custom data
-</b></details>
-
-<details>
-<summary>Explain duration-based cookies</summary><br><b>
-
-* Generated by the load balancer
-* Session is not sticky anymore once the duration elapsed
-</b></details>
-
-#### Load Balancers - Load Balancing Algorithms
 
 <details>
 <summary>Explain each of the following load balancing techniques
@@ -7204,14 +7415,6 @@ https://idiallo.com/blog/c10k-2016
 
 <details>
 <summary>What types of storage devices are there?</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain IOPS</summary><br><b>
-</b></details>
-
-<details>
-<summary>Explain storage throughput</summary><br><b>
 </b></details>
 
 <details>
@@ -7725,19 +7928,13 @@ In addition, it has hardware limit where if you don't have more resources, you m
 </b></details>
 
 <details>
-<summary>Which type of cloud services usually support vertical scaling?</summary><br><b>
-
-Databases, cache. It's common mostly for non-distributed systems.
-</b></details>
-
-<details>
 <summary>Explain Horizontal Scaling</summary><br><b>
 
 Horizontal Scaling is the process of adding more resources that will be able handle requests as one unit
 </b></details>
 
 <details>
-<summary>What is the disadvantage of Horizontal Scaling? What is often required in order to perform Horizontal Scaling?</summary><br><b>
+<summary>What is the disadvange of Horizontal Scaling? What is often required in order to perform Horizontal Scaling?</summary><br><b>
 
 A load balancer. You can add more resources, but if you would like them to be part of the process, you have to serve them the requests/responses.
 Also, data inconsistency is a concern with horizontal scaling.
